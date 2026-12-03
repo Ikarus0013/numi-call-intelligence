@@ -1,0 +1,49 @@
+{
+  "fixture_id": "contrast-discovery-strong-01",
+  "model": "claude-sonnet-4-6",
+  "output": {
+    "citations": [],
+    "dimension_scores": {
+      "discovery": 85,
+      "objection_handling": 72
+    },
+    "improvements": [
+      "Stakeholder mapping remained incomplete: IT was mentioned as a data protection reviewer, but the rep never asked about IT's decision weight, typical review timeline, or whether a separate IT conversation would be needed before the demo. A question like 'Wie lange braucht Ihre IT üblicherweise für eine Datenschutzprüfung, und sollten wir sie schon zum Demo-Termin einladen?' would have de-risked the sales cycle.",
+      "The budget qualification was good but shallow — €20,000 was confirmed as an approval-free threshold, but the rep did not explore pricing expectations, total-cost-of-ownership sensitivity, or whether a multi-year contract would require a different approval path. One follow-up question here (e.g. 'Gilt der Spielraum auch für ein SaaS-Jahresabo, oder eher für eine einmalige Investition?') would sharpen the commercial framing for the demo.",
+      "The Saturday near-miss incident ('letzten Monat stand ein Lager samstags fast ohne Besetzung da') was acknowledged but not fully exploited. The rep could have quantified the risk further — e.g. 'Was hätte das im schlimmsten Fall bedeutet: Vertragsstrafen, Sicherheitsprobleme?' — to strengthen urgency and give Frau Sommer language to use internally when justifying the investment to Herrn Albrecht."
+    ],
+    "issue_tags": [
+      "good_call"
+    ],
+    "overall_score": 88,
+    "raw": {
+      "discovery_score": 85,
+      "improvements": [
+        "Stakeholder mapping remained incomplete: IT was mentioned as a data protection reviewer, but the rep never asked about IT's decision weight, typical review timeline, or whether a separate IT conversation would be needed before the demo. A question like 'Wie lange braucht Ihre IT üblicherweise für eine Datenschutzprüfung, und sollten wir sie schon zum Demo-Termin einladen?' would have de-risked the sales cycle.",
+        "The budget qualification was good but shallow — €20,000 was confirmed as an approval-free threshold, but the rep did not explore pricing expectations, total-cost-of-ownership sensitivity, or whether a multi-year contract would require a different approval path. One follow-up question here (e.g. 'Gilt der Spielraum auch für ein SaaS-Jahresabo, oder eher für eine einmalige Investition?') would sharpen the commercial framing for the demo.",
+        "The Saturday near-miss incident ('letzten Monat stand ein Lager samstags fast ohne Besetzung da') was acknowledged but not fully exploited. The rep could have quantified the risk further — e.g. 'Was hätte das im schlimmsten Fall bedeutet: Vertragsstrafen, Sicherheitsprobleme?' — to strengthen urgency and give Frau Sommer language to use internally when justifying the investment to Herrn Albrecht."
+      ],
+      "issue_tags": [
+        "good_call"
+      ],
+      "objection_handling_score": 72,
+      "overall_score": 88,
+      "strengths": [
+        "Exemplary agenda-setting and time confirmation in the opening — 'Ich habe uns 30 Minuten geblockt. Mein Vorschlag: Sie schildern kurz Ihre aktuelle Situation… Passt das für Sie?' immediately positioned this as a consultative conversation rather than a pitch, earning early buy-in.",
+        "Strong implication and need-payoff probing: after surfacing the Excel pain, the rep calculated cost impact ('zwölf bis fünfzehn Stunden pro Woche'), then followed up with 'Angenommen die Konflikte wären weg, was würde das für Ihre Teamleiter konkret bedeuten?' — this is textbook SPIN and unlocked the secondary pain of neglected onboarding.",
+        "Outstanding structured close: the rep proposed a tailored demo (real shift models, 45 minutes), named the right stakeholders (Herr Albrecht, IT for DSGVO), offered specific deliverables (two date options, data protection documents), and received a firm commitment including a preferred day — Donnerstag."
+      ],
+      "summary": "The rep ran a tight, well-structured 30-minute discovery call with Frau Sommer, successfully uncovering situation, pain, business impact, budget, and decision-maker involvement before proposing a tailored next step. The call closed with a concrete, prospect-confirmed follow-up meeting including Herrn Albrecht and the IT stakeholder in scope."
+    },
+    "refusal_reason": null,
+    "refused": false,
+    "strengths": [
+      "Exemplary agenda-setting and time confirmation in the opening — 'Ich habe uns 30 Minuten geblockt. Mein Vorschlag: Sie schildern kurz Ihre aktuelle Situation… Passt das für Sie?' immediately positioned this as a consultative conversation rather than a pitch, earning early buy-in.",
+      "Strong implication and need-payoff probing: after surfacing the Excel pain, the rep calculated cost impact ('zwölf bis fünfzehn Stunden pro Woche'), then followed up with 'Angenommen die Konflikte wären weg, was würde das für Ihre Teamleiter konkret bedeuten?' — this is textbook SPIN and unlocked the secondary pain of neglected onboarding.",
+      "Outstanding structured close: the rep proposed a tailored demo (real shift models, 45 minutes), named the right stakeholders (Herr Albrecht, IT for DSGVO), offered specific deliverables (two date options, data protection documents), and received a firm commitment including a preferred day — Donnerstag."
+    ],
+    "summary": "The rep ran a tight, well-structured 30-minute discovery call with Frau Sommer, successfully uncovering situation, pain, business impact, budget, and decision-maker involvement before proposing a tailored next step. The call closed with a concrete, prospect-confirmed follow-up meeting including Herrn Albrecht and the IT stakeholder in scope."
+  },
+  "pipeline": "v1",
+  "recorded_at": "2026-06-10T15:30:44Z"
+}

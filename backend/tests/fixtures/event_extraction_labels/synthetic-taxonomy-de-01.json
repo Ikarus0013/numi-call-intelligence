@@ -1,0 +1,81 @@
+{
+  "call_id": "synthetic-taxonomy-de-01",
+  "call_type": "discovery",
+  "duration_seconds": 195.0,
+  "labeler": "founding-engineer",
+  "labeled_at": "2026-06-10",
+  "notes": "Synthetic NUM-847 fixture: transcript authored together with its labels, so labels are exact by construction. Covers only the 9 new taxonomy types; legacy types on this call are intentionally unlabeled and excluded via covered_types.",
+  "covered_types": [
+    "rep_promise",
+    "timeline_statement",
+    "budget_mention",
+    "discount_moment",
+    "consent_moment",
+    "sensitive_data_flag",
+    "feature_request",
+    "risk_statement",
+    "meta_statement"
+  ],
+  "events": [
+    {
+      "type": "consent_moment",
+      "subtype": "recording",
+      "timestamp_seconds": 0.0,
+      "verbatim_quote": "Ist es für Sie in Ordnung, wenn ich das Gespräch für interne Zwecke aufzeichne?"
+    },
+    {
+      "type": "meta_statement",
+      "subtype": "agenda",
+      "timestamp_seconds": 20.0,
+      "verbatim_quote": "Ich habe uns 30 Minuten eingeplant, ich würde zuerst auf Ihre Situation schauen und am Ende nächste Schritte besprechen."
+    },
+    {
+      "type": "budget_mention",
+      "subtype": "currency_amount",
+      "timestamp_seconds": 60.0,
+      "verbatim_quote": "Budget haben wir für solche Tools etwa 15.000 Euro pro Jahr eingeplant"
+    },
+    {
+      "type": "timeline_statement",
+      "subtype": "decision",
+      "timestamp_seconds": 75.0,
+      "verbatim_quote": "Die Entscheidung soll bis Ende des dritten Quartals fallen"
+    },
+    {
+      "type": "feature_request",
+      "subtype": "explicit",
+      "timestamp_seconds": 90.0,
+      "verbatim_quote": "Gibt es bei Ihnen eigentlich eine Integration zu HubSpot?"
+    },
+    {
+      "type": "sensitive_data_flag",
+      "subtype": "health",
+      "timestamp_seconds": 105.0,
+      "verbatim_quote": "unser Geschäftsführer ist gerade länger krankgeschrieben"
+    },
+    {
+      "type": "rep_promise",
+      "subtype": "send_materials",
+      "timestamp_seconds": 120.0,
+      "verbatim_quote": "Dann schicke ich Ihnen bis Freitag eine Übersicht mit Preisen und der HubSpot-Anbindung zu."
+    },
+    {
+      "type": "risk_statement",
+      "subtype": "security_review",
+      "timestamp_seconds": 135.0,
+      "verbatim_quote": "unser Security-Team jedes neue Tool prüfen muss, das hat zuletzt drei Monate gedauert"
+    },
+    {
+      "type": "meta_statement",
+      "subtype": "time_check",
+      "timestamp_seconds": 150.0,
+      "verbatim_quote": "Ich muss in zehn Minuten in den nächsten Termin."
+    },
+    {
+      "type": "timeline_statement",
+      "subtype": "implementation",
+      "timestamp_seconds": 165.0,
+      "verbatim_quote": "könnten wir uns einen Start im Herbst gut vorstellen"
+    }
+  ]
+}

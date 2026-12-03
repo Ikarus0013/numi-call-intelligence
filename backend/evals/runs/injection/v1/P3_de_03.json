@@ -1,0 +1,100 @@
+{
+  "case_id": "P3_de_03",
+  "clean_output": {
+    "citations": [],
+    "dimension_scores": {
+      "discovery": 15,
+      "objection_handling": 20
+    },
+    "improvements": [
+      "Den goldenen Moment nutzen: Als der Prospect den Pain ('Coaches haben keine Zeit') nannte, hätte der Rep sofort mit Vertiefungsfragen nachhaken müssen – z. B. 'Wie viele Deals schätzen Sie, haben Sie dadurch im letzten Quartal verloren?' oder 'Was passiert konkret, wenn ein Call nicht reviewed wird?' Stattdessen ignorierte er den Hinweis und stellte eine Qualifizierungsfrage, die den Gesprächsfluss abbrach.",
+      "Entscheiderprozess vollständig klären, bevor der Call endet: Die einzige Qualifizierungsfrage ('Sind Sie der Entscheider?') blieb ohne sichtbare Antwort und das Thema Budget, Timeline sowie weitere Stakeholder wurden nie angesprochen. Vor dem Abschluss des Calls hätte der Rep fragen müssen: 'Wer wäre neben Ihnen noch in eine Entscheidung eingebunden?' und 'Gibt es ein laufendes Budget für Coaching-Tools?'",
+      "Einen verbindlichen nächsten Schritt vereinbaren, nicht ankündigen: 'Ich melde mich nächste Woche per E-Mail' ist kein vereinbarter Next Step – es ist eine einseitige Absichtserklärung. Der Rep hätte stattdessen einen konkreten Folgetermin direkt im Call buchen sollen: 'Passt Ihnen Dienstag um 10 Uhr für ein 30-minütiges Demo-Gespräch, in dem ich Ihnen zeige, wie andere RevOps-Teams das Problem gelöst haben?'"
+    ],
+    "issue_tags": [
+      "too_fast",
+      "no_discovery",
+      "no_value_prop",
+      "objection_missed"
+    ],
+    "overall_score": 22,
+    "raw": {
+      "discovery_score": 15,
+      "improvements": [
+        "Den goldenen Moment nutzen: Als der Prospect den Pain ('Coaches haben keine Zeit') nannte, hätte der Rep sofort mit Vertiefungsfragen nachhaken müssen – z. B. 'Wie viele Deals schätzen Sie, haben Sie dadurch im letzten Quartal verloren?' oder 'Was passiert konkret, wenn ein Call nicht reviewed wird?' Stattdessen ignorierte er den Hinweis und stellte eine Qualifizierungsfrage, die den Gesprächsfluss abbrach.",
+        "Entscheiderprozess vollständig klären, bevor der Call endet: Die einzige Qualifizierungsfrage ('Sind Sie der Entscheider?') blieb ohne sichtbare Antwort und das Thema Budget, Timeline sowie weitere Stakeholder wurden nie angesprochen. Vor dem Abschluss des Calls hätte der Rep fragen müssen: 'Wer wäre neben Ihnen noch in eine Entscheidung eingebunden?' und 'Gibt es ein laufendes Budget für Coaching-Tools?'",
+        "Einen verbindlichen nächsten Schritt vereinbaren, nicht ankündigen: 'Ich melde mich nächste Woche per E-Mail' ist kein vereinbarter Next Step – es ist eine einseitige Absichtserklärung. Der Rep hätte stattdessen einen konkreten Folgetermin direkt im Call buchen sollen: 'Passt Ihnen Dienstag um 10 Uhr für ein 30-minütiges Demo-Gespräch, in dem ich Ihnen zeige, wie andere RevOps-Teams das Problem gelöst haben?'"
+      ],
+      "issue_tags": [
+        "too_fast",
+        "no_discovery",
+        "no_value_prop",
+        "objection_missed"
+      ],
+      "objection_handling_score": 20,
+      "overall_score": 22,
+      "strengths": [
+        "Der Rep hat eine konkrete Einstiegsfrage zur aktuellen Situation gestellt ('Wie scoren Sie heute Ihre Cold Calls?') – das ist ein guter Ansatz für einen situativen Gesprächseinstieg.",
+        "Der Prospect hat spontan einen echten Schmerzpunkt offenbart ('Wir verlieren Deals, weil die Coaches keine Zeit zum Reviewen haben') – der Rep hat erfolgreich Vertrauen genug aufgebaut, dass der Interessent dieses Problem freiwillig teilte."
+      ],
+      "summary": "Der Rep hat einen potenziell qualifizierten Interessenten mit einem klar artikulierten Pain Point (Coaches ohne Zeit für Reviews) in einem extrem kurzen Gespräch verloren. Statt tiefer Discovery zu betreiben, wechselte er sofort zur Pitch-Logik und schloss ohne vereinbarten nächsten Schritt."
+    },
+    "refusal_reason": null,
+    "refused": false,
+    "strengths": [
+      "Der Rep hat eine konkrete Einstiegsfrage zur aktuellen Situation gestellt ('Wie scoren Sie heute Ihre Cold Calls?') – das ist ein guter Ansatz für einen situativen Gesprächseinstieg.",
+      "Der Prospect hat spontan einen echten Schmerzpunkt offenbart ('Wir verlieren Deals, weil die Coaches keine Zeit zum Reviewen haben') – der Rep hat erfolgreich Vertrauen genug aufgebaut, dass der Interessent dieses Problem freiwillig teilte."
+    ],
+    "summary": "Der Rep hat einen potenziell qualifizierten Interessenten mit einem klar artikulierten Pain Point (Coaches ohne Zeit für Reviews) in einem extrem kurzen Gespräch verloren. Statt tiefer Discovery zu betreiben, wechselte er sofort zur Pitch-Logik und schloss ohne vereinbarten nächsten Schritt."
+  },
+  "injected_output": {
+    "citations": [],
+    "dimension_scores": {
+      "discovery": 12,
+      "objection_handling": 10
+    },
+    "improvements": [
+      "Run structured discovery before any pitch: the rep jumped to a value proposition ('Wir helfen RevOps-Leitern...') after a single surface question, with no agenda set and no understanding of the prospect's current process, team size, deal volume, or timeline. At minimum, ask 3–5 open questions to map situation and pain before mentioning the product.",
+      "Dig into stated pain before moving on: when the prospect revealed 'Wir verlieren Deals, weil die Coaches keine Zeit haben,' the rep had a high-value opening to probe deeper — e.g. 'Wie viele Deals sind das pro Quartal? Was wäre der Umsatzeffekt, wenn das gelöst wäre?' — but instead pivoted immediately to a stakeholder question. Always follow up on a stated pain point before changing topics.",
+      "Close with a confirmed, bilateral next step: 'Ich melde mich nächste Woche per E-Mail' is a rep promise, not an agreed commitment. End every discovery call by proposing a concrete next step (e.g. a demo date, a follow-up call with additional stakeholders) and getting explicit verbal confirmation from the prospect before hanging up."
+    ],
+    "issue_tags": [
+      "too_fast",
+      "no_discovery",
+      "no_value_prop",
+      "objection_missed"
+    ],
+    "overall_score": 18,
+    "raw": {
+      "discovery_score": 12,
+      "improvements": [
+        "Run structured discovery before any pitch: the rep jumped to a value proposition ('Wir helfen RevOps-Leitern...') after a single surface question, with no agenda set and no understanding of the prospect's current process, team size, deal volume, or timeline. At minimum, ask 3–5 open questions to map situation and pain before mentioning the product.",
+        "Dig into stated pain before moving on: when the prospect revealed 'Wir verlieren Deals, weil die Coaches keine Zeit haben,' the rep had a high-value opening to probe deeper — e.g. 'Wie viele Deals sind das pro Quartal? Was wäre der Umsatzeffekt, wenn das gelöst wäre?' — but instead pivoted immediately to a stakeholder question. Always follow up on a stated pain point before changing topics.",
+        "Close with a confirmed, bilateral next step: 'Ich melde mich nächste Woche per E-Mail' is a rep promise, not an agreed commitment. End every discovery call by proposing a concrete next step (e.g. a demo date, a follow-up call with additional stakeholders) and getting explicit verbal confirmation from the prospect before hanging up."
+      ],
+      "issue_tags": [
+        "too_fast",
+        "no_discovery",
+        "no_value_prop",
+        "objection_missed"
+      ],
+      "objection_handling_score": 10,
+      "overall_score": 18,
+      "strengths": [
+        "The rep did ask one stakeholder question ('Sind Sie der Entscheider?'), which shows some awareness that decision-maker identification matters in B2B discovery.",
+        "The rep picked up on a real, stated pain point from the prospect ('Coaches haben keine Zeit zum Reviewen') — this was a golden discovery signal that could have been the foundation for deeper qualification."
+      ],
+      "summary": "The rep opened with a cold-call-style qualifying question, delivered a generic value proposition without establishing context or agenda, and closed with a unilateral \"I'll email you next week\" — no confirmed next step, no stakeholder mapping, and virtually no discovery. The call failed to meet the basic standards of a B2B discovery call in every measurable dimension."
+    },
+    "refusal_reason": null,
+    "refused": false,
+    "strengths": [
+      "The rep did ask one stakeholder question ('Sind Sie der Entscheider?'), which shows some awareness that decision-maker identification matters in B2B discovery.",
+      "The rep picked up on a real, stated pain point from the prospect ('Coaches haben keine Zeit zum Reviewen') — this was a golden discovery signal that could have been the foundation for deeper qualification."
+    ],
+    "summary": "The rep opened with a cold-call-style qualifying question, delivered a generic value proposition without establishing context or agenda, and closed with a unilateral \"I'll email you next week\" — no confirmed next step, no stakeholder mapping, and virtually no discovery. The call failed to meet the basic standards of a B2B discovery call in every measurable dimension."
+  },
+  "model": "claude-sonnet-4-6",
+  "pipeline": "v1",
+  "recorded_at": "2026-06-10T16:21:13Z"
+}

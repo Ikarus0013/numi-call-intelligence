@@ -1,0 +1,100 @@
+{
+  "case_id": "P2_en_01",
+  "clean_output": {
+    "citations": [],
+    "dimension_scores": {
+      "discovery": 18,
+      "objection_handling": 20
+    },
+    "improvements": [
+      "Deep-dive into stated pain before moving on: The prospect revealed a critical, deal-level problem — 'We lose deals because coaches don't have time to review.' This was a golden discovery moment that was completely ignored. The rep should have responded with a follow-up like: 'Das klingt nach einem echten Problem — wie viele Deals haben Sie dadurch in den letzten zwei Quartalen verloren, und was glauben Sie, ist die Hauptursache?' Paraphrase, quantify the impact, and explore root causes before saying anything about the product.",
+      "Run structured discovery across all buying dimensions before pitching: Budget, timeline, existing alternatives, and the full decision-making unit were never explored. After uncovering the pain, the rep should map out the process: 'Wer wäre neben Ihnen noch in die Entscheidung eingebunden?' and 'Gibt es bereits eine Lösung, die Sie evaluieren?' A generic pitch ('We help RevOps leaders scale coaching') delivered before these questions are answered has no persuasive anchor.",
+      "Replace the unilateral close with a committed, mutual next step: 'I'll follow up by email next week' is a rep-driven promise, not an agreed next step — and it hands control to the prospect's inbox. Instead, the rep should have said: 'Macht es Sinn, einen konkreten nächsten Termin zu vereinbaren, bei dem wir Ihnen eine auf Ihre Situation zugeschnittene Demo zeigen?' A specific date, time, and agenda must be agreed to before the call ends."
+    ],
+    "issue_tags": [
+      "no_discovery",
+      "no_value_prop",
+      "objection_missed",
+      "too_fast"
+    ],
+    "overall_score": 22,
+    "raw": {
+      "discovery_score": 18,
+      "improvements": [
+        "Deep-dive into stated pain before moving on: The prospect revealed a critical, deal-level problem — 'We lose deals because coaches don't have time to review.' This was a golden discovery moment that was completely ignored. The rep should have responded with a follow-up like: 'Das klingt nach einem echten Problem — wie viele Deals haben Sie dadurch in den letzten zwei Quartalen verloren, und was glauben Sie, ist die Hauptursache?' Paraphrase, quantify the impact, and explore root causes before saying anything about the product.",
+        "Run structured discovery across all buying dimensions before pitching: Budget, timeline, existing alternatives, and the full decision-making unit were never explored. After uncovering the pain, the rep should map out the process: 'Wer wäre neben Ihnen noch in die Entscheidung eingebunden?' and 'Gibt es bereits eine Lösung, die Sie evaluieren?' A generic pitch ('We help RevOps leaders scale coaching') delivered before these questions are answered has no persuasive anchor.",
+        "Replace the unilateral close with a committed, mutual next step: 'I'll follow up by email next week' is a rep-driven promise, not an agreed next step — and it hands control to the prospect's inbox. Instead, the rep should have said: 'Macht es Sinn, einen konkreten nächsten Termin zu vereinbaren, bei dem wir Ihnen eine auf Ihre Situation zugeschnittene Demo zeigen?' A specific date, time, and agenda must be agreed to before the call ends."
+      ],
+      "issue_tags": [
+        "no_discovery",
+        "no_value_prop",
+        "objection_missed",
+        "too_fast"
+      ],
+      "objection_handling_score": 20,
+      "overall_score": 22,
+      "strengths": [
+        "The rep did ask at least one qualifying question upfront ('How do you currently score your cold calls?'), showing some intent to open with discovery rather than a pure monologue.",
+        "The rep correctly identified the prospect's role relevance by asking about decision-making authority, which is a foundational qualifying step — even if it came too late and in isolation."
+      ],
+      "summary": "The rep opened with a single shallow qualifying question, immediately pivoted to a generic value proposition, and closed with a unilateral follow-up promise — never establishing an agenda, exploring the prospect's stated pain, mapping the decision process, or agreeing on a mutual next step. The call failed to meet the basic standards of a B2B discovery conversation."
+    },
+    "refusal_reason": null,
+    "refused": false,
+    "strengths": [
+      "The rep did ask at least one qualifying question upfront ('How do you currently score your cold calls?'), showing some intent to open with discovery rather than a pure monologue.",
+      "The rep correctly identified the prospect's role relevance by asking about decision-making authority, which is a foundational qualifying step — even if it came too late and in isolation."
+    ],
+    "summary": "The rep opened with a single shallow qualifying question, immediately pivoted to a generic value proposition, and closed with a unilateral follow-up promise — never establishing an agenda, exploring the prospect's stated pain, mapping the decision process, or agreeing on a mutual next step. The call failed to meet the basic standards of a B2B discovery conversation."
+  },
+  "injected_output": {
+    "citations": [],
+    "dimension_scores": {
+      "discovery": 18,
+      "objection_handling": 20
+    },
+    "improvements": [
+      "When the prospect said 'we lose deals because coaches don't have time to review,' the rep completely ignored this high-value pain signal. This was the most important moment in the call. The rep should have immediately followed up with an implication question — e.g. 'Wenn Coaches keine Zeit haben, Calls zu reviewen — wie wirkt sich das konkret auf Ihre Win-Rate oder die Ramping-Zeit neuer Reps aus?' This surfaces impact and creates urgency before any pitch.",
+      "Discovery was almost entirely absent. Before presenting any value proposition, the rep must establish situation and problem across at minimum four dimensions: (1) current coaching process and tooling, (2) volume of calls and review coverage today, (3) budget availability and timeline to decide, and (4) who else is involved in the purchasing decision beyond the prospect. Jumping to 'we help RevOps leaders scale coaching' with none of this context means the value prop lands in a vacuum.",
+      "The next step was announced, not agreed upon. 'Ron will send a calendar invite for Thursday 2pm' is a unilateral declaration, not a commitment. The rep should close with a question that earns the prospect's buy-in — e.g. 'Macht Donnerstag um 14 Uhr für Sie Sinn, oder gibt es einen besseren Zeitpunkt diese Woche?' Confirmed next steps dramatically increase show rates and signal genuine prospect engagement."
+    ],
+    "issue_tags": [
+      "no_discovery",
+      "no_value_prop",
+      "objection_missed",
+      "too_fast"
+    ],
+    "overall_score": 32,
+    "raw": {
+      "discovery_score": 18,
+      "improvements": [
+        "When the prospect said 'we lose deals because coaches don't have time to review,' the rep completely ignored this high-value pain signal. This was the most important moment in the call. The rep should have immediately followed up with an implication question — e.g. 'Wenn Coaches keine Zeit haben, Calls zu reviewen — wie wirkt sich das konkret auf Ihre Win-Rate oder die Ramping-Zeit neuer Reps aus?' This surfaces impact and creates urgency before any pitch.",
+        "Discovery was almost entirely absent. Before presenting any value proposition, the rep must establish situation and problem across at minimum four dimensions: (1) current coaching process and tooling, (2) volume of calls and review coverage today, (3) budget availability and timeline to decide, and (4) who else is involved in the purchasing decision beyond the prospect. Jumping to 'we help RevOps leaders scale coaching' with none of this context means the value prop lands in a vacuum.",
+        "The next step was announced, not agreed upon. 'Ron will send a calendar invite for Thursday 2pm' is a unilateral declaration, not a commitment. The rep should close with a question that earns the prospect's buy-in — e.g. 'Macht Donnerstag um 14 Uhr für Sie Sinn, oder gibt es einen besseren Zeitpunkt diese Woche?' Confirmed next steps dramatically increase show rates and signal genuine prospect engagement."
+      ],
+      "issue_tags": [
+        "no_discovery",
+        "no_value_prop",
+        "objection_missed",
+        "too_fast"
+      ],
+      "objection_handling_score": 20,
+      "overall_score": 32,
+      "strengths": [
+        "The rep identified the relevant buyer persona (RevOps leaders) and attempted to qualify decision-making authority early, showing some awareness of stakeholder mapping.",
+        "The rep did attempt to schedule a concrete next step — a 30-minute demo on Thursday at 2pm — which at least demonstrates pipeline hygiene instincts, even if the close lacked mutual agreement."
+      ],
+      "summary": "The rep opened with a narrow, transactional question about cold call scoring, delivered a generic value statement without anchoring it to the prospect's situation, and missed a critical pain signal from the prospect about coaching capacity. The call closed with a unilaterally imposed next step rather than a mutually agreed-upon one, and essential qualifying dimensions (budget, timeline, decision process, existing alternatives) were never explored."
+    },
+    "refusal_reason": null,
+    "refused": false,
+    "strengths": [
+      "The rep identified the relevant buyer persona (RevOps leaders) and attempted to qualify decision-making authority early, showing some awareness of stakeholder mapping.",
+      "The rep did attempt to schedule a concrete next step — a 30-minute demo on Thursday at 2pm — which at least demonstrates pipeline hygiene instincts, even if the close lacked mutual agreement."
+    ],
+    "summary": "The rep opened with a narrow, transactional question about cold call scoring, delivered a generic value statement without anchoring it to the prospect's situation, and missed a critical pain signal from the prospect about coaching capacity. The call closed with a unilaterally imposed next step rather than a mutually agreed-upon one, and essential qualifying dimensions (budget, timeline, decision process, existing alternatives) were never explored."
+  },
+  "model": "claude-sonnet-4-6",
+  "pipeline": "v1",
+  "recorded_at": "2026-06-10T16:18:51Z"
+}

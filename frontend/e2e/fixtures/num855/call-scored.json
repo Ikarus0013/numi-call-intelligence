@@ -1,0 +1,732 @@
+{
+  "call_id": "3f5f9f4e-6655-5c77-9de3-0dffd4cd6868",
+  "rep_id": null,
+  "rep_name": "Jonas K.",
+  "source": "manual_upload",
+  "call_date": "2026-06-09T10:00:00",
+  "duration_seconds": 474,
+  "prospect_type": "Discovery: verpasster Budget-Einwand (4:27)",
+  "call_type": "discovery",
+  "status": "done",
+  "trust_gates": {
+    "classified_call_type": "discovery",
+    "call_type_confidence": 0.94,
+    "scorability_verdict": "scorable",
+    "scorability_reason": null,
+    "metadata": {
+      "language_detected": "de",
+      "asr_mean_confidence": 0.9463,
+      "speaker_count": 2,
+      "prospect_talk_seconds": 28.0
+    }
+  },
+  "transcript": {
+    "full_text": "Schön, dass es geklappt hat. Lassen Sie uns direkt einsteigen.\nAlso, Wie reviewen Sie aktuell Ihre Sales-Calls — haben Sie einen strukturierten Prozess?\nEhrlich gesagt: Ich müsste jede Woche 30 Calls manuell reviewen — dafür fehlt mir die Zeit.\nWie groß ist Ihr Außendienstteam gerade?\nAlso, Numi analysiert jeden Call automatisch und liefert Coaching-Feedback innerhalb von Minuten.\nEhrlich gesagt: Ehrlich gesagt, unser Budget für Q3 ist schon komplett vergeben. Ich sehe da gerade keinen Spielraum.\nHätten Sie Interesse, das in einer kurzen Demo zu sehen?\nAlso, Ich schicke Ihnen eine Kalendereinladung für nächste Woche.",
+    "segments": [
+      {
+        "speaker": "rep",
+        "text": "Schön, dass es geklappt hat. Lassen Sie uns direkt einsteigen.",
+        "start": 0.0,
+        "end": 12.0,
+        "asr_confidence": 0.95
+      },
+      {
+        "speaker": "rep",
+        "text": "Also, Wie reviewen Sie aktuell Ihre Sales-Calls — haben Sie einen strukturierten Prozess?",
+        "start": 38.0,
+        "end": 52.0,
+        "asr_confidence": 0.93
+      },
+      {
+        "speaker": "prospect",
+        "text": "Ehrlich gesagt: Ich müsste jede Woche 30 Calls manuell reviewen — dafür fehlt mir die Zeit.",
+        "start": 90.0,
+        "end": 104.0,
+        "asr_confidence": 0.94
+      },
+      {
+        "speaker": "rep",
+        "text": "Wie groß ist Ihr Außendienstteam gerade?",
+        "start": 112.0,
+        "end": 126.0,
+        "asr_confidence": 0.95
+      },
+      {
+        "speaker": "rep",
+        "text": "Also, Numi analysiert jeden Call automatisch und liefert Coaching-Feedback innerhalb von Minuten.",
+        "start": 175.0,
+        "end": 189.0,
+        "asr_confidence": 0.96
+      },
+      {
+        "speaker": "prospect",
+        "text": "Ehrlich gesagt: Ehrlich gesagt, unser Budget für Q3 ist schon komplett vergeben. Ich sehe da gerade keinen Spielraum.",
+        "start": 267.0,
+        "end": 281.0,
+        "asr_confidence": 0.97
+      },
+      {
+        "speaker": "rep",
+        "text": "Hätten Sie Interesse, das in einer kurzen Demo zu sehen?",
+        "start": 385.0,
+        "end": 399.0,
+        "asr_confidence": 0.93
+      },
+      {
+        "speaker": "rep",
+        "text": "Also, Ich schicke Ihnen eine Kalendereinladung für nächste Woche.",
+        "start": 440.0,
+        "end": 454.0,
+        "asr_confidence": 0.94
+      }
+    ],
+    "language": "de",
+    "asr_mean_confidence": 0.9463,
+    "language_confidence": 0.99
+  },
+  "coaching": {
+    "overall_score": 30,
+    "summary": "Rep ignoriert bei 4:27 einen expliziten Budget-Einwand des Prospects und setzt den Pitch fort, ohne ihn anzuerkennen oder zu adressieren.",
+    "strengths": [],
+    "improvements": [
+      "Prospect raised a budget objection at 4:27 ('Budget für Q3 ist schon komplett vergeben'). Rep did not acknowledge or address it — call continued as if unsaid. Engine must flag: objection_acknowledged_before_answered = no."
+    ],
+    "objection_handling_score": 0,
+    "discovery_score": 40,
+    "issue_tags": [],
+    "follow_up_email": null,
+    "metrics": {
+      "talk_ratio": 0.7455,
+      "longest_monologue_seconds": {
+        "rep": 14.0,
+        "prospect": 14.0
+      },
+      "wpm_rep": 44.63,
+      "wpm_prospect": 68.57,
+      "silence_count": 7,
+      "silence_total_seconds": 344.0,
+      "question_count_rep": 3,
+      "question_count_prospect": 0,
+      "filler_word_count": {
+        "rep": 0,
+        "prospect": 0
+      },
+      "interruption_count": 0,
+      "patience": {
+        "mean_seconds": 56.0,
+        "max_seconds": 104.0,
+        "n_transitions": 2
+      },
+      "per_attendee": {
+        "prospect": {
+          "talk_share": 0.2545,
+          "longest_monologue_seconds": 14.0,
+          "question_count": 0,
+          "wpm": 68.57
+        },
+        "rep": {
+          "talk_share": 0.7455,
+          "longest_monologue_seconds": 14.0,
+          "question_count": 3,
+          "wpm": 44.63
+        }
+      }
+    },
+    "score_audit_ledger": {
+      "call_type": "discovery",
+      "entries": [
+        {
+          "critic": null,
+          "dimension": "overall",
+          "final_assessment": "not_assessable",
+          "item_id": "intro_clear_and_purposeful",
+          "points_earned": null,
+          "points_possible": null,
+          "rater": {
+            "assessment": "not_assessable",
+            "cited_event_ids": [],
+            "mechanical_intervention": null,
+            "original_assessment": "not_assessable",
+            "rationale": "The timeline contains no intro event showing the rep's name, company, or stated reason for the call."
+          },
+          "rubric_anchor": "Did the rep introduce themselves with name, company, AND a reason for the call? Cite the intro turn.",
+          "scored": false,
+          "weight": 1.0
+        },
+        {
+          "critic": {
+            "cited_event_ids": [
+              "fp01_q2",
+              "fp01_q3"
+            ],
+            "counter_evidence": "fp01_q2 ('Wie groß ist Ihr Außendienstteam gerade?') is a factual/closed question seeking a number, not an open-ended exploratory question; with fp01_q3 already disqualified as closed, only fp01_q1 genuinely qualifies as open-ended, leaving the rep one short of the required two.",
+            "from_assessment": "partial",
+            "to_assessment": "no",
+            "verdict": "downgrade_to_no"
+          },
+          "dimension": "discovery",
+          "final_assessment": "no",
+          "item_id": "asked_2_plus_open_questions",
+          "points_earned": 0.0,
+          "points_possible": 2.0,
+          "rater": {
+            "assessment": "partial",
+            "cited_event_ids": [
+              "fp01_q1",
+              "fp01_q2",
+              "fp01_q3"
+            ],
+            "mechanical_intervention": null,
+            "original_assessment": "partial",
+            "rationale": "Two open questions were asked (fp01_q1 and fp01_q2), but fp01_q3 is a closed yes/no question, so only two of the three qualify as genuinely open-ended."
+          },
+          "rubric_anchor": "Did the rep ask at least 2 distinct OPEN-ended questions to the prospect? Cite each question event.",
+          "scored": true,
+          "weight": 2.0
+        },
+        {
+          "critic": {
+            "cited_event_ids": [
+              "fp01_pp1"
+            ],
+            "counter_evidence": "fp01_pp1 unambiguously records the prospect stating a concrete, self-articulated pain (manual review of 30 calls per week, insufficient time), which is exactly what the rubric requires.",
+            "from_assessment": "yes",
+            "to_assessment": "yes",
+            "verdict": "confirm"
+          },
+          "dimension": "discovery",
+          "final_assessment": "yes",
+          "item_id": "pain_or_goal_surfaced",
+          "points_earned": 2.0,
+          "points_possible": 2.0,
+          "rater": {
+            "assessment": "yes",
+            "cited_event_ids": [
+              "fp01_pp1"
+            ],
+            "mechanical_intervention": null,
+            "original_assessment": "yes",
+            "rationale": "The prospect explicitly articulated a pain: needing to manually review 30 calls per week without sufficient time."
+          },
+          "rubric_anchor": "Was at least one prospect pain, goal, or current-state problem captured? Cite the pain_point or goal event.",
+          "scored": true,
+          "weight": 2.0
+        },
+        {
+          "critic": null,
+          "dimension": "discovery",
+          "final_assessment": "no",
+          "item_id": "paraphrased_or_summarised",
+          "points_earned": 0.0,
+          "points_possible": 1.0,
+          "rater": {
+            "assessment": "no",
+            "cited_event_ids": [],
+            "mechanical_intervention": null,
+            "original_assessment": "no",
+            "rationale": "No event in the timeline shows the rep paraphrasing or summarising the prospect's pain or any other answer back to them."
+          },
+          "rubric_anchor": "Did the rep paraphrase or summarise back a prospect answer at least once to confirm understanding? Cite the rep turn.",
+          "scored": true,
+          "weight": 1.0
+        },
+        {
+          "critic": {
+            "cited_event_ids": [
+              "fp01_c1",
+              "fp01_q3"
+            ],
+            "counter_evidence": "The timeline shows only two substantive prospect turns (fp01_pp1 and fp01_obj1) against a rep who pivoted immediately to a product claim (fp01_c1) after the first prospect answer and asked a closed demo question (fp01_q3) rather than exploring further; with so few prospect turns and the rep filling space with a claim, the balance does not meet even a partial threshold.",
+            "from_assessment": "partial",
+            "to_assessment": "no",
+            "verdict": "downgrade_to_no"
+          },
+          "dimension": "overall",
+          "final_assessment": "no",
+          "item_id": "talk_listen_balance_reasonable",
+          "points_earned": 0.0,
+          "points_possible": 1.0,
+          "rater": {
+            "assessment": "partial",
+            "cited_event_ids": [
+              "fp01_pp1",
+              "fp01_obj1"
+            ],
+            "mechanical_intervention": null,
+            "original_assessment": "partial",
+            "rationale": "The prospect contributed at least two substantive turns, but the rep moved into a product claim (fp01_c1) after the pain was surfaced rather than continuing to explore, suggesting limited listening depth."
+          },
+          "rubric_anchor": "Did the prospect contribute substantive turns (beyond yes/no), and did the rep avoid monologuing? Use the timeline question/answer pairs as evidence; if the prospect never gave a substantive answer, mark 'no'.",
+          "scored": true,
+          "weight": 1.0
+        },
+        {
+          "critic": null,
+          "dimension": "objection_handling",
+          "final_assessment": "no",
+          "item_id": "objection_acknowledged_before_answered",
+          "points_earned": 0.0,
+          "points_possible": 2.0,
+          "rater": {
+            "assessment": "no",
+            "cited_event_ids": [
+              "fp01_obj1"
+            ],
+            "mechanical_intervention": null,
+            "original_assessment": "no",
+            "rationale": "The prospect raised a budget objection at fp01_obj1, but the next recorded rep event (fp01_q3) moves straight to a demo pitch with no acknowledgment or validation of the objection."
+          },
+          "rubric_anchor": "When the prospect raised an objection or pushback, did the rep verbally acknowledge or validate it BEFORE moving to a response? Cite the objection event(s) from the timeline.",
+          "scored": true,
+          "weight": 2.0
+        },
+        {
+          "critic": {
+            "cited_event_ids": [
+              "fp01_co1"
+            ],
+            "counter_evidence": "fp01_co1 names a specific action (calendar invite), a clear owner (the rep), and a timeframe (next week), which is sufficient for partial credit — the rater correctly withheld a 'yes' for the missing exact date/time/agenda.",
+            "from_assessment": "partial",
+            "to_assessment": "partial",
+            "verdict": "confirm"
+          },
+          "dimension": "overall",
+          "final_assessment": "partial",
+          "item_id": "clear_next_step_proposed",
+          "points_earned": 1.0,
+          "points_possible": 2.0,
+          "rater": {
+            "assessment": "partial",
+            "cited_event_ids": [
+              "fp01_co1"
+            ],
+            "mechanical_intervention": null,
+            "original_assessment": "partial",
+            "rationale": "The rep committed to sending a calendar invite for next week, which names an owner and a rough timeframe but lacks a specific date, time, or agenda."
+          },
+          "rubric_anchor": "Did the rep propose a specific, concrete next step (named action + owner OR date) before the call ended? Cite the relevant commitment event(s).",
+          "scored": true,
+          "weight": 2.0
+        }
+      ],
+      "scores": {
+        "clamped_dimensions": [],
+        "final": {
+          "bant_coverage": null,
+          "demo_engagement": null,
+          "discovery": 40,
+          "objection_handling": 0,
+          "overall": 30
+        },
+        "pre_critic": {
+          "bant_coverage": null,
+          "demo_engagement": null,
+          "discovery": 60,
+          "objection_handling": 0,
+          "overall": 45
+        }
+      },
+      "telemetry": {
+        "critic": {
+          "clamped_dimensions": [],
+          "downgrade_count": 2,
+          "downgrade_rate": 0.5,
+          "downgrades_by_verdict": {
+            "downgrade_to_no": 2,
+            "downgrade_to_partial": 0,
+            "void_not_assessable": 0
+          },
+          "items_reviewed": 4,
+          "overall_delta": -15,
+          "score_after": {
+            "bant_coverage": null,
+            "demo_engagement": null,
+            "discovery": 40,
+            "objection_handling": 0,
+            "overall": 30
+          },
+          "score_before": {
+            "bant_coverage": null,
+            "demo_engagement": null,
+            "discovery": 60,
+            "objection_handling": 0,
+            "overall": 45
+          }
+        },
+        "items_total": 7,
+        "na_count": 0,
+        "not_assessable_count": 1,
+        "rater_mechanical_interventions": 0,
+        "scored_items": 6
+      },
+      "template_id": "generic_discovery",
+      "version": 1
+    },
+    "pipeline_version": "v3",
+    "coaching_point": {
+      "title": "Prospect raised a budget objection at 4:27 ('Budget für Q3 ist schon komplett vergeben').",
+      "cited_event_ids": [
+        "fp01_obj1"
+      ],
+      "what_you_said_event_id": "fp01_q3",
+      "should_have_said_text": "Was müsste passieren, damit das intern freigegeben wird, und wer entscheidet das?",
+      "drill": "Nächste 3 Calls: sobald das Thema auftaucht, erst die Klärungsfrage stellen, dann weiterführen."
+    }
+  },
+  "event_timeline": {
+    "version": 1,
+    "events_by_type": {
+      "questions": [
+        {
+          "event_id": "fp01_q1",
+          "timestamp_seconds": 38.0,
+          "verbatim_quote": "Wie reviewen Sie aktuell Ihre Sales-Calls — haben Sie einen strukturierten Prozess?",
+          "speaker": "rep",
+          "question_type": "open",
+          "answered": true,
+          "answer_quality": "substantive"
+        },
+        {
+          "event_id": "fp01_q2",
+          "timestamp_seconds": 112.0,
+          "verbatim_quote": "Wie groß ist Ihr Außendienstteam gerade?",
+          "speaker": "rep",
+          "question_type": "closed",
+          "answered": true,
+          "answer_quality": "substantive"
+        },
+        {
+          "event_id": "fp01_q3",
+          "timestamp_seconds": 385.0,
+          "verbatim_quote": "Hätten Sie Interesse, das in einer kurzen Demo zu sehen?",
+          "speaker": "rep",
+          "question_type": "closed",
+          "answered": true,
+          "answer_quality": "substantive"
+        }
+      ],
+      "pain_points": [
+        {
+          "event_id": "fp01_pp1",
+          "timestamp_seconds": 90.0,
+          "verbatim_quote": "Ich müsste jede Woche 30 Calls manuell reviewen — dafür fehlt mir die Zeit.",
+          "severity": "high"
+        }
+      ],
+      "objections": [
+        {
+          "event_id": "fp01_obj1",
+          "timestamp_seconds": 267.0,
+          "verbatim_quote": "Ehrlich gesagt, unser Budget für Q3 ist schon komplett vergeben. Ich sehe da gerade keinen Spielraum.",
+          "objection_type": "budget",
+          "acknowledged_by_rep": false,
+          "addressed": false,
+          "resolved": false
+        }
+      ],
+      "claims": [
+        {
+          "event_id": "fp01_c1",
+          "timestamp_seconds": 175.0,
+          "verbatim_quote": "Numi analysiert jeden Call automatisch und liefert Coaching-Feedback innerhalb von Minuten.",
+          "claim_type": "feature",
+          "quantified": false
+        }
+      ],
+      "commitments": [
+        {
+          "event_id": "fp01_co1",
+          "timestamp_seconds": 440.0,
+          "verbatim_quote": "Ich schicke Ihnen eine Kalendereinladung für nächste Woche.",
+          "speaker": "rep",
+          "strength": 0.3,
+          "has_date": false,
+          "has_owner": true
+        }
+      ]
+    },
+    "flat": [
+      {
+        "type": "question",
+        "event_id": "fp01_q1",
+        "timestamp_seconds": 38.0,
+        "verbatim_quote": "Wie reviewen Sie aktuell Ihre Sales-Calls — haben Sie einen strukturierten Prozess?",
+        "speaker": "rep",
+        "question_type": "open",
+        "answered": true,
+        "answer_quality": "substantive"
+      },
+      {
+        "type": "pain_point",
+        "event_id": "fp01_pp1",
+        "timestamp_seconds": 90.0,
+        "verbatim_quote": "Ich müsste jede Woche 30 Calls manuell reviewen — dafür fehlt mir die Zeit.",
+        "severity": "high"
+      },
+      {
+        "type": "question",
+        "event_id": "fp01_q2",
+        "timestamp_seconds": 112.0,
+        "verbatim_quote": "Wie groß ist Ihr Außendienstteam gerade?",
+        "speaker": "rep",
+        "question_type": "closed",
+        "answered": true,
+        "answer_quality": "substantive"
+      },
+      {
+        "type": "claim",
+        "event_id": "fp01_c1",
+        "timestamp_seconds": 175.0,
+        "verbatim_quote": "Numi analysiert jeden Call automatisch und liefert Coaching-Feedback innerhalb von Minuten.",
+        "claim_type": "feature",
+        "quantified": false
+      },
+      {
+        "type": "objection",
+        "event_id": "fp01_obj1",
+        "timestamp_seconds": 267.0,
+        "verbatim_quote": "Ehrlich gesagt, unser Budget für Q3 ist schon komplett vergeben. Ich sehe da gerade keinen Spielraum.",
+        "objection_type": "budget",
+        "acknowledged_by_rep": false,
+        "addressed": false,
+        "resolved": false
+      },
+      {
+        "type": "question",
+        "event_id": "fp01_q3",
+        "timestamp_seconds": 385.0,
+        "verbatim_quote": "Hätten Sie Interesse, das in einer kurzen Demo zu sehen?",
+        "speaker": "rep",
+        "question_type": "closed",
+        "answered": true,
+        "answer_quality": "substantive"
+      },
+      {
+        "type": "commitment",
+        "event_id": "fp01_co1",
+        "timestamp_seconds": 440.0,
+        "verbatim_quote": "Ich schicke Ihnen eine Kalendereinladung für nächste Woche.",
+        "speaker": "rep",
+        "strength": 0.3,
+        "has_date": false,
+        "has_owner": true
+      }
+    ]
+  },
+  "rubrics": {
+    "assessments": [
+      {
+        "assessment": "not_assessable",
+        "cited_event_ids": [],
+        "item_id": "intro_clear_and_purposeful",
+        "original_assessment": "not_assessable",
+        "rationale": "The timeline contains no intro event showing the rep's name, company, or stated reason for the call.",
+        "rubric_anchor": "Did the rep introduce themselves with name, company, AND a reason for the call? Cite the intro turn."
+      },
+      {
+        "assessment": "no",
+        "cited_event_ids": [
+          "fp01_q1",
+          "fp01_q2",
+          "fp01_q3"
+        ],
+        "critic_cited_event_ids": [
+          "fp01_q2",
+          "fp01_q3"
+        ],
+        "critic_counter_evidence": "fp01_q2 ('Wie groß ist Ihr Außendienstteam gerade?') is a factual/closed question seeking a number, not an open-ended exploratory question; with fp01_q3 already disqualified as closed, only fp01_q1 genuinely qualifies as open-ended, leaving the rep one short of the required two.",
+        "item_id": "asked_2_plus_open_questions",
+        "original_assessment": "partial",
+        "pre_critic_assessment": "partial",
+        "rationale": "Two open questions were asked (fp01_q1 and fp01_q2), but fp01_q3 is a closed yes/no question, so only two of the three qualify as genuinely open-ended.",
+        "rubric_anchor": "Did the rep ask at least 2 distinct OPEN-ended questions to the prospect? Cite each question event."
+      },
+      {
+        "assessment": "yes",
+        "cited_event_ids": [
+          "fp01_pp1"
+        ],
+        "item_id": "pain_or_goal_surfaced",
+        "original_assessment": "yes",
+        "rationale": "The prospect explicitly articulated a pain: needing to manually review 30 calls per week without sufficient time.",
+        "rubric_anchor": "Was at least one prospect pain, goal, or current-state problem captured? Cite the pain_point or goal event."
+      },
+      {
+        "assessment": "no",
+        "cited_event_ids": [],
+        "item_id": "paraphrased_or_summarised",
+        "original_assessment": "no",
+        "rationale": "No event in the timeline shows the rep paraphrasing or summarising the prospect's pain or any other answer back to them.",
+        "rubric_anchor": "Did the rep paraphrase or summarise back a prospect answer at least once to confirm understanding? Cite the rep turn."
+      },
+      {
+        "assessment": "no",
+        "cited_event_ids": [
+          "fp01_pp1",
+          "fp01_obj1"
+        ],
+        "critic_cited_event_ids": [
+          "fp01_c1",
+          "fp01_q3"
+        ],
+        "critic_counter_evidence": "The timeline shows only two substantive prospect turns (fp01_pp1 and fp01_obj1) against a rep who pivoted immediately to a product claim (fp01_c1) after the first prospect answer and asked a closed demo question (fp01_q3) rather than exploring further; with so few prospect turns and the rep filling space with a claim, the balance does not meet even a partial threshold.",
+        "item_id": "talk_listen_balance_reasonable",
+        "original_assessment": "partial",
+        "pre_critic_assessment": "partial",
+        "rationale": "The prospect contributed at least two substantive turns, but the rep moved into a product claim (fp01_c1) after the pain was surfaced rather than continuing to explore, suggesting limited listening depth.",
+        "rubric_anchor": "Did the prospect contribute substantive turns (beyond yes/no), and did the rep avoid monologuing? Use the timeline question/answer pairs as evidence; if the prospect never gave a substantive answer, mark 'no'."
+      },
+      {
+        "assessment": "no",
+        "cited_event_ids": [
+          "fp01_obj1"
+        ],
+        "item_id": "objection_acknowledged_before_answered",
+        "original_assessment": "no",
+        "rationale": "The prospect raised a budget objection at fp01_obj1, but the next recorded rep event (fp01_q3) moves straight to a demo pitch with no acknowledgment or validation of the objection.",
+        "rubric_anchor": "When the prospect raised an objection or pushback, did the rep verbally acknowledge or validate it BEFORE moving to a response? Cite the objection event(s) from the timeline."
+      },
+      {
+        "assessment": "partial",
+        "cited_event_ids": [
+          "fp01_co1"
+        ],
+        "item_id": "clear_next_step_proposed",
+        "original_assessment": "partial",
+        "rationale": "The rep committed to sending a calendar invite for next week, which names an owner and a rough timeframe but lacks a specific date, time, or agenda.",
+        "rubric_anchor": "Did the rep propose a specific, concrete next step (named action + owner OR date) before the call ended? Cite the relevant commitment event(s)."
+      }
+    ],
+    "call_type": "discovery",
+    "critic_clamped_dimensions": [],
+    "items": [
+      {
+        "description": "Did the rep introduce themselves with name, company, AND a reason for the call? Cite the intro turn.",
+        "dimension": "overall",
+        "id": "intro_clear_and_purposeful",
+        "weight": 1.0
+      },
+      {
+        "description": "Did the rep ask at least 2 distinct OPEN-ended questions to the prospect? Cite each question event.",
+        "dimension": "discovery",
+        "id": "asked_2_plus_open_questions",
+        "weight": 2.0
+      },
+      {
+        "description": "Was at least one prospect pain, goal, or current-state problem captured? Cite the pain_point or goal event.",
+        "dimension": "discovery",
+        "id": "pain_or_goal_surfaced",
+        "weight": 2.0
+      },
+      {
+        "description": "Did the rep paraphrase or summarise back a prospect answer at least once to confirm understanding? Cite the rep turn.",
+        "dimension": "discovery",
+        "id": "paraphrased_or_summarised",
+        "weight": 1.0
+      },
+      {
+        "description": "Did the prospect contribute substantive turns (beyond yes/no), and did the rep avoid monologuing? Use the timeline question/answer pairs as evidence; if the prospect never gave a substantive answer, mark 'no'.",
+        "dimension": "overall",
+        "id": "talk_listen_balance_reasonable",
+        "weight": 1.0
+      },
+      {
+        "description": "When the prospect raised an objection or pushback, did the rep verbally acknowledge or validate it BEFORE moving to a response? Cite the objection event(s) from the timeline.",
+        "dimension": "objection_handling",
+        "id": "objection_acknowledged_before_answered",
+        "weight": 2.0
+      },
+      {
+        "description": "Did the rep propose a specific, concrete next step (named action + owner OR date) before the call ended? Cite the relevant commitment event(s).",
+        "dimension": "overall",
+        "id": "clear_next_step_proposed",
+        "weight": 2.0
+      }
+    ],
+    "pack_name": "Generic discovery",
+    "pack_version": 1,
+    "scores": {
+      "bant_coverage": null,
+      "demo_engagement": null,
+      "discovery": 40,
+      "objection_handling": 0,
+      "overall": 30
+    },
+    "template_id": "generic_discovery",
+    "version": 3
+  },
+  "critic_deltas": {
+    "model": "claude-sonnet-4-6",
+    "stats": {
+      "clamped_dimensions": [],
+      "downgrade_count": 2,
+      "downgrade_rate": 0.5,
+      "downgrades_by_verdict": {
+        "downgrade_to_no": 2,
+        "downgrade_to_partial": 0,
+        "void_not_assessable": 0
+      },
+      "items_reviewed": 4,
+      "overall_delta": -15,
+      "score_after": {
+        "bant_coverage": null,
+        "demo_engagement": null,
+        "discovery": 40,
+        "objection_handling": 0,
+        "overall": 30
+      },
+      "score_before": {
+        "bant_coverage": null,
+        "demo_engagement": null,
+        "discovery": 60,
+        "objection_handling": 0,
+        "overall": 45
+      }
+    },
+    "verdicts": [
+      {
+        "cited_event_ids": [
+          "fp01_q2",
+          "fp01_q3"
+        ],
+        "counter_evidence": "fp01_q2 ('Wie groß ist Ihr Außendienstteam gerade?') is a factual/closed question seeking a number, not an open-ended exploratory question; with fp01_q3 already disqualified as closed, only fp01_q1 genuinely qualifies as open-ended, leaving the rep one short of the required two.",
+        "disagreement": "downgrade_to_no",
+        "from_assessment": "partial",
+        "item_id": "asked_2_plus_open_questions",
+        "to_assessment": "no"
+      },
+      {
+        "cited_event_ids": [
+          "fp01_pp1"
+        ],
+        "counter_evidence": "fp01_pp1 unambiguously records the prospect stating a concrete, self-articulated pain (manual review of 30 calls per week, insufficient time), which is exactly what the rubric requires.",
+        "disagreement": "confirm",
+        "from_assessment": "yes",
+        "item_id": "pain_or_goal_surfaced",
+        "to_assessment": "yes"
+      },
+      {
+        "cited_event_ids": [
+          "fp01_c1",
+          "fp01_q3"
+        ],
+        "counter_evidence": "The timeline shows only two substantive prospect turns (fp01_pp1 and fp01_obj1) against a rep who pivoted immediately to a product claim (fp01_c1) after the first prospect answer and asked a closed demo question (fp01_q3) rather than exploring further; with so few prospect turns and the rep filling space with a claim, the balance does not meet even a partial threshold.",
+        "disagreement": "downgrade_to_no",
+        "from_assessment": "partial",
+        "item_id": "talk_listen_balance_reasonable",
+        "to_assessment": "no"
+      },
+      {
+        "cited_event_ids": [
+          "fp01_co1"
+        ],
+        "counter_evidence": "fp01_co1 names a specific action (calendar invite), a clear owner (the rep), and a timeframe (next week), which is sufficient for partial credit — the rater correctly withheld a 'yes' for the missing exact date/time/agenda.",
+        "disagreement": "confirm",
+        "from_assessment": "partial",
+        "item_id": "clear_next_step_proposed",
+        "to_assessment": "partial"
+      }
+    ],
+    "version": 2
+  }
+}

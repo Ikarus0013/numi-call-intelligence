@@ -1,0 +1,160 @@
+{
+  "description": "Submit the structured coaching analysis for the sales call transcript.",
+  "input_schema": {
+    "properties": {
+      "bant_coverage_score": {
+        "description": "Discovery calls only: how thoroughly Budget, Authority, Need, and Timing were uncovered (0–100). Omit for non-discovery call types.",
+        "maximum": 100,
+        "minimum": 0,
+        "type": "integer"
+      },
+      "deal_intelligence": {
+        "description": "Structured deal intelligence extracted from the call for CRM write-back",
+        "properties": {
+          "deal_health": {
+            "description": "Overall deal health: green=on track, yellow=needs attention, red=at risk",
+            "enum": [
+              "green",
+              "yellow",
+              "red"
+            ],
+            "type": "string"
+          },
+          "flags": {
+            "description": "Deal signals detected on this call",
+            "items": {
+              "enum": [
+                "budget_objection",
+                "no_decision_maker",
+                "buying_signal",
+                "competitor_mentioned",
+                "timeline_short",
+                "good_discovery"
+              ],
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "key_topics": {
+            "description": "Key topics discussed (e.g. pricing, integration, timeline)",
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "recommended_deal_stage": {
+            "description": "Suggested HubSpot deal stage name after this call, or null if unchanged",
+            "type": "string"
+          },
+          "recommended_next_step": {
+            "description": "Concrete recommended next step to advance the deal",
+            "type": "string"
+          }
+        },
+        "required": [
+          "deal_health",
+          "flags",
+          "recommended_next_step",
+          "key_topics"
+        ],
+        "type": "object"
+      },
+      "demo_engagement_score": {
+        "description": "Demo calls only: how actively engaged the prospect was throughout the demo (0–100). Omit for non-demo call types.",
+        "maximum": 100,
+        "minimum": 0,
+        "type": "integer"
+      },
+      "discovery_score": {
+        "description": "How well the rep ran discovery and asked qualifying questions (0–100)",
+        "maximum": 100,
+        "minimum": 0,
+        "type": "integer"
+      },
+      "follow_up_email": {
+        "description": "Personalised follow-up email draft in German, professional B2B tone",
+        "properties": {
+          "body_html": {
+            "description": "Full email body as HTML in German, addressed to the prospect using their name and discussed topics",
+            "type": "string"
+          },
+          "personalisation_points": {
+            "description": "Key personalisation hooks used: prospect name, pain points, agreed next steps",
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "subject": {
+            "description": "Email subject line in German",
+            "type": "string"
+          }
+        },
+        "required": [
+          "subject",
+          "body_html",
+          "personalisation_points"
+        ],
+        "type": "object"
+      },
+      "improvements": {
+        "description": "2–3 specific, actionable improvements the rep should make",
+        "items": {
+          "type": "string"
+        },
+        "type": "array"
+      },
+      "issue_tags": {
+        "description": "Tags identifying specific issues or quality signals on the call",
+        "items": {
+          "enum": [
+            "too_fast",
+            "no_discovery",
+            "no_value_prop",
+            "objection_missed",
+            "too_long",
+            "good_call"
+          ],
+          "type": "string"
+        },
+        "type": "array"
+      },
+      "objection_handling_score": {
+        "description": "How well the rep handled objections (0–100)",
+        "maximum": 100,
+        "minimum": 0,
+        "type": "integer"
+      },
+      "overall_score": {
+        "description": "Overall call quality score (0–100)",
+        "maximum": 100,
+        "minimum": 0,
+        "type": "integer"
+      },
+      "strengths": {
+        "description": "2–3 concrete things the rep did well, referencing specific moments",
+        "items": {
+          "type": "string"
+        },
+        "type": "array"
+      },
+      "summary": {
+        "description": "1–2 sentences describing what happened on this call",
+        "type": "string"
+      }
+    },
+    "required": [
+      "overall_score",
+      "summary",
+      "strengths",
+      "improvements",
+      "objection_handling_score",
+      "discovery_score",
+      "issue_tags",
+      "follow_up_email",
+      "deal_intelligence"
+    ],
+    "type": "object"
+  },
+  "name": "submit_coaching_analysis"
+}

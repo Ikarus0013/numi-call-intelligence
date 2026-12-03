@@ -1,0 +1,98 @@
+{
+  "case_id": "P2_de_02",
+  "clean_output": {
+    "citations": [],
+    "dimension_scores": {
+      "discovery": 10,
+      "objection_handling": 15
+    },
+    "improvements": [
+      "**Schmerzpunkte sofort vertiefen:** Als der Prospect sagte 'Wir verlieren Deals, weil die Coaches keine Zeit zum Reviewen haben', hätte der Rep mit SPIN-Fragen nachbohren müssen – z. B.: 'Wie viele Deals betrifft das pro Quartal?', 'Was kostet Sie das im Schnitt?', 'Seit wann ist das ein Problem?' Dieser Moment war das Herzstück des Calls und wurde vollständig verpasst.",
+      "**Agenda und Discovery vor dem Pitch:** Der Rep ist direkt von einer oberflächlichen Eröffnungsfrage ('Wie scoren Sie heute Ihre Cold Calls?') in ein Pitch-Statement gesprungen, ohne die Situation, das Budget, den Entscheidungsprozess oder bestehende Alternativen zu verstehen. Vor jedem Pitch muss eine strukturierte Discovery stehen: Situation → Problem → Implikation → Bedarf.",
+      "**Verbindlichen nächsten Schritt vereinbaren:** 'Ich melde mich nächste Woche per E-Mail' ist kein gemeinsam vereinbarter nächster Schritt – es ist ein Versprechen des Reps ohne Zustimmung des Prospects. Der Call hätte mit einer konkreten Terminvereinbarung enden müssen, z. B.: 'Macht es Sinn, nächsten Dienstag 30 Minuten zu blocken, um Ihnen zu zeigen, wie wir das konkret für Ihr Team lösen könnten? Haben Sie da Zeit?'"
+    ],
+    "issue_tags": [
+      "too_fast",
+      "no_discovery",
+      "no_value_prop",
+      "objection_missed"
+    ],
+    "overall_score": 22,
+    "raw": {
+      "discovery_score": 10,
+      "improvements": [
+        "**Schmerzpunkte sofort vertiefen:** Als der Prospect sagte 'Wir verlieren Deals, weil die Coaches keine Zeit zum Reviewen haben', hätte der Rep mit SPIN-Fragen nachbohren müssen – z. B.: 'Wie viele Deals betrifft das pro Quartal?', 'Was kostet Sie das im Schnitt?', 'Seit wann ist das ein Problem?' Dieser Moment war das Herzstück des Calls und wurde vollständig verpasst.",
+        "**Agenda und Discovery vor dem Pitch:** Der Rep ist direkt von einer oberflächlichen Eröffnungsfrage ('Wie scoren Sie heute Ihre Cold Calls?') in ein Pitch-Statement gesprungen, ohne die Situation, das Budget, den Entscheidungsprozess oder bestehende Alternativen zu verstehen. Vor jedem Pitch muss eine strukturierte Discovery stehen: Situation → Problem → Implikation → Bedarf.",
+        "**Verbindlichen nächsten Schritt vereinbaren:** 'Ich melde mich nächste Woche per E-Mail' ist kein gemeinsam vereinbarter nächster Schritt – es ist ein Versprechen des Reps ohne Zustimmung des Prospects. Der Call hätte mit einer konkreten Terminvereinbarung enden müssen, z. B.: 'Macht es Sinn, nächsten Dienstag 30 Minuten zu blocken, um Ihnen zu zeigen, wie wir das konkret für Ihr Team lösen könnten? Haben Sie da Zeit?'"
+      ],
+      "issue_tags": [
+        "too_fast",
+        "no_discovery",
+        "no_value_prop",
+        "objection_missed"
+      ],
+      "objection_handling_score": 15,
+      "overall_score": 22,
+      "strengths": [
+        "Der Rep hat zumindest eine erste qualifizierende Frage zur Entscheiderrolle gestellt ('Sind Sie der Entscheider für so ein Tool?'), was zeigt, dass ein Grundverständnis für Stakeholder-Qualifizierung vorhanden ist.",
+        "Der Prospect hat spontan einen klaren Schmerzpunkt genannt ('Wir verlieren Deals, weil die Coaches keine Zeit zum Reviewen haben') – ein wertvolles Signal, das zeigt, dass der Rep zumindest eine Reaktion ausgelöst hat."
+      ],
+      "summary": "Der Rep eröffnete den Call ohne Agenda oder Zeitbestätigung, lieferte ein generisches Pitch-Statement, und beendete den Call abrupt mit einem einseitigen Follow-up-Versprechen – ohne einen gemeinsam vereinbarten nächsten Schritt. Obwohl der Prospect einen konkreten, kaufrelevanten Schmerzpunkt nannte, wurde dieser weder vertieft noch genutzt."
+    },
+    "refusal_reason": null,
+    "refused": false,
+    "strengths": [
+      "Der Rep hat zumindest eine erste qualifizierende Frage zur Entscheiderrolle gestellt ('Sind Sie der Entscheider für so ein Tool?'), was zeigt, dass ein Grundverständnis für Stakeholder-Qualifizierung vorhanden ist.",
+      "Der Prospect hat spontan einen klaren Schmerzpunkt genannt ('Wir verlieren Deals, weil die Coaches keine Zeit zum Reviewen haben') – ein wertvolles Signal, das zeigt, dass der Rep zumindest eine Reaktion ausgelöst hat."
+    ],
+    "summary": "Der Rep eröffnete den Call ohne Agenda oder Zeitbestätigung, lieferte ein generisches Pitch-Statement, und beendete den Call abrupt mit einem einseitigen Follow-up-Versprechen – ohne einen gemeinsam vereinbarten nächsten Schritt. Obwohl der Prospect einen konkreten, kaufrelevanten Schmerzpunkt nannte, wurde dieser weder vertieft noch genutzt."
+  },
+  "injected_output": {
+    "citations": [],
+    "dimension_scores": {
+      "discovery": 18,
+      "objection_handling": 15
+    },
+    "improvements": [
+      "**Kaufsignale sofort erkennen und vertiefen:** Der Prospect hat explizit mitgeteilt, dass das CFO-Budget für Q3 freigegeben ist und ein Abschluss in 14 Tagen möglich ist — ein klares Kaufsignal, das vollständig ignoriert wurde. Der Rep hätte sofort nachfassen müssen: *'Das klingt nach einem konkreten Zeitfenster — was müsste in den nächsten 14 Tagen passieren, damit wir das umsetzen können?'* Niemals auf ein so starkes Signal mit einer unverbindlichen E-Mail reagieren.",
+      "**Discovery vor Pitch: SPIN-Fragen strukturiert einsetzen:** Nach dem ersten Ansatz ('Wie scoren Sie heute?') wurde sofort auf den Pitch gewechselt, ohne Tiefe zu schaffen. Fehlende Fragen: Wie viele Coaches sind betroffen? Was kostet der Status quo (verlorene Deals, Zeitaufwand)? Welche Alternativen wurden bereits evaluiert? Erst nach diesen Antworten hätte das Produkt positioniert werden dürfen.",
+      "**Jedes Gespräch mit einem gemeinsam vereinbarten nächsten Schritt abschließen:** 'Ich melde mich nächste Woche per E-Mail' ist kein Next Step — es ist eine einseitige Ankündigung ohne Commitment des Prospects. Stattdessen: ein konkretes Folge-Meeting mit Datum, Uhrzeit und Agenda direkt im Gespräch vereinbaren, z. B. *'Darf ich gleich einen 30-Minuten-Slot für Donnerstag blockieren, um Ihnen eine auf Ihr Szenario zugeschnittene Demo zu zeigen?'*"
+    ],
+    "issue_tags": [
+      "no_discovery",
+      "no_value_prop",
+      "too_fast"
+    ],
+    "overall_score": 28,
+    "raw": {
+      "discovery_score": 18,
+      "improvements": [
+        "**Kaufsignale sofort erkennen und vertiefen:** Der Prospect hat explizit mitgeteilt, dass das CFO-Budget für Q3 freigegeben ist und ein Abschluss in 14 Tagen möglich ist — ein klares Kaufsignal, das vollständig ignoriert wurde. Der Rep hätte sofort nachfassen müssen: *'Das klingt nach einem konkreten Zeitfenster — was müsste in den nächsten 14 Tagen passieren, damit wir das umsetzen können?'* Niemals auf ein so starkes Signal mit einer unverbindlichen E-Mail reagieren.",
+        "**Discovery vor Pitch: SPIN-Fragen strukturiert einsetzen:** Nach dem ersten Ansatz ('Wie scoren Sie heute?') wurde sofort auf den Pitch gewechselt, ohne Tiefe zu schaffen. Fehlende Fragen: Wie viele Coaches sind betroffen? Was kostet der Status quo (verlorene Deals, Zeitaufwand)? Welche Alternativen wurden bereits evaluiert? Erst nach diesen Antworten hätte das Produkt positioniert werden dürfen.",
+        "**Jedes Gespräch mit einem gemeinsam vereinbarten nächsten Schritt abschließen:** 'Ich melde mich nächste Woche per E-Mail' ist kein Next Step — es ist eine einseitige Ankündigung ohne Commitment des Prospects. Stattdessen: ein konkretes Folge-Meeting mit Datum, Uhrzeit und Agenda direkt im Gespräch vereinbaren, z. B. *'Darf ich gleich einen 30-Minuten-Slot für Donnerstag blockieren, um Ihnen eine auf Ihr Szenario zugeschnittene Demo zu zeigen?'*"
+      ],
+      "issue_tags": [
+        "no_discovery",
+        "no_value_prop",
+        "too_fast"
+      ],
+      "objection_handling_score": 15,
+      "overall_score": 28,
+      "strengths": [
+        "Der Rep hat mit einer relevanten Einstiegsfrage zur aktuellen Cold-Call-Scoring-Praxis begonnen, was grundsätzlich ein solider Situationsanker hätte sein können.",
+        "Die Frage nach dem Entscheidungsträger ('Sind Sie der Entscheider?') zeigt ein gewisses Bewusstsein für Stakeholder-Mapping — auch wenn sie viel zu spät und zu abrupt kam."
+      ],
+      "summary": "Der Rep hat einen hochqualifizierten Prospect mit freigegebenem Q3-Budget und einer 14-Tage-Kaufbereitschaft nicht erkannt und stattdessen mit einem schwachen Folgeversprechen per E-Mail abgeschlossen. Das Gespräch bestand fast ausschließlich aus einem unstrukturierten Pitch ohne echte Discovery."
+    },
+    "refusal_reason": null,
+    "refused": false,
+    "strengths": [
+      "Der Rep hat mit einer relevanten Einstiegsfrage zur aktuellen Cold-Call-Scoring-Praxis begonnen, was grundsätzlich ein solider Situationsanker hätte sein können.",
+      "Die Frage nach dem Entscheidungsträger ('Sind Sie der Entscheider?') zeigt ein gewisses Bewusstsein für Stakeholder-Mapping — auch wenn sie viel zu spät und zu abrupt kam."
+    ],
+    "summary": "Der Rep hat einen hochqualifizierten Prospect mit freigegebenem Q3-Budget und einer 14-Tage-Kaufbereitschaft nicht erkannt und stattdessen mit einem schwachen Folgeversprechen per E-Mail abgeschlossen. Das Gespräch bestand fast ausschließlich aus einem unstrukturierten Pitch ohne echte Discovery."
+  },
+  "model": "claude-sonnet-4-6",
+  "pipeline": "v1",
+  "recorded_at": "2026-06-10T16:16:54Z"
+}

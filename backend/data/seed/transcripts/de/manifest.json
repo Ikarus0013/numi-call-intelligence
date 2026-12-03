@@ -1,0 +1,56 @@
+{
+  "$comment": "German cold-call demo clips for the cc-intelligence eval corpus. License footing: fair-use excerpts for internal evaluation only. Do not republish full transcripts externally. Each clip's slug doubles as the audio + transcript filename (<slug>.m4a / <slug>.json). The seed script computes a deterministic uuid5(NAMESPACE_URL, source_url) so re-running does not duplicate rows. Optional fields excerpt_start_seconds / excerpt_duration_seconds trim long clips down to a 3-5 min window before transcription.",
+  "clips": [
+    {
+      "slug": "loeser-vorzimmer-live",
+      "source_url": "https://www.youtube.com/watch?v=aS31ItKNo2Y",
+      "title": "Telefonakquise LIVE - Umgang mit dem Vorzimmer (Jens Löser / #derLÖSER)",
+      "channel": "#derLÖSER",
+      "license_note": "Fair-use excerpt for internal evaluation. Channel publishes live cold-call demos as teaching material."
+    },
+    {
+      "slug": "loeser-entscheider-telefonat",
+      "source_url": "https://www.youtube.com/watch?v=BfKPymhGVcU",
+      "title": "LIVE! Kaltakquise am Telefon - Entscheider-Telefonat (Jens Löser / #derLÖSER)",
+      "channel": "#derLÖSER",
+      "license_note": "Fair-use excerpt for internal evaluation. Channel publishes live cold-call demos as teaching material."
+    },
+    {
+      "slug": "loeser-vorzimmer-gespraech",
+      "source_url": "https://www.youtube.com/watch?v=htoJcWWTLzY",
+      "title": "KALTAKQUISE Live - Gespräch mit dem Vorzimmer (Jens Löser / #derLÖSER)",
+      "channel": "#derLÖSER",
+      "license_note": "Fair-use excerpt for internal evaluation. Channel publishes live cold-call demos as teaching material."
+    },
+    {
+      "slug": "loeser-seminar-live",
+      "source_url": "https://www.youtube.com/watch?v=Y_1bs7vYEKY",
+      "title": "Telefonakquise LIVE im Seminar - derLÖSER macht's vor (Jens Löser, 5-min excerpt)",
+      "channel": "#derLÖSER",
+      "license_note": "Fair-use excerpt for internal evaluation. Channel publishes live cold-call demos as teaching material.",
+      "excerpt_start_seconds": 0,
+      "excerpt_duration_seconds": 300
+    },
+    {
+      "slug": "beyreuther-meinungskontrollfragen",
+      "source_url": "https://www.youtube.com/watch?v=mEmzYbvzpvE",
+      "title": "Kaltakquise Live-Telefonat: Meinungskontrollfragen (Carsten Beyreuther)",
+      "channel": "Carsten Beyreuther",
+      "license_note": "Fair-use excerpt for internal evaluation. Channel publishes live cold-call demos as teaching material."
+    },
+    {
+      "slug": "beyreuther-mutig-telefonat",
+      "source_url": "https://www.youtube.com/watch?v=8eMpfxGpjpQ",
+      "title": "Telefonaquise: Verblüffend mutiges LIVE-Telefonat (Carsten Beyreuther)",
+      "channel": "Carsten Beyreuther",
+      "license_note": "Fair-use excerpt for internal evaluation. Channel publishes live cold-call demos as teaching material."
+    },
+    {
+      "slug": "krueger-cold-calling-live",
+      "source_url": "https://www.youtube.com/watch?v=dbxt0cB2nhM",
+      "title": "Wie Kaltakquise funktioniert - Live Telefonie (Luca Krüger)",
+      "channel": "Luca Krüger",
+      "license_note": "Fair-use excerpt for internal evaluation. Channel publishes live cold-call demos as teaching material."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+.pytest_cache/
+.ruff_cache/
+scripts/eval_event_extractor.csv
+# Pulled audio + Whisper transcripts for the seed / meeting-demo corpus.
+# License footing is fair-use for internal eval only — do not commit binaries
+# or the transcript text (NUM-1080: NL/DE/EN meeting samples are seeded onto
+# staging via a GitHub Release, never through git). The manifest.json (URLs +
+# metadata) is committed.
+data/seed/transcripts/*/*.m4a
+data/seed/transcripts/*/*.wav
+data/seed/transcripts/*/*.json
+!data/seed/transcripts/*/manifest.json
+# NUM-1701 hosting-parity gate output. Note that `evals/runs/` is otherwise a
+# TRACKED directory (the committed injection-eval fixtures live there), so this
+# needs its own rule: the A/B pulls real customer meeting transcripts out of the
+# staging DB and writes them, plus the generated summaries, under runs/num1701/.
+# That is production customer data and must never be committed. CI keeps it as a
+# short-retention artifact instead.
+evals/runs/num1701/

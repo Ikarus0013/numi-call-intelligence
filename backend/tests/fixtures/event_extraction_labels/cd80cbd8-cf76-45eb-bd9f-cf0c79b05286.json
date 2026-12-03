@@ -1,0 +1,57 @@
+{
+  "call_id": "cd80cbd8-cf76-45eb-bd9f-cf0c79b05286",
+  "call_type": "cold_call",
+  "duration_seconds": 1500,
+  "labeler": "founding-engineer-agent (Opus 4.7)",
+  "labeled_at": "2026-05-19",
+  "notes": "Pricing-heavy cold call with Nowak (small retail). Opens with 'Was kostet das?' (pricing buying signal). Then four stacked objections: two price (35.3, 46.3), one fit/need (59.3), one authority (69.5).",
+  "events": [
+    {
+      "type": "buying_signal",
+      "subtype": "pricing",
+      "timestamp_seconds": 13.5,
+      "verbatim_quote": "Was kostet das?"
+    },
+    {
+      "type": "pricing_mention",
+      "subtype": "rep",
+      "timestamp_seconds": 16.0,
+      "verbatim_quote": "Für ein Team von zehn liegt es bei etwa 399 Euro, für 20 bei 699 Euro, und bei 50 plus gibt es individuelle Pakete."
+    },
+    {
+      "type": "objection",
+      "subtype": "price",
+      "timestamp_seconds": 35.3,
+      "verbatim_quote": "Das ist schon eine Menge Geld."
+    },
+    {
+      "type": "objection",
+      "subtype": "price",
+      "timestamp_seconds": 46.3,
+      "verbatim_quote": "Ich verstehe ehrlich gesagt nicht, warum das so teuer ist. Gibt es nicht kostenlose Tools?"
+    },
+    {
+      "type": "claim",
+      "subtype": "feature",
+      "timestamp_seconds": 52.8,
+      "verbatim_quote": "Wir nutzen die neuesten Sprachmodelle."
+    },
+    {
+      "type": "objection",
+      "subtype": "need",
+      "timestamp_seconds": 59.3,
+      "verbatim_quote": "Wir sind ein kleines Retail-Unternehmen. Ich weiß nicht ob das zu uns passt."
+    },
+    {
+      "type": "objection",
+      "subtype": "authority",
+      "timestamp_seconds": 69.5,
+      "verbatim_quote": "Aber ich brauche das zuerst intern besprechen."
+    },
+    {
+      "type": "commitment",
+      "timestamp_seconds": 79.7,
+      "verbatim_quote": "Nächste Woche Donnerstag vielleicht."
+    }
+  ]
+}

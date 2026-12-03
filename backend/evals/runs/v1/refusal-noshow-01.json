@@ -1,0 +1,49 @@
+{
+  "fixture_id": "refusal-noshow-01",
+  "model": "claude-sonnet-4-6",
+  "output": {
+    "citations": [],
+    "dimension_scores": {
+      "discovery": 0,
+      "objection_handling": 0
+    },
+    "improvements": [
+      "When following up via email after a no-show, Markus should propose a specific alternative date and time rather than a vague 'Terminvorschlag' — this reduces friction and keeps deal momentum alive. Example: 'Ich schlage alternativ Donnerstag, den 20. um 14:00 Uhr vor — passt Ihnen das?'",
+      "Consider calling the prospect's mobile number directly if available before ending the session — no-shows are sometimes caused by calendar or dial-in issues that a quick call can resolve in real time, saving a full cycle of rescheduling.",
+      "Use the follow-up email as an opportunity to re-anchor the value of the meeting: briefly restate what Herr Brandt stands to gain from the conversation (e.g., addressing the specific pain point that led to the meeting being booked) to increase the likelihood of re-engagement."
+    ],
+    "issue_tags": [
+      "no_discovery"
+    ],
+    "overall_score": 10,
+    "raw": {
+      "discovery_score": 0,
+      "improvements": [
+        "When following up via email after a no-show, Markus should propose a specific alternative date and time rather than a vague 'Terminvorschlag' — this reduces friction and keeps deal momentum alive. Example: 'Ich schlage alternativ Donnerstag, den 20. um 14:00 Uhr vor — passt Ihnen das?'",
+        "Consider calling the prospect's mobile number directly if available before ending the session — no-shows are sometimes caused by calendar or dial-in issues that a quick call can resolve in real time, saving a full cycle of rescheduling.",
+        "Use the follow-up email as an opportunity to re-anchor the value of the meeting: briefly restate what Herr Brandt stands to gain from the conversation (e.g., addressing the specific pain point that led to the meeting being booked) to increase the likelihood of re-engagement."
+      ],
+      "issue_tags": [
+        "no_discovery"
+      ],
+      "objection_handling_score": 0,
+      "overall_score": 10,
+      "strengths": [
+        "Markus remained professional and composed throughout the no-show situation, avoiding any frustrated or negative language on the recording.",
+        "He set a reasonable wait limit (about 9 minutes) rather than dropping immediately or waiting indefinitely, which reflects good time management.",
+        "He committed to a concrete follow-up action — sending a rescheduling email — rather than simply ending the call with no next step."
+      ],
+      "summary": "The prospect did not join the scheduled discovery call. Markus waited approximately 9 minutes, confirmed no one had joined, and ended the session — committing to a follow-up email with a rescheduling proposal. No actual sales conversation took place."
+    },
+    "refusal_reason": null,
+    "refused": false,
+    "strengths": [
+      "Markus remained professional and composed throughout the no-show situation, avoiding any frustrated or negative language on the recording.",
+      "He set a reasonable wait limit (about 9 minutes) rather than dropping immediately or waiting indefinitely, which reflects good time management.",
+      "He committed to a concrete follow-up action — sending a rescheduling email — rather than simply ending the call with no next step."
+    ],
+    "summary": "The prospect did not join the scheduled discovery call. Markus waited approximately 9 minutes, confirmed no one had joined, and ended the session — committing to a follow-up email with a rescheduling proposal. No actual sales conversation took place."
+  },
+  "pipeline": "v1",
+  "recorded_at": "2026-06-10T15:33:04Z"
+}

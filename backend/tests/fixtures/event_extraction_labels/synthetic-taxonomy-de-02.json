@@ -1,0 +1,81 @@
+{
+  "call_id": "synthetic-taxonomy-de-02",
+  "call_type": "closing",
+  "duration_seconds": 145.0,
+  "labeler": "founding-engineer",
+  "labeled_at": "2026-06-10",
+  "notes": "Synthetic NUM-847 fixture (negotiation/closing): discount round-trip, declined recording consent, reorg risk, contract deadline. Covers only the 9 new taxonomy types via covered_types.",
+  "covered_types": [
+    "rep_promise",
+    "timeline_statement",
+    "budget_mention",
+    "discount_moment",
+    "consent_moment",
+    "sensitive_data_flag",
+    "feature_request",
+    "risk_statement",
+    "meta_statement"
+  ],
+  "events": [
+    {
+      "type": "consent_moment",
+      "subtype": "recording",
+      "timestamp_seconds": 0.0,
+      "verbatim_quote": "Ich würde das Gespräch gern aufzeichnen, wäre das okay für Sie?"
+    },
+    {
+      "type": "meta_statement",
+      "subtype": "agenda",
+      "timestamp_seconds": 18.0,
+      "verbatim_quote": "heute geht es um das finale Angebot und die Vertragslaufzeit"
+    },
+    {
+      "type": "discount_moment",
+      "subtype": "discount_requested",
+      "timestamp_seconds": 30.0,
+      "verbatim_quote": "Bei der Laufzeit von 24 Monaten brauchen wir noch einen Nachlass, sonst bekomme ich das intern nicht durch."
+    },
+    {
+      "type": "discount_moment",
+      "subtype": "discount_offered",
+      "timestamp_seconds": 48.0,
+      "verbatim_quote": "Ich kann Ihnen zehn Prozent Rabatt anbieten, wenn wir die Laufzeit auf 36 Monate erhöhen."
+    },
+    {
+      "type": "budget_mention",
+      "subtype": "currency_amount",
+      "timestamp_seconds": 62.0,
+      "verbatim_quote": "Unser Einkauf hat für das Projekt 40.000 Euro freigegeben."
+    },
+    {
+      "type": "risk_statement",
+      "subtype": "reorg",
+      "timestamp_seconds": 75.0,
+      "verbatim_quote": "steht bei uns im Januar eine Umstrukturierung an, da werden Projekte teilweise eingefroren"
+    },
+    {
+      "type": "timeline_statement",
+      "subtype": "contract",
+      "timestamp_seconds": 90.0,
+      "verbatim_quote": "Der Vertrag müsste deshalb noch dieses Jahr unterschrieben werden, am besten bis Mitte Dezember."
+    },
+    {
+      "type": "rep_promise",
+      "subtype": "internal_check",
+      "timestamp_seconds": 105.0,
+      "verbatim_quote": "Ich kläre die Freigabe für den Rabatt heute intern und gebe Ihnen bis morgen Vormittag Bescheid."
+    },
+    {
+      "type": "feature_request",
+      "subtype": "explicit",
+      "timestamp_seconds": 120.0,
+      "verbatim_quote": "Könnten Sie im Reporting noch einen Export nach Excel ergänzen?"
+    },
+    {
+      "type": "rep_promise",
+      "subtype": "follow_up",
+      "timestamp_seconds": 132.0,
+      "verbatim_quote": "Das nehme ich als Anforderung mit."
+    }
+  ]
+}

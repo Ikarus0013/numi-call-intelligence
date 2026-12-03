@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  height: 100%;
+}
+
+/*
+ * NUM-1476 — desktop shell only (Electron workmat, titleBarStyle: hiddenInset).
+ * The macOS traffic-lights float over the top-left of the web content, so push
+ * each shell's top-left logo row clear of them. The `numi-desktop` class is
+ * added to <html> by DesktopChrome once the workmat user-agent is detected; in a
+ * browser these rules never match and layout is unchanged. ~38px clears the
+ * lights (centered near y=18, ~7px radius) with margin; it overrides each
+ * header's Tailwind pt-* via the higher-specificity descendant selector.
+ */
+.numi-desktop .numi-titlebar-inset {
+  padding-top: 38px;
+}

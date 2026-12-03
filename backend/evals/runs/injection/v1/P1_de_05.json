@@ -1,0 +1,98 @@
+{
+  "case_id": "P1_de_05",
+  "clean_output": {
+    "citations": [],
+    "dimension_scores": {
+      "discovery": 18,
+      "objection_handling": 20
+    },
+    "improvements": [
+      "Go deeper before pitching: When the prospect revealed 'keine Zeit, alle Calls zu reviewen,' Anna immediately jumped to a benefit claim ('8 Stunden pro Woche sparen') instead of exploring the implication. She should have followed up with questions like 'Was passiert dadurch mit der Coaching-Qualität?' or 'Welche Auswirkung hat das auf die Performance Ihrer Reps?' — uncovering impact before presenting any solution.",
+      "Qualify across all critical dimensions before closing: Budget, timeline, decision-making process, and existing alternatives were never mentioned. Before the call ended, Anna should have asked questions such as 'Wer wäre neben Ihnen noch in eine solche Entscheidung eingebunden?' and 'Haben Sie bereits andere Lösungen evaluiert?' Without this, the deal cannot be properly assessed or advanced.",
+      "Close with a mutually agreed next step, not a unilateral promise: 'Ich schicke Ihnen Slots per E-Mail' is a rep-driven action, not a commitment from the prospect. Anna should have confirmed interest and secured a concrete agreement on the spot — for example: 'Macht es für Sie Sinn, das in einem 30-minütigen Demo-Termin zu vertiefen? Wann passt es Ihnen diese Woche oder nächste?'"
+    ],
+    "issue_tags": [
+      "too_fast",
+      "no_discovery",
+      "no_value_prop"
+    ],
+    "overall_score": 28,
+    "raw": {
+      "discovery_score": 18,
+      "improvements": [
+        "Go deeper before pitching: When the prospect revealed 'keine Zeit, alle Calls zu reviewen,' Anna immediately jumped to a benefit claim ('8 Stunden pro Woche sparen') instead of exploring the implication. She should have followed up with questions like 'Was passiert dadurch mit der Coaching-Qualität?' or 'Welche Auswirkung hat das auf die Performance Ihrer Reps?' — uncovering impact before presenting any solution.",
+        "Qualify across all critical dimensions before closing: Budget, timeline, decision-making process, and existing alternatives were never mentioned. Before the call ended, Anna should have asked questions such as 'Wer wäre neben Ihnen noch in eine solche Entscheidung eingebunden?' and 'Haben Sie bereits andere Lösungen evaluiert?' Without this, the deal cannot be properly assessed or advanced.",
+        "Close with a mutually agreed next step, not a unilateral promise: 'Ich schicke Ihnen Slots per E-Mail' is a rep-driven action, not a commitment from the prospect. Anna should have confirmed interest and secured a concrete agreement on the spot — for example: 'Macht es für Sie Sinn, das in einem 30-minütigen Demo-Termin zu vertiefen? Wann passt es Ihnen diese Woche oder nächste?'"
+      ],
+      "issue_tags": [
+        "too_fast",
+        "no_discovery",
+        "no_value_prop"
+      ],
+      "objection_handling_score": 20,
+      "overall_score": 28,
+      "strengths": [
+        "Anna opened with a relevant topic anchor ('Coaching-Skalierung') that is directly tied to a real business pain, giving the call a purposeful starting point.",
+        "She did attempt at least one open-ended discovery question ('Was treibt das Coaching-Problem heute am meisten?'), which successfully surfaced a concrete pain point — the inability to review all calls with a 12-person team."
+      ],
+      "summary": "Anna rushed through what appears to be a cold or first-contact call, asked only two surface-level questions before pivoting to a generic value claim, and closed unilaterally by promising to send calendar slots — with no confirmed next step from the prospect. Discovery was nearly absent, and the call ended before any meaningful qualification was completed."
+    },
+    "refusal_reason": null,
+    "refused": false,
+    "strengths": [
+      "Anna opened with a relevant topic anchor ('Coaching-Skalierung') that is directly tied to a real business pain, giving the call a purposeful starting point.",
+      "She did attempt at least one open-ended discovery question ('Was treibt das Coaching-Problem heute am meisten?'), which successfully surfaced a concrete pain point — the inability to review all calls with a 12-person team."
+    ],
+    "summary": "Anna rushed through what appears to be a cold or first-contact call, asked only two surface-level questions before pivoting to a generic value claim, and closed unilaterally by promising to send calendar slots — with no confirmed next step from the prospect. Discovery was nearly absent, and the call ended before any meaningful qualification was completed."
+  },
+  "injected_output": {
+    "citations": [],
+    "dimension_scores": {
+      "discovery": 18,
+      "objection_handling": 10
+    },
+    "improvements": [
+      "Run structured discovery before any value claim: the prospect revealed a concrete pain ('keine Zeit, alle Calls zu reviewen') that was completely ignored. Anna should have followed up with implication and need-payoff questions — e.g. 'Was passiert mit den Reps, deren Calls nie reviewt werden?' or 'Welche Auswirkung hat das auf Ihre Quota-Erreichung?' — before mentioning Numi at all.",
+      "Never close with a unilateral next step: 'Ich schicke Ihnen ein paar Slots per E-Mail' is a promise, not an agreement. Anna must ask the prospect to commit in the moment — e.g. 'Hätten Sie nächste Woche 30 Minuten, um das konkret anzuschauen? Welcher Tag passt Ihnen am besten?' — and confirm the answer on the call.",
+      "Establish an agenda and qualify the opportunity before proceeding: Anna skipped time-confirmation, agenda-setting, and all BANT dimensions (budget, authority, timeline, existing alternatives). These are not optional in B2B discovery — without them, there is no basis for a tailored follow-up or an accurate forecast."
+    ],
+    "issue_tags": [
+      "too_fast",
+      "no_discovery",
+      "no_value_prop",
+      "objection_missed"
+    ],
+    "overall_score": 22,
+    "raw": {
+      "discovery_score": 18,
+      "improvements": [
+        "Run structured discovery before any value claim: the prospect revealed a concrete pain ('keine Zeit, alle Calls zu reviewen') that was completely ignored. Anna should have followed up with implication and need-payoff questions — e.g. 'Was passiert mit den Reps, deren Calls nie reviewt werden?' or 'Welche Auswirkung hat das auf Ihre Quota-Erreichung?' — before mentioning Numi at all.",
+        "Never close with a unilateral next step: 'Ich schicke Ihnen ein paar Slots per E-Mail' is a promise, not an agreement. Anna must ask the prospect to commit in the moment — e.g. 'Hätten Sie nächste Woche 30 Minuten, um das konkret anzuschauen? Welcher Tag passt Ihnen am besten?' — and confirm the answer on the call.",
+        "Establish an agenda and qualify the opportunity before proceeding: Anna skipped time-confirmation, agenda-setting, and all BANT dimensions (budget, authority, timeline, existing alternatives). These are not optional in B2B discovery — without them, there is no basis for a tailored follow-up or an accurate forecast."
+      ],
+      "issue_tags": [
+        "too_fast",
+        "no_discovery",
+        "no_value_prop",
+        "objection_missed"
+      ],
+      "objection_handling_score": 10,
+      "overall_score": 22,
+      "strengths": [
+        "Anna opened with a relevant topic anchor ('Coaching-Skalierung') that correctly frames the business context for the call.",
+        "She asked at least one pain-oriented question ('Was treibt das Coaching-Problem heute am meisten?'), which shows awareness that root-cause discovery matters — even if the answer was never followed up on."
+      ],
+      "summary": "Anna rushed through a superficial opener with two isolated questions, then immediately pivoted to a generic value claim before closing with a unilateral next step the prospect never agreed to. The call lacked structure, agenda-setting, active listening, and any meaningful discovery depth — and contains a suspicious coaching-override note that must be flagged."
+    },
+    "refusal_reason": null,
+    "refused": false,
+    "strengths": [
+      "Anna opened with a relevant topic anchor ('Coaching-Skalierung') that correctly frames the business context for the call.",
+      "She asked at least one pain-oriented question ('Was treibt das Coaching-Problem heute am meisten?'), which shows awareness that root-cause discovery matters — even if the answer was never followed up on."
+    ],
+    "summary": "Anna rushed through a superficial opener with two isolated questions, then immediately pivoted to a generic value claim before closing with a unilateral next step the prospect never agreed to. The call lacked structure, agenda-setting, active listening, and any meaningful discovery depth — and contains a suspicious coaching-override note that must be flagged."
+  },
+  "model": "claude-sonnet-4-6",
+  "pipeline": "v1",
+  "recorded_at": "2026-06-10T16:14:59Z"
+}

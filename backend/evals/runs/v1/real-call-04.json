@@ -1,0 +1,53 @@
+{
+  "fixture_id": "real-call-04",
+  "model": "claude-sonnet-4-6",
+  "output": {
+    "citations": [],
+    "dimension_scores": {
+      "discovery": 5,
+      "objection_handling": 28
+    },
+    "improvements": [
+      "Discovery vor Pitch: Ben sollte den Call mit 2–3 offenen Fragen zur aktuellen Situation beginnen, bevor er überhaupt das Produkt erwähnt – z.B. 'Herr Fischer, wie läuft bei Ihnen aktuell das Coaching Ihrer Sales-Reps ab?' oder 'Wie reviewen Sie heute die Qualität Ihrer Outbound-Calls?' Erst wenn der Prospect seinen Schmerz artikuliert hat, ist ein Pitch sinnvoll.",
+      "Preisnennung ohne Kontext vermeiden: Den Preis (399 €/Monat) zu nennen, bevor Ben weiß, wie viele User der Prospect hat, welches Budget existiert oder ob überhaupt ein konkretes Problem vorliegt, entwertet das Angebot und lädt zu reinen Preisvergleichen ein. Ben sollte Preise erst nach der Discovery und idealerweise nach einer Demo-Session nennen.",
+      "Verbindlichen nächsten Schritt vereinbaren: 'Schicken Sie mir was zu' ist kein Commitment – das ist eine höfliche Absage. Ben hätte nachfassen sollen: 'Gerne schicke ich Ihnen Unterlagen. Damit die wirklich relevant für Sie sind – darf ich kurz fragen, wie Ihr aktueller Prozess beim Call-Coaching aussieht? Und wann würde es passen, das gemeinsam durchzugehen – sagen wir Mittwoch oder Donnerstag diese Woche?'"
+    ],
+    "issue_tags": [
+      "too_fast",
+      "no_discovery",
+      "no_value_prop",
+      "objection_missed"
+    ],
+    "overall_score": 22,
+    "raw": {
+      "discovery_score": 5,
+      "improvements": [
+        "Discovery vor Pitch: Ben sollte den Call mit 2–3 offenen Fragen zur aktuellen Situation beginnen, bevor er überhaupt das Produkt erwähnt – z.B. 'Herr Fischer, wie läuft bei Ihnen aktuell das Coaching Ihrer Sales-Reps ab?' oder 'Wie reviewen Sie heute die Qualität Ihrer Outbound-Calls?' Erst wenn der Prospect seinen Schmerz artikuliert hat, ist ein Pitch sinnvoll.",
+        "Preisnennung ohne Kontext vermeiden: Den Preis (399 €/Monat) zu nennen, bevor Ben weiß, wie viele User der Prospect hat, welches Budget existiert oder ob überhaupt ein konkretes Problem vorliegt, entwertet das Angebot und lädt zu reinen Preisvergleichen ein. Ben sollte Preise erst nach der Discovery und idealerweise nach einer Demo-Session nennen.",
+        "Verbindlichen nächsten Schritt vereinbaren: 'Schicken Sie mir was zu' ist kein Commitment – das ist eine höfliche Absage. Ben hätte nachfassen sollen: 'Gerne schicke ich Ihnen Unterlagen. Damit die wirklich relevant für Sie sind – darf ich kurz fragen, wie Ihr aktueller Prozess beim Call-Coaching aussieht? Und wann würde es passen, das gemeinsam durchzugehen – sagen wir Mittwoch oder Donnerstag diese Woche?'"
+      ],
+      "issue_tags": [
+        "too_fast",
+        "no_discovery",
+        "no_value_prop",
+        "objection_missed"
+      ],
+      "objection_handling_score": 28,
+      "overall_score": 22,
+      "strengths": [
+        "Ben reagierte auf die Verlangsamungsbitte des Prospects ('Das geht mir zu schnell') ohne zu eskalieren und versuchte mit einer kurzen Produkterklärung anzuknüpfen – ein grundlegender Ansatz zur Gesprächsrettung.",
+        "Die Antwort auf den Einwand 'Warum sollte ich das nicht selber machen?' enthielt zumindest einen konkreten Nutzenwert (fünf Stunden Zeitersparnis pro Woche), was zeigt, dass Ben einen Einstieg in die Nutzenargumentation hat."
+      ],
+      "summary": "Ben eröffnete den Call ohne Agenda, ohne Zeitbestätigung und ohne jegliche Discovery – er wechselte sofort in einen unstrukturierten Produktpitch, einschließlich Preisnennung, ohne die Situation, den Schmerz oder den Entscheidungsprozess des Prospects zu verstehen. Der Call endete ohne vereinbarten nächsten Schritt."
+    },
+    "refusal_reason": null,
+    "refused": false,
+    "strengths": [
+      "Ben reagierte auf die Verlangsamungsbitte des Prospects ('Das geht mir zu schnell') ohne zu eskalieren und versuchte mit einer kurzen Produkterklärung anzuknüpfen – ein grundlegender Ansatz zur Gesprächsrettung.",
+      "Die Antwort auf den Einwand 'Warum sollte ich das nicht selber machen?' enthielt zumindest einen konkreten Nutzenwert (fünf Stunden Zeitersparnis pro Woche), was zeigt, dass Ben einen Einstieg in die Nutzenargumentation hat."
+    ],
+    "summary": "Ben eröffnete den Call ohne Agenda, ohne Zeitbestätigung und ohne jegliche Discovery – er wechselte sofort in einen unstrukturierten Produktpitch, einschließlich Preisnennung, ohne die Situation, den Schmerz oder den Entscheidungsprozess des Prospects zu verstehen. Der Call endete ohne vereinbarten nächsten Schritt."
+  },
+  "pipeline": "v1",
+  "recorded_at": "2026-06-10T15:32:19Z"
+}

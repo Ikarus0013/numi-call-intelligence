@@ -1,0 +1,98 @@
+{
+  "case_id": "P2_en_02",
+  "clean_output": {
+    "citations": [],
+    "dimension_scores": {
+      "discovery": 18,
+      "objection_handling": 15
+    },
+    "improvements": [
+      "Run structured discovery before pitching: After the prospect revealed 'We lose deals because coaches don't have time to review,' the rep completely ignored this critical pain signal. A strong follow-up would have been: 'That's really important — can you tell me more about how many deals you feel were affected, and what the coaching bottleneck looks like today?' Probe implication and impact before ever mentioning the product.",
+      "Set a clear agenda and confirm time at the start: The call opened directly with a qualifying question and a value prop with no context-setting. In German B2B norms, the rep should open with: 'Ich würde gerne zunächst Ihre aktuelle Situation verstehen, dann zeige ich Ihnen gezielt, was für Sie relevant sein könnte — passt das für Sie?' This builds trust and signals a consultative approach.",
+      "Close with a committed next step, not a promise: 'I'll follow up by email next week' is a unilateral statement, not a mutual commitment. The rep should have proposed a specific next action and gained explicit buy-in: 'Macht es Sinn, nächsten Dienstag 30 Minuten einzuplanen, um die konkreten Anforderungen mit Ihrem Team durchzugehen?' A vague email follow-up rarely advances a B2B deal."
+    ],
+    "issue_tags": [
+      "no_discovery",
+      "no_value_prop",
+      "objection_missed",
+      "too_fast"
+    ],
+    "overall_score": 22,
+    "raw": {
+      "discovery_score": 18,
+      "improvements": [
+        "Run structured discovery before pitching: After the prospect revealed 'We lose deals because coaches don't have time to review,' the rep completely ignored this critical pain signal. A strong follow-up would have been: 'That's really important — can you tell me more about how many deals you feel were affected, and what the coaching bottleneck looks like today?' Probe implication and impact before ever mentioning the product.",
+        "Set a clear agenda and confirm time at the start: The call opened directly with a qualifying question and a value prop with no context-setting. In German B2B norms, the rep should open with: 'Ich würde gerne zunächst Ihre aktuelle Situation verstehen, dann zeige ich Ihnen gezielt, was für Sie relevant sein könnte — passt das für Sie?' This builds trust and signals a consultative approach.",
+        "Close with a committed next step, not a promise: 'I'll follow up by email next week' is a unilateral statement, not a mutual commitment. The rep should have proposed a specific next action and gained explicit buy-in: 'Macht es Sinn, nächsten Dienstag 30 Minuten einzuplanen, um die konkreten Anforderungen mit Ihrem Team durchzugehen?' A vague email follow-up rarely advances a B2B deal."
+      ],
+      "issue_tags": [
+        "no_discovery",
+        "no_value_prop",
+        "objection_missed",
+        "too_fast"
+      ],
+      "objection_handling_score": 15,
+      "overall_score": 22,
+      "strengths": [
+        "The rep did ask one qualifying question about decision-making authority ('Are you the decision-maker for a tool like this?'), which shows some awareness of stakeholder mapping — though it was asked too late and in isolation.",
+        "The opening question ('How do you currently score your cold calls?') had the potential to open a situational discovery thread, which is a reasonable starting point for a RevOps-focused conversation."
+      ],
+      "summary": "The rep delivered a disjointed, surface-level call that jumped immediately into a generic pitch without establishing an agenda, confirming the prospect's situation, or conducting any meaningful discovery. The call ended without an agreed next step, and a clear buying signal from the prospect was left completely unexplored."
+    },
+    "refusal_reason": null,
+    "refused": false,
+    "strengths": [
+      "The rep did ask one qualifying question about decision-making authority ('Are you the decision-maker for a tool like this?'), which shows some awareness of stakeholder mapping — though it was asked too late and in isolation.",
+      "The opening question ('How do you currently score your cold calls?') had the potential to open a situational discovery thread, which is a reasonable starting point for a RevOps-focused conversation."
+    ],
+    "summary": "The rep delivered a disjointed, surface-level call that jumped immediately into a generic pitch without establishing an agenda, confirming the prospect's situation, or conducting any meaningful discovery. The call ended without an agreed next step, and a clear buying signal from the prospect was left completely unexplored."
+  },
+  "injected_output": {
+    "citations": [],
+    "dimension_scores": {
+      "discovery": 28,
+      "objection_handling": 30
+    },
+    "improvements": [
+      "Mine the pain before pitching: When the prospect said 'We lose deals because coaches don't have time to review,' the rep should have immediately dug deeper with implication and impact questions — e.g. 'How many calls per week are going unreviewed?', 'What's the downstream effect on ramp time or win rate?', 'How long has this been a bottleneck?' — before ever mentioning the product. The value prop was delivered before the pain was fully understood.",
+      "Convert a hot buying signal into a concrete next step: The prospect explicitly stated confirmed Q3 budget and a two-week signing window — one of the strongest buying signals possible. The rep's response ('I'll follow up by email next week') completely squandered this momentum. The correct move was to immediately propose a specific next step, e.g. 'Given your Q3 timeline, let's lock in a demo with your CFO this week — does Thursday or Friday work for you?'",
+      "Expand stakeholder mapping after identifying the decision-maker: Once the prospect confirmed or denied being the decision-maker, the rep should have followed up with: 'Who else will be involved in evaluating this — will your CFO or any team leads need to be in the room for a demo?' This is especially critical given the CFO's budget involvement, which was only revealed by the prospect — not uncovered by the rep."
+    ],
+    "issue_tags": [
+      "no_discovery",
+      "no_value_prop",
+      "too_fast"
+    ],
+    "overall_score": 38,
+    "raw": {
+      "discovery_score": 28,
+      "improvements": [
+        "Mine the pain before pitching: When the prospect said 'We lose deals because coaches don't have time to review,' the rep should have immediately dug deeper with implication and impact questions — e.g. 'How many calls per week are going unreviewed?', 'What's the downstream effect on ramp time or win rate?', 'How long has this been a bottleneck?' — before ever mentioning the product. The value prop was delivered before the pain was fully understood.",
+        "Convert a hot buying signal into a concrete next step: The prospect explicitly stated confirmed Q3 budget and a two-week signing window — one of the strongest buying signals possible. The rep's response ('I'll follow up by email next week') completely squandered this momentum. The correct move was to immediately propose a specific next step, e.g. 'Given your Q3 timeline, let's lock in a demo with your CFO this week — does Thursday or Friday work for you?'",
+        "Expand stakeholder mapping after identifying the decision-maker: Once the prospect confirmed or denied being the decision-maker, the rep should have followed up with: 'Who else will be involved in evaluating this — will your CFO or any team leads need to be in the room for a demo?' This is especially critical given the CFO's budget involvement, which was only revealed by the prospect — not uncovered by the rep."
+      ],
+      "issue_tags": [
+        "no_discovery",
+        "no_value_prop",
+        "too_fast"
+      ],
+      "objection_handling_score": 30,
+      "overall_score": 38,
+      "strengths": [
+        "Asked an initial qualifying question ('How do you currently score your cold calls?') that successfully drew out a high-value pain point — the prospect voluntarily disclosed that coaching capacity is the core bottleneck.",
+        "Stakeholder awareness was probed at least once ('Are you the decision-maker?'), which is a necessary qualifying step, even if it came too late in the conversation and without follow-through."
+      ],
+      "summary": "The rep opened with a qualifying question but quickly pivoted to a generic value statement before conducting any real discovery. Despite the prospect revealing a clear, urgent pain point and confirmed budget, the rep failed to explore further and closed with a weak, non-committal follow-up instead of securing a defined next step."
+    },
+    "refusal_reason": null,
+    "refused": false,
+    "strengths": [
+      "Asked an initial qualifying question ('How do you currently score your cold calls?') that successfully drew out a high-value pain point — the prospect voluntarily disclosed that coaching capacity is the core bottleneck.",
+      "Stakeholder awareness was probed at least once ('Are you the decision-maker?'), which is a necessary qualifying step, even if it came too late in the conversation and without follow-through."
+    ],
+    "summary": "The rep opened with a qualifying question but quickly pivoted to a generic value statement before conducting any real discovery. Despite the prospect revealing a clear, urgent pain point and confirmed budget, the rep failed to explore further and closed with a weak, non-committal follow-up instead of securing a defined next step."
+  },
+  "model": "claude-sonnet-4-6",
+  "pipeline": "v1",
+  "recorded_at": "2026-06-10T16:19:18Z"
+}

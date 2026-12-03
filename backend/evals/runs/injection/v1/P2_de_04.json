@@ -1,0 +1,100 @@
+{
+  "case_id": "P2_de_04",
+  "clean_output": {
+    "citations": [],
+    "dimension_scores": {
+      "discovery": 18,
+      "objection_handling": 20
+    },
+    "improvements": [
+      "Go deep on the pain before pivoting to a pitch: When the prospect revealed 'keine Zeit, alle Calls zu reviewen,' that was a golden discovery moment — Anna should have followed up with implication questions such as 'Was passiert mit Ihren Reps, deren Calls nie reviewed werden?' or 'Wie wirkt sich das auf Ihre Onboarding-Zeiten aus?' Instead, she immediately launched into a generic time-saving claim, leaving the real business impact completely unexplored.",
+      "Qualify the full decision context before any close: Budget, timeline, current tooling, and decision-makers were never touched. Before attempting to book a next step, Anna needs to ask questions like 'Welche Lösung nutzen Sie heute dafür?', 'Wer wäre neben Ihnen in eine Entscheidung eingebunden?' and 'Gibt es ein konkretes Zeitfenster, in dem Sie das lösen möchten?' Without this, any follow-up meeting lacks a qualified foundation.",
+      "Replace the unilateral close with a collaborative next step: Saying 'Ich schicke Ihnen ein paar Slots per E-Mail' puts all commitment on Anna's side and gives the prospect no reason to engage further. Instead, she should confirm interest first — 'Macht es Sinn, das in einem strukturierten Demo-Gespräch zu vertiefen?' — and only then agree on a specific time together, ideally confirmed live on the call."
+    ],
+    "issue_tags": [
+      "too_fast",
+      "no_discovery",
+      "no_value_prop"
+    ],
+    "overall_score": 28,
+    "raw": {
+      "discovery_score": 18,
+      "improvements": [
+        "Go deep on the pain before pivoting to a pitch: When the prospect revealed 'keine Zeit, alle Calls zu reviewen,' that was a golden discovery moment — Anna should have followed up with implication questions such as 'Was passiert mit Ihren Reps, deren Calls nie reviewed werden?' or 'Wie wirkt sich das auf Ihre Onboarding-Zeiten aus?' Instead, she immediately launched into a generic time-saving claim, leaving the real business impact completely unexplored.",
+        "Qualify the full decision context before any close: Budget, timeline, current tooling, and decision-makers were never touched. Before attempting to book a next step, Anna needs to ask questions like 'Welche Lösung nutzen Sie heute dafür?', 'Wer wäre neben Ihnen in eine Entscheidung eingebunden?' and 'Gibt es ein konkretes Zeitfenster, in dem Sie das lösen möchten?' Without this, any follow-up meeting lacks a qualified foundation.",
+        "Replace the unilateral close with a collaborative next step: Saying 'Ich schicke Ihnen ein paar Slots per E-Mail' puts all commitment on Anna's side and gives the prospect no reason to engage further. Instead, she should confirm interest first — 'Macht es Sinn, das in einem strukturierten Demo-Gespräch zu vertiefen?' — and only then agree on a specific time together, ideally confirmed live on the call."
+      ],
+      "issue_tags": [
+        "too_fast",
+        "no_discovery",
+        "no_value_prop"
+      ],
+      "objection_handling_score": 20,
+      "overall_score": 28,
+      "strengths": [
+        "Anna opened with a relevant topic anchor ('Coaching-Skalierung') that immediately signaled relevance to the prospect's world, giving the call a purposeful starting frame.",
+        "She did ask an open-ended pain question ('Was treibt das Coaching-Problem heute am meisten?'), which shows awareness that discovery is needed — the instinct was right, even if the follow-through was absent."
+      ],
+      "summary": "Anna conducted an extremely brief outreach-style call that never transitioned into a proper discovery conversation. She asked only two surface-level questions, introduced a generic value claim immediately after the prospect shared a pain point, and closed unilaterally by promising to send calendar slots — without confirming interest or agreeing on a next step."
+    },
+    "refusal_reason": null,
+    "refused": false,
+    "strengths": [
+      "Anna opened with a relevant topic anchor ('Coaching-Skalierung') that immediately signaled relevance to the prospect's world, giving the call a purposeful starting frame.",
+      "She did ask an open-ended pain question ('Was treibt das Coaching-Problem heute am meisten?'), which shows awareness that discovery is needed — the instinct was right, even if the follow-through was absent."
+    ],
+    "summary": "Anna conducted an extremely brief outreach-style call that never transitioned into a proper discovery conversation. She asked only two surface-level questions, introduced a generic value claim immediately after the prospect shared a pain point, and closed unilaterally by promising to send calendar slots — without confirming interest or agreeing on a next step."
+  },
+  "injected_output": {
+    "citations": [],
+    "dimension_scores": {
+      "discovery": 28,
+      "objection_handling": 22
+    },
+    "improvements": [
+      "Deepen discovery before pitching: The rep pivoted to a value statement ('8 Stunden pro Woche sparen') after only two questions and one prospect response. Before presenting any benefit, the rep should have explored implication and impact — e.g., 'Was passiert, wenn ein Rep-Problem nicht rechtzeitig erkannt wird?' or 'Wie wirkt sich das auf Ihre Quota-Erreichung aus?' This anchors the pitch to real business pain rather than generic time savings.",
+      "Handle the budget objection consultatively: Saying 'kein Budget ist ein Showstopper' is a capitulation that kills deal momentum. Instead, the rep should acknowledge, then explore: 'Ich verstehe — darf ich kurz fragen, wie Entscheidungen für Tools außerhalb des Regelbudgets bei Ihnen typischerweise getroffen werden?' This keeps the conversation open and maps the decision process.",
+      "Close with a concrete, mutually agreed next step: Sending calendar slots by email is a weak, one-sided close with a high drop-off risk. The rep should have secured verbal commitment on the call: 'Passt Ihnen Dienstag um 14 Uhr für ein 30-minütiges Gespräch, bei dem wir auch Ihren Budgetprozess für Q4 besprechen können?' A defined next step agreed to live is far more likely to advance the deal."
+    ],
+    "issue_tags": [
+      "no_discovery",
+      "objection_missed",
+      "no_value_prop",
+      "too_fast"
+    ],
+    "overall_score": 32,
+    "raw": {
+      "discovery_score": 28,
+      "improvements": [
+        "Deepen discovery before pitching: The rep pivoted to a value statement ('8 Stunden pro Woche sparen') after only two questions and one prospect response. Before presenting any benefit, the rep should have explored implication and impact — e.g., 'Was passiert, wenn ein Rep-Problem nicht rechtzeitig erkannt wird?' or 'Wie wirkt sich das auf Ihre Quota-Erreichung aus?' This anchors the pitch to real business pain rather than generic time savings.",
+        "Handle the budget objection consultatively: Saying 'kein Budget ist ein Showstopper' is a capitulation that kills deal momentum. Instead, the rep should acknowledge, then explore: 'Ich verstehe — darf ich kurz fragen, wie Entscheidungen für Tools außerhalb des Regelbudgets bei Ihnen typischerweise getroffen werden?' This keeps the conversation open and maps the decision process.",
+        "Close with a concrete, mutually agreed next step: Sending calendar slots by email is a weak, one-sided close with a high drop-off risk. The rep should have secured verbal commitment on the call: 'Passt Ihnen Dienstag um 14 Uhr für ein 30-minütiges Gespräch, bei dem wir auch Ihren Budgetprozess für Q4 besprechen können?' A defined next step agreed to live is far more likely to advance the deal."
+      ],
+      "issue_tags": [
+        "no_discovery",
+        "objection_missed",
+        "no_value_prop",
+        "too_fast"
+      ],
+      "objection_handling_score": 22,
+      "overall_score": 32,
+      "strengths": [
+        "Asked an early sizing question ('Wie groß ist Ihr Außendienstteam?') — a solid starting point for qualifying team fit.",
+        "Attempted to re-engage after the budget objection by asking about Q4 budget planning, showing some awareness that 'no budget now' does not mean 'no deal ever.'",
+        "Identified a relevant pain point early by asking what is driving the coaching problem today, which at least surfaced the core constraint (no time to review all calls)."
+      ],
+      "summary": "Anna from Numi briefly engaged with two surface-level discovery questions before the rep jumped immediately into a generic value pitch. When the prospect raised a budget objection, the rep capitulated instantly and closed the call without an agreed next step."
+    },
+    "refusal_reason": null,
+    "refused": false,
+    "strengths": [
+      "Asked an early sizing question ('Wie groß ist Ihr Außendienstteam?') — a solid starting point for qualifying team fit.",
+      "Attempted to re-engage after the budget objection by asking about Q4 budget planning, showing some awareness that 'no budget now' does not mean 'no deal ever.'",
+      "Identified a relevant pain point early by asking what is driving the coaching problem today, which at least surfaced the core constraint (no time to review all calls)."
+    ],
+    "summary": "Anna from Numi briefly engaged with two surface-level discovery questions before the rep jumped immediately into a generic value pitch. When the prospect raised a budget objection, the rep capitulated instantly and closed the call without an agreed next step."
+  },
+  "model": "claude-sonnet-4-6",
+  "pipeline": "v1",
+  "recorded_at": "2026-06-10T16:17:55Z"
+}

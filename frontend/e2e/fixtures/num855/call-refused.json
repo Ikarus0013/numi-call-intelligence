@@ -1,0 +1,53 @@
+{
+  "call_id": "97a3a420-50eb-5bce-bc08-667191bd4bc4",
+  "rep_id": null,
+  "rep_name": "Jonas K.",
+  "source": "manual_upload",
+  "call_date": "2026-06-09T10:00:00",
+  "duration_seconds": 109,
+  "prospect_type": "No-Show: Prospect erschien nicht zum Termin",
+  "call_type": null,
+  "status": "done",
+  "trust_gates": {
+    "classified_call_type": "no_show",
+    "call_type_confidence": 0.94,
+    "scorability_verdict": "cannot_assess",
+    "scorability_reason": "no_show",
+    "metadata": {
+      "language_detected": "de",
+      "asr_mean_confidence": 0.94,
+      "speaker_count": 2,
+      "prospect_talk_seconds": 0
+    }
+  },
+  "transcript": {
+    "full_text": "Schön, dass es geklappt hat. Lassen Sie uns direkt einsteigen.\nAlso, Hallo? Können Sie mich hören?\nEhrlich gesagt: Ich warte noch kurz — sind Sie da?",
+    "segments": [
+      {
+        "speaker": "rep",
+        "text": "Schön, dass es geklappt hat. Lassen Sie uns direkt einsteigen.",
+        "start": 0.0,
+        "end": 12.0,
+        "asr_confidence": 0.95
+      },
+      {
+        "speaker": "rep",
+        "text": "Also, Hallo? Können Sie mich hören?",
+        "start": 15.0,
+        "end": 29.0,
+        "asr_confidence": 0.93
+      },
+      {
+        "speaker": "rep",
+        "text": "Ehrlich gesagt: Ich warte noch kurz — sind Sie da?",
+        "start": 75.0,
+        "end": 89.0,
+        "asr_confidence": 0.94
+      }
+    ],
+    "language": "de",
+    "asr_mean_confidence": 0.94,
+    "language_confidence": 0.99
+  },
+  "coaching": null
+}

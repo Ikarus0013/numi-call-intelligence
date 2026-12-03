@@ -1,0 +1,63 @@
+{
+  "name": "sample_cold_call",
+  "call": {
+    "call_type": "cold_call",
+    "source": "manual_upload",
+    "crm_engagement_id": null
+  },
+  "transcript": "Hallo, hier ist Anna Müller von Numi. Hätten Sie kurz zwei Minuten? Wir helfen B2B-Vertriebsteams, ihre Coachingzeit zu halbieren. Ich rufe an, weil ich auf LinkedIn gesehen habe, dass Ihr Team gerade wächst. Wie machen Sie aktuell Call-Reviews?",
+  "claude_tool_response": {
+    "overall_score": 72,
+    "summary": "Rep eröffnete strukturiert und stellte eine klare Discovery-Frage, blieb aber bei oberflächlicher Qualifizierung.",
+    "strengths": [
+      "Klare Selbstvorstellung mit Firma und Aufhänger",
+      "Diskovery-Frage zur aktuellen Call-Review-Praxis"
+    ],
+    "improvements": [
+      "Pain-Point konkreter hinterfragen, bevor zur Value Prop übergegangen wird",
+      "Nächsten Schritt am Ende des Calls explizit vereinbaren"
+    ],
+    "objection_handling_score": 65,
+    "discovery_score": 70,
+    "issue_tags": ["no_discovery"],
+    "follow_up_email": {
+      "subject": "Anschluss an unser Gespräch — Coaching-Reviews bei wachsenden Sales-Teams",
+      "body_html": "<p>Sehr geehrter Herr Schmidt,</p><p>vielen Dank für das offene Gespräch heute. Wie besprochen, sende ich Ihnen eine kurze Übersicht, wie wir Coaching-Reviews bei wachsenden Teams automatisieren.</p><p>Beste Grüße,<br>Anna Müller</p>",
+      "personalisation_points": ["Wachsendes Team", "Aktuelle Call-Review-Praxis"]
+    },
+    "deal_intelligence": {
+      "deal_health": "yellow",
+      "flags": ["good_discovery"],
+      "recommended_next_step": "15-Minuten Demo nächste Woche vorschlagen",
+      "recommended_deal_stage": null,
+      "key_topics": ["Call-Reviews", "Team-Wachstum"]
+    }
+  },
+  "expected_persisted": {
+    "overall_score": 72,
+    "summary": "Rep eröffnete strukturiert und stellte eine klare Discovery-Frage, blieb aber bei oberflächlicher Qualifizierung.",
+    "strengths": [
+      "Klare Selbstvorstellung mit Firma und Aufhänger",
+      "Diskovery-Frage zur aktuellen Call-Review-Praxis"
+    ],
+    "improvements": [
+      "Pain-Point konkreter hinterfragen, bevor zur Value Prop übergegangen wird",
+      "Nächsten Schritt am Ende des Calls explizit vereinbaren"
+    ],
+    "objection_handling_score": 65,
+    "discovery_score": 70,
+    "issue_tags": ["no_discovery"],
+    "follow_up_email_subject": "Anschluss an unser Gespräch — Coaching-Reviews bei wachsenden Sales-Teams",
+    "follow_up_email_body": "<p>Sehr geehrter Herr Schmidt,</p><p>vielen Dank für das offene Gespräch heute. Wie besprochen, sende ich Ihnen eine kurze Übersicht, wie wir Coaching-Reviews bei wachsenden Teams automatisieren.</p><p>Beste Grüße,<br>Anna Müller</p>",
+    "bant_coverage_score": null,
+    "demo_engagement_score": null,
+    "deal_intelligence": {
+      "deal_health": "yellow",
+      "flags": ["good_discovery"],
+      "recommended_next_step": "15-Minuten Demo nächste Woche vorschlagen",
+      "recommended_deal_stage": null,
+      "key_topics": ["Call-Reviews", "Team-Wachstum"]
+    },
+    "pipeline_version": "v1"
+  }
+}

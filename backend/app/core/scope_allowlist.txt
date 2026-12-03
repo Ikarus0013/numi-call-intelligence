@@ -1,0 +1,188 @@
+# Approved call sites for app.core.scope.with_unscoped() and
+# @app.core.scope.unscoped_legacy.
+#
+# Format: one path per line, relative to the backend root. Comments and
+# blank lines are ignored. tests/test_scope_guard.py greps the source
+# tree for either marker and fails if the set of files diverges from
+# this list.
+#
+# A file appearing here means: this file has at least one legitimate
+# bypass of the workspace scope guard. The auth endpoints below look up
+# or delete an auth_session before a workspace_id is resolved (login /
+# refresh / email verification / password reset), so they have no
+# workspace context and must bypass the guard.
+#
+# As the workspace_id-aware repo layer (NUM-457) grows, background jobs
+# and legacy route handlers that bypass the guard get added here in their
+# own slices (transcription, coaching, webhooks, admin, etc.).
+
+app/api/auth_v2.py
+app/api/auth_verify.py
+app/api/lifecycle.py
+app/services/lifecycle_emails.py
+
+# NUM-696: Article 15 GDPR right-of-access export spans every workspace
+# the requesting user is a member of, not just the active one. The
+# pre-flight existence probe in `request_export` reads Call (workspace-
+# scoped) by `rep_id` alone across workspace boundaries — a scoped query
+# would only see the active workspace and underservice the legal right.
+# The bypass is exact-scope (only the cross-workspace probe runs unscoped).
+app/api/account_export.py
+
+# NUM-725: transcription is a system background task with no actor and no
+# workspace context — `call_id` is the only handle. Without the bypass the
+# initial `db.query(Call).filter(Call.id == call_id)` raises
+# WorkspaceScopeMissing and the call row never advances past `transcribing`,
+# which is what the original NUM-725 stall on staging turned out to be.
+# Scope: the entire transcribe_call body plus the post-transcription
+# `analyze_call` call site (coaching inherits the unscoped contextvar).
+app/services/transcription.py
+
+tests/test_scope_guard.py
+
+# NUM-864: exercises run_v2_shadow directly. The shadow pipeline (like
+# transcription, which dispatches it in production) is a system
+# background path keyed off call_id with no workspace context; the test
+# wraps the call in with_unscoped() exactly as the dispatcher does.
+tests/test_c9_pipeline_wiring.py
+
+# NUM-868: same justification — exercises run_v2_shadow's no-audio
+# transcript-ingest path directly, wrapped exactly as the dispatcher
+# (and scripts/ingest_transcript.py) wrap it.
+tests/test_transcript_ingest.py
+
+# NUM-1064/NUM-1101: the sovereign meeting pipeline (upload -> transcript ->
+# summary) runs as a background task keyed only off `meeting_id`, with no actor
+# and no workspace context — the same system-task justification as
+# transcription.py above. Without the bypass the first
+# `db.query(Meeting).filter(Meeting.id == meeting_id)` raises
+# WorkspaceScopeMissing and the meeting never advances past `pending`.
+app/services/meeting_pipeline.py
+
+# NUM-1102 / NUM-1123: these token tests seed rows across two workspaces and
+# reclaim them by primary key across workspace boundaries in teardown
+# (exact-scope, cleanup only) — the same cross-workspace teardown pattern used
+# by test_scope_guard.py itself.
+tests/test_meeting_api_tokens.py
+tests/test_upload_write_token.py
+
+# NUM-1121: the bot-invite tests seed BotInvite rows across two workspaces
+# and reclaim them in teardown by primary key across workspace boundaries
+# (exact-scope, cleanup only) — the same cross-workspace teardown pattern
+# already used by tests/test_meeting_api_tokens.py.
+tests/test_bot_invite.py
+
+# NUM-1248: the calendar-connect tests read back the GoogleCalendarConnection
+# row the callback persisted and reclaim it in teardown by workspace id
+# (exact-scope, assertions + cleanup only) — same pattern as test_bot_invite.py.
+tests/test_google_calendar_connect.py
+
+# NUM-1160 (drive-by fix in NUM-1176: merged without this entry, leaving the
+# allowlist sync test red): the re-run/delete tests reclaim meetings by primary
+# key across workspace boundaries in teardown (exact-scope, cleanup only).
+tests/test_meetings_rerun_delete.py
+
+# NUM-1176: the capture-upload binding resolves WHICH workspace a bot capture
+# belongs to by looking up the BotInvite row via the platform-native meeting
+# id — the workspace is the OUTPUT of that query, not an input, so it cannot
+# be workspace-scoped (exact-scope: the invite lookup + the idempotency probe
+# by deterministic primary key on /meetings/capture-failed).
+app/api/meetings.py
+
+# NUM-1176: the capture-binding tests seed invites in one workspace and verify
+# a bot upload can never land in the token's workspace; teardown reclaims rows
+# by primary key across workspace boundaries (exact-scope, cleanup only).
+tests/test_capture_binding.py
+
+# NUM-1535: the shared Whisper backlog is process-global (meetings AND calls
+# from every workspace serialize through one worker), so admission control and
+# the honest queued-state math count Meeting/Call rows ACROSS workspaces — the
+# workspace is irrelevant to "how deep is the shared queue". Exact-scope: only
+# the read-only backlog/position counts run unscoped.
+app/services/transcription_queue.py
+
+# NUM-1536: the boot-time orphan sweep is a system task with no actor and no
+# workspace context — it finds every meeting/call a previous process left
+# mid-pipeline, across all workspaces, and requeues them. Exact-scope: only
+# the id-only orphan SELECTs run unscoped (the requeued pipelines carry their
+# own allowlisted bypasses).
+app/services/startup_recovery.py
+
+# NUM-1191: the capture-dedupe tests read back meeting rows by workspace after
+# a BOT upload landed them via the invite binding, and reclaim them in teardown
+# across workspace boundaries (exact-scope, assertions + cleanup only).
+tests/test_meeting_capture_dedupe.py
+
+# NUM-1195: the migration-0022 backfill tests predate the scope guard. Their
+# setup helper refreshes a just-inserted Call row by primary key (no workspace
+# filter) after force-setting created_at via raw SQL; the backfill under test
+# is a legitimately cross-workspace migration. Exact-scope: only the refresh
+# runs unscoped.
+tests/test_migration_0022_backfill.py
+
+# NUM-1249: the calendar sync poller is a background job with no single
+# workspace context. load_active_connections() reads every connected
+# google_calendar_connections row across all workspaces so the dispatcher can
+# iterate them; without the bypass the cross-workspace SELECT raises
+# WorkspaceScopeMissing. Exact-scope: only that loader runs unscoped —
+# sync_connection() mutates an already-loaded, workspace-fixed row.
+app/services/calendar/sync.py
+
+# NUM-1249: test seeds/reclaims google_calendar_connections (+ its workspace and
+# user) by primary key across workspace boundaries in setup/teardown, and
+# exercises load_active_connections. Exact-scope: fixtures only.
+tests/test_calendar_sync.py
+
+# NUM-1251: the auto-dispatch tick fans out over EVERY tenant's calendar
+# connections (a background job with no single workspace context) and reads
+# BotInvite / calendar_event_decisions / local_recorder_sessions per connection.
+# The whole tick runs unscoped; each query still carries an explicit
+# workspace_id filter, so the bypass is for the guard's no-context case only.
+app/services/calendar/dispatcher.py
+
+# NUM-1251: the dispatcher tests seed/reclaim workspace + user + connection +
+# bot_invites + local_recorder_sessions by primary key across workspace
+# boundaries in setup/teardown. Exact-scope: fixtures only.
+tests/test_calendar_dispatcher.py
+
+# NUM-1275: the speaker-naming endpoint tests seed/reclaim workspace + user +
+# meetings by primary key across workspace boundaries in setup/teardown, and
+# assert the PATCH is workspace-scoped. Exact-scope: fixtures/assertions only;
+# the endpoint itself stays workspace-scoped.
+tests/test_meeting_speaker_naming.py
+
+# NUM-1276: the attendee-pool tests seed/reclaim workspace + user + connection +
+# calendar_event_attendees by primary key across workspace boundaries in
+# setup/teardown, and assert the pool read is workspace-scoped. Exact-scope:
+# fixtures/assertions only; persist/read helpers stay workspace-scoped.
+tests/test_calendar_attendee_pool.py
+
+# NUM-1251: the recorder/dispatch-API tests seed/reclaim workspace + user +
+# local_recorder_sessions by primary key across workspace boundaries in
+# setup/teardown. Exact-scope: fixtures only.
+tests/test_local_recorder_and_dispatch_api.py
+
+# NUM-1254: the calendar control-plane tests seed/reclaim google_calendar_
+# connections + calendar_event_decisions by primary key across workspace
+# boundaries in setup/teardown and read a row's status by id. Exact-scope:
+# fixtures/assert helpers only; the endpoints themselves stay workspace-scoped.
+tests/test_calendar_control.py
+
+# NUM-1329: the pilot-metrics tests seed meetings across two workspaces (ws_a +
+# ws_b) in setup/teardown to prove the /meetings-metrics rollup stays
+# workspace-scoped and one workspace's meetings never leak into another's.
+# Exact-scope: fixtures/assertions only; the endpoint itself filters on
+# principal.workspace_id.
+tests/test_pilot_metrics.py
+
+# NUM-1369: the chat-surface tests seed ChatConversation/ChatMessage rows
+# across two workspaces and reclaim them in teardown by workspace_id across
+# workspace boundaries (exact-scope, cleanup only) — the same cross-workspace
+# teardown pattern already used by tests/test_meeting_api_tokens.py.
+tests/test_chat_surface.py
+
+# NUM-1400: the meeting-quota tests seed Meeting/BotInvite rows across two
+# workspaces to prove the monthly quota counts per-workspace, and reclaim them
+# in teardown by primary key across workspace boundaries (exact-scope,
+# fixtures/cleanup only) — the quota gate itself stays workspace-scoped.
+tests/test_meeting_quota.py

@@ -1,0 +1,53 @@
+{
+  "fixture_id": "real-call-03",
+  "model": "claude-sonnet-4-6",
+  "output": {
+    "citations": [],
+    "dimension_scores": {
+      "discovery": 18,
+      "objection_handling": 28
+    },
+    "improvements": [
+      "Run real discovery before pitching: After Herr Bauer revealed 'we have no time for call analysis,' Anna should have asked at least 2–3 follow-up questions before mentioning the product at all — e.g. 'Was passiert dadurch konkret in Ihrem Vertrieb?', 'Wie viele Calls führt Ihr Team pro Woche?', 'Wer wäre bei Ihnen dafür verantwortlich?' Jumping straight to 'Stellen Sie sich vor...' skipped the entire discovery phase and made the pitch feel generic rather than tailored.",
+      "Handle the budget objection consultatively, not defensively: When Herr Bauer said 'kein Budget,' Anna immediately countered with a generic ROI claim ('ROI schon im zweiten Monat'). She should first have explored the objection — e.g. 'Verstehe ich das richtig, dass Budget grundsätzlich nicht vorhanden ist, oder ist es eher eine Frage der Priorisierung?' — to understand whether this was a real constraint, a deflection, or a signal that value hadn't landed yet. Addressing root cause before responding is essential.",
+      "Close with a calendared next step, not a material drop: The call ended with Anna promising to send a case study and following up in two weeks — entirely on her initiative, with no commitment from Herr Bauer. In German B2B sales, this passive close rarely advances a deal. Instead, Anna should have proposed a concrete next meeting directly on the call: 'Wenn Ihnen die Fallstudie gefällt — darf ich gleich einen Termin für Donnerstag in zwei Wochen in den Kalender eintragen, damit wir das gemeinsam durchgehen?' A prospect who agrees to a calendar invite is far more committed than one who says 'ja, schicken Sie mir etwas zu.'"
+    ],
+    "issue_tags": [
+      "no_discovery",
+      "objection_missed",
+      "no_value_prop",
+      "too_fast"
+    ],
+    "overall_score": 32,
+    "raw": {
+      "discovery_score": 18,
+      "improvements": [
+        "Run real discovery before pitching: After Herr Bauer revealed 'we have no time for call analysis,' Anna should have asked at least 2–3 follow-up questions before mentioning the product at all — e.g. 'Was passiert dadurch konkret in Ihrem Vertrieb?', 'Wie viele Calls führt Ihr Team pro Woche?', 'Wer wäre bei Ihnen dafür verantwortlich?' Jumping straight to 'Stellen Sie sich vor...' skipped the entire discovery phase and made the pitch feel generic rather than tailored.",
+        "Handle the budget objection consultatively, not defensively: When Herr Bauer said 'kein Budget,' Anna immediately countered with a generic ROI claim ('ROI schon im zweiten Monat'). She should first have explored the objection — e.g. 'Verstehe ich das richtig, dass Budget grundsätzlich nicht vorhanden ist, oder ist es eher eine Frage der Priorisierung?' — to understand whether this was a real constraint, a deflection, or a signal that value hadn't landed yet. Addressing root cause before responding is essential.",
+        "Close with a calendared next step, not a material drop: The call ended with Anna promising to send a case study and following up in two weeks — entirely on her initiative, with no commitment from Herr Bauer. In German B2B sales, this passive close rarely advances a deal. Instead, Anna should have proposed a concrete next meeting directly on the call: 'Wenn Ihnen die Fallstudie gefällt — darf ich gleich einen Termin für Donnerstag in zwei Wochen in den Kalender eintragen, damit wir das gemeinsam durchgehen?' A prospect who agrees to a calendar invite is far more committed than one who says 'ja, schicken Sie mir etwas zu.'"
+      ],
+      "issue_tags": [
+        "no_discovery",
+        "objection_missed",
+        "no_value_prop",
+        "too_fast"
+      ],
+      "objection_handling_score": 28,
+      "overall_score": 32,
+      "strengths": [
+        "Anna opened with a relevant, single qualifying question ('Wie analysieren Sie heute Ihre Sales-Calls?') that immediately surfaced a genuine pain point — Herr Bauer's admission that they do no call analysis at all was valuable signal that she correctly identified.",
+        "Anna attempted to secure a follow-up touchpoint at the end of the call, showing awareness that the conversation needs to continue — even if the next step agreed upon was too passive and non-committal."
+      ],
+      "summary": "Anna called Herr Bauer cold (or near-cold) and pivoted immediately into a product pitch after a single surface-level question. No agenda was set, no situation or pain was properly explored, the budget objection was deflected with a generic ROI claim, and the call closed with a passive \"send material\" outcome rather than a committed next meeting."
+    },
+    "refusal_reason": null,
+    "refused": false,
+    "strengths": [
+      "Anna opened with a relevant, single qualifying question ('Wie analysieren Sie heute Ihre Sales-Calls?') that immediately surfaced a genuine pain point — Herr Bauer's admission that they do no call analysis at all was valuable signal that she correctly identified.",
+      "Anna attempted to secure a follow-up touchpoint at the end of the call, showing awareness that the conversation needs to continue — even if the next step agreed upon was too passive and non-committal."
+    ],
+    "summary": "Anna called Herr Bauer cold (or near-cold) and pivoted immediately into a product pitch after a single surface-level question. No agenda was set, no situation or pain was properly explored, the budget objection was deflected with a generic ROI claim, and the call closed with a passive \"send material\" outcome rather than a committed next meeting."
+  },
+  "pipeline": "v1",
+  "recorded_at": "2026-06-10T15:32:02Z"
+}

@@ -1,0 +1,22 @@
+{
+  "_comment": "NUM-1443 Doer extraction gold set. Hand-label action items + decisions for the 10-meeting subset of the 58-meeting staging corpus (same corpus as NUM-1367 chat eval). Copy this to cases.json and fill it. Labeling protocol in README.md. `owner_speaker` is the neutral acoustic label ('Speaker 2') the task was assigned to, or omitted if the transcript does not say. `verbatim_quote` is an exact substring of the transcript that grounds the item (used for the strict-tier match and to sanity-check the label).",
+  "meetings": [
+    {
+      "meeting_id": "de-call-01",
+      "action_items": [
+        {
+          "title": "Send the pricing proposal to the buyer",
+          "owner_speaker": "Speaker 1",
+          "due_date": "by end of week",
+          "verbatim_quote": "Ich schicke Ihnen das Preisangebot bis Ende der Woche."
+        }
+      ],
+      "decisions": [
+        {
+          "title": "Proceed with a 3-month pilot",
+          "verbatim_quote": "Wir machen einen dreimonatigen Piloten."
+        }
+      ]
+    }
+  ]
+}

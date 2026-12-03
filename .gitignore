@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.env.*
+*.env
+node_modules/
+.next/
+dist/
+build/
+*.tsbuildinfo
+.DS_Store
+test-results/
+playwright-report/
+*.log

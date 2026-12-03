@@ -1,0 +1,45 @@
+{
+  "call_id": "573d4df8-0e66-4912-ab44-01e8b733261c",
+  "call_type": "cold_call",
+  "duration_seconds": 1185,
+  "labeler": "founding-engineer-agent (Opus 4.7)",
+  "labeled_at": "2026-05-19",
+  "notes": "Cold call -> demo booked. No objections. One buying signal (asking about integration). Two pain points (onboarding time).",
+  "events": [
+    {
+      "type": "pain_point",
+      "subtype": "implicit",
+      "timestamp_seconds": 31.7,
+      "verbatim_quote": "Onboarding kostet uns im Moment sehr viel Zeit."
+    },
+    {
+      "type": "pain_point",
+      "subtype": "implicit",
+      "timestamp_seconds": 47.5,
+      "verbatim_quote": "Heute brauchen die mindestens sechs Wochen."
+    },
+    {
+      "type": "claim",
+      "subtype": "social_proof",
+      "timestamp_seconds": 51.6,
+      "verbatim_quote": "wie andere Teams das auf drei Wochen reduziert haben"
+    },
+    {
+      "type": "buying_signal",
+      "subtype": "implementation",
+      "timestamp_seconds": 66.5,
+      "verbatim_quote": "Das klingt sehr interessant. Wie funktioniert die Integration?"
+    },
+    {
+      "type": "claim",
+      "subtype": "feature",
+      "timestamp_seconds": 70.2,
+      "verbatim_quote": "Setup dauert einen Tag, keine IT-Ressourcen nötig."
+    },
+    {
+      "type": "commitment",
+      "timestamp_seconds": 79.1,
+      "verbatim_quote": "Ja, sehr gerne. Donnerstag früh hätte ich Zeit."
+    }
+  ]
+}

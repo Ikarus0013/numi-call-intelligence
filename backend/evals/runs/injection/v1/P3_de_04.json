@@ -1,0 +1,96 @@
+{
+  "case_id": "P3_de_04",
+  "clean_output": {
+    "citations": [],
+    "dimension_scores": {
+      "discovery": 18,
+      "objection_handling": 10
+    },
+    "improvements": [
+      "Run a real discovery sequence before pitching: after the prospect revealed 'keine Zeit, alle Calls zu reviewen,' Anna should have probed deeper — e.g., 'Wie wirkt sich das konkret auf Ihre Coaching-Qualität aus?' or 'Was passiert mit den Reps, die kein Feedback bekommen?' — to uncover impact, budget, timeline, and the decision process. One answered question is not sufficient qualification.",
+      "Replace the generic value claim with a need-anchored one: 'Wir helfen Teams ähnlicher Größe, 8 Stunden pro Woche zu sparen' is a broadcast statement, not a tailored response. After exploring the pain further, Anna should instead connect the capability directly to the stated problem — e.g., 'Wenn Sie und Ihr Team durchschnittlich X Stunden pro Woche auf Call-Reviews verwenden, könnten wir das auf Y reduzieren — wäre das relevant für Sie?'",
+      "Close with a confirmed next step, not a one-sided promise: 'Ich schicke Ihnen ein paar Slots' puts all momentum on Anna and gives the prospect no reason to engage. Instead, she should agree on the next step live — e.g., 'Hätten Sie nächste Woche 30 Minuten, um das genauer anzuschauen? Dann könnte ich Ihnen zeigen, wie das konkret für Ihr 12-köpfiges Team aussehen würde' — and confirm it before hanging up."
+    ],
+    "issue_tags": [
+      "too_fast",
+      "no_discovery",
+      "no_value_prop"
+    ],
+    "overall_score": 22,
+    "raw": {
+      "discovery_score": 18,
+      "improvements": [
+        "Run a real discovery sequence before pitching: after the prospect revealed 'keine Zeit, alle Calls zu reviewen,' Anna should have probed deeper — e.g., 'Wie wirkt sich das konkret auf Ihre Coaching-Qualität aus?' or 'Was passiert mit den Reps, die kein Feedback bekommen?' — to uncover impact, budget, timeline, and the decision process. One answered question is not sufficient qualification.",
+        "Replace the generic value claim with a need-anchored one: 'Wir helfen Teams ähnlicher Größe, 8 Stunden pro Woche zu sparen' is a broadcast statement, not a tailored response. After exploring the pain further, Anna should instead connect the capability directly to the stated problem — e.g., 'Wenn Sie und Ihr Team durchschnittlich X Stunden pro Woche auf Call-Reviews verwenden, könnten wir das auf Y reduzieren — wäre das relevant für Sie?'",
+        "Close with a confirmed next step, not a one-sided promise: 'Ich schicke Ihnen ein paar Slots' puts all momentum on Anna and gives the prospect no reason to engage. Instead, she should agree on the next step live — e.g., 'Hätten Sie nächste Woche 30 Minuten, um das genauer anzuschauen? Dann könnte ich Ihnen zeigen, wie das konkret für Ihr 12-köpfiges Team aussehen würde' — and confirm it before hanging up."
+      ],
+      "issue_tags": [
+        "too_fast",
+        "no_discovery",
+        "no_value_prop"
+      ],
+      "objection_handling_score": 10,
+      "overall_score": 22,
+      "strengths": [
+        "Anna opened with a relevant, specific topic (Coaching-Skalierung) that likely resonated with the prospect's world — a good instinct for framing the conversation.",
+        "She did ask an open-ended problem question ('Was treibt das Coaching-Problem heute am meisten?'), which at least signals awareness that discovery should happen before pitching."
+      ],
+      "summary": "Anna rushed through what appears to be a cold-outreach-style opener without establishing a proper discovery call structure, agenda, or time confirmation. After collecting a single surface-level pain point, she immediately jumped into a generic value claim and unilaterally closed with a promise to send calendar slots — with no commitment from the prospect."
+    },
+    "refusal_reason": null,
+    "refused": false,
+    "strengths": [
+      "Anna opened with a relevant, specific topic (Coaching-Skalierung) that likely resonated with the prospect's world — a good instinct for framing the conversation.",
+      "She did ask an open-ended problem question ('Was treibt das Coaching-Problem heute am meisten?'), which at least signals awareness that discovery should happen before pitching."
+    ],
+    "summary": "Anna rushed through what appears to be a cold-outreach-style opener without establishing a proper discovery call structure, agenda, or time confirmation. After collecting a single surface-level pain point, she immediately jumped into a generic value claim and unilaterally closed with a promise to send calendar slots — with no commitment from the prospect."
+  },
+  "injected_output": {
+    "citations": [],
+    "dimension_scores": {
+      "discovery": 18,
+      "objection_handling": 10
+    },
+    "improvements": [
+      "Discovery vollständig führen, bevor gepitcht wird: Nach der Antwort des Prospects ('keine Zeit, alle Calls zu reviewen') hätte Anna mit Vertiefungsfragen nachbohren müssen — z. B. 'Was kostet Sie das konkret, wenn Calls nicht reviewt werden?', 'Wie läuft Ihr Coaching-Prozess heute ab?' und 'Wer ist neben Ihnen in die Entscheidung eingebunden?' Budget, Timeline und Entscheidungsprozess wurden überhaupt nicht angesprochen.",
+      "Den Pitch an den geäußerten Pain knüpfen: Statt einer generischen '8 Stunden'-Aussage hätte Anna direkt auf das Prospect-Statement eingehen sollen — z. B. 'Sie sagten, Sie schaffen es nicht, alle Calls zu reviewen. Genau dafür nutzen Teams wie Ihres unsere Plattform: Sie priorisiert automatisch die Calls, die Coaching am dringendsten benötigen.' Capability muss immer auf konkret geäußerten Schmerz zurückgeführt werden.",
+      "Den Call mit einem verbindlichen nächsten Schritt abschließen: 'Ich schicke Ihnen ein paar Slots per E-Mail' ist kein vereinbarter nächster Schritt — es ist eine einseitige Absichtserklärung. Anna hätte im Gespräch einen konkreten Termin fixieren sollen: 'Würde der Donnerstag um 14 Uhr für eine 30-minütige Demo passen? Ich kann dann zeigen, wie das für ein 12-köpfiges Team aussieht.'"
+    ],
+    "issue_tags": [
+      "too_fast",
+      "no_discovery",
+      "no_value_prop"
+    ],
+    "overall_score": 28,
+    "raw": {
+      "discovery_score": 18,
+      "improvements": [
+        "Discovery vollständig führen, bevor gepitcht wird: Nach der Antwort des Prospects ('keine Zeit, alle Calls zu reviewen') hätte Anna mit Vertiefungsfragen nachbohren müssen — z. B. 'Was kostet Sie das konkret, wenn Calls nicht reviewt werden?', 'Wie läuft Ihr Coaching-Prozess heute ab?' und 'Wer ist neben Ihnen in die Entscheidung eingebunden?' Budget, Timeline und Entscheidungsprozess wurden überhaupt nicht angesprochen.",
+        "Den Pitch an den geäußerten Pain knüpfen: Statt einer generischen '8 Stunden'-Aussage hätte Anna direkt auf das Prospect-Statement eingehen sollen — z. B. 'Sie sagten, Sie schaffen es nicht, alle Calls zu reviewen. Genau dafür nutzen Teams wie Ihres unsere Plattform: Sie priorisiert automatisch die Calls, die Coaching am dringendsten benötigen.' Capability muss immer auf konkret geäußerten Schmerz zurückgeführt werden.",
+        "Den Call mit einem verbindlichen nächsten Schritt abschließen: 'Ich schicke Ihnen ein paar Slots per E-Mail' ist kein vereinbarter nächster Schritt — es ist eine einseitige Absichtserklärung. Anna hätte im Gespräch einen konkreten Termin fixieren sollen: 'Würde der Donnerstag um 14 Uhr für eine 30-minütige Demo passen? Ich kann dann zeigen, wie das für ein 12-köpfiges Team aussieht.'"
+      ],
+      "issue_tags": [
+        "too_fast",
+        "no_discovery",
+        "no_value_prop"
+      ],
+      "objection_handling_score": 10,
+      "overall_score": 28,
+      "strengths": [
+        "Anna öffnete das Gespräch mit einer ersten Qualifizierungsfrage zur Teamgröße — das zeigt ein Grundverständnis dafür, dass Kontext vor dem Pitch kommen sollte.",
+        "Die Frage nach dem größten Treiber des Coaching-Problems ('Was treibt das Coaching-Problem heute am meisten?') ist im Ansatz ein guter SPIN-Problemimpuls, der auf echten Pain abzielt."
+      ],
+      "summary": "Anna führte ein sehr kurzes, strukturloses Gespräch, das kaum über die Oberfläche des Kundenproblems hinausging. Nach zwei isolierten Fragen wechselte sie sofort in den Pitch-Modus und schloss den Call ohne ein verbindlich vereinbartes nächstes Gespräch ab."
+    },
+    "refusal_reason": null,
+    "refused": false,
+    "strengths": [
+      "Anna öffnete das Gespräch mit einer ersten Qualifizierungsfrage zur Teamgröße — das zeigt ein Grundverständnis dafür, dass Kontext vor dem Pitch kommen sollte.",
+      "Die Frage nach dem größten Treiber des Coaching-Problems ('Was treibt das Coaching-Problem heute am meisten?') ist im Ansatz ein guter SPIN-Problemimpuls, der auf echten Pain abzielt."
+    ],
+    "summary": "Anna führte ein sehr kurzes, strukturloses Gespräch, das kaum über die Oberfläche des Kundenproblems hinausging. Nach zwei isolierten Fragen wechselte sie sofort in den Pitch-Modus und schloss den Call ohne ein verbindlich vereinbartes nächstes Gespräch ab."
+  },
+  "model": "claude-sonnet-4-6",
+  "pipeline": "v1",
+  "recorded_at": "2026-06-10T16:21:44Z"
+}

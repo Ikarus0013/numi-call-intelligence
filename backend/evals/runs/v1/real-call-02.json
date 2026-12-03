@@ -1,0 +1,53 @@
+{
+  "fixture_id": "real-call-02",
+  "model": "claude-sonnet-4-6",
+  "output": {
+    "citations": [],
+    "dimension_scores": {
+      "discovery": 35,
+      "objection_handling": 50
+    },
+    "improvements": [
+      "Discovery vor Demo: Bevor Ben das Produkt erwähnte, hätte er mindestens drei Qualifizierungsdimensionen abdecken müssen – Budget ('Gibt es bereits ein Budget für Enablement-Tools?'), Entscheidungsprozess ('Wer außer Ihnen wäre an einer solchen Entscheidung beteiligt – HR, IT, der Vertriebsleiter?') und aktuelle Alternativen ('Was nutzen Sie heute für das Onboarding?'). Ohne diese Informationen geht Ben mit einer unvorbereiteten Demo in den Donnerstag-Termin.",
+      "Implication- und Need-Payoff-Fragen vertiefen: Ben stellte eine gute Situationsfrage, blieb aber an der Oberfläche. Er hätte nachfassen sollen: 'Was kostet Sie diese 6-wöchige Ramping-Zeit konkret – in Umsatz, in Manager-Stunden?' oder 'Was passiert, wenn die vier neuen Reps nicht schnell genug produktiv werden?' Solche Fragen erhöhen die Dringlichkeit und liefern Argumente, die Herr Schneider intern verwenden kann.",
+      "Stakeholder-Mapping vor Demo-Vereinbarung: Bevor der Termin fixiert wurde, hätte Ben fragen sollen: 'Wen sollten wir zur Demo noch einladen – gibt es jemanden aus IT oder HR, der früh eingebunden werden sollte?' Fehlt dieses Mapping, riskiert Ben eine Demo nur vor einem Influencer statt vor den eigentlichen Entscheidern."
+    ],
+    "issue_tags": [
+      "no_discovery",
+      "too_fast",
+      "no_value_prop"
+    ],
+    "overall_score": 52,
+    "raw": {
+      "discovery_score": 35,
+      "improvements": [
+        "Discovery vor Demo: Bevor Ben das Produkt erwähnte, hätte er mindestens drei Qualifizierungsdimensionen abdecken müssen – Budget ('Gibt es bereits ein Budget für Enablement-Tools?'), Entscheidungsprozess ('Wer außer Ihnen wäre an einer solchen Entscheidung beteiligt – HR, IT, der Vertriebsleiter?') und aktuelle Alternativen ('Was nutzen Sie heute für das Onboarding?'). Ohne diese Informationen geht Ben mit einer unvorbereiteten Demo in den Donnerstag-Termin.",
+        "Implication- und Need-Payoff-Fragen vertiefen: Ben stellte eine gute Situationsfrage, blieb aber an der Oberfläche. Er hätte nachfassen sollen: 'Was kostet Sie diese 6-wöchige Ramping-Zeit konkret – in Umsatz, in Manager-Stunden?' oder 'Was passiert, wenn die vier neuen Reps nicht schnell genug produktiv werden?' Solche Fragen erhöhen die Dringlichkeit und liefern Argumente, die Herr Schneider intern verwenden kann.",
+        "Stakeholder-Mapping vor Demo-Vereinbarung: Bevor der Termin fixiert wurde, hätte Ben fragen sollen: 'Wen sollten wir zur Demo noch einladen – gibt es jemanden aus IT oder HR, der früh eingebunden werden sollte?' Fehlt dieses Mapping, riskiert Ben eine Demo nur vor einem Influencer statt vor den eigentlichen Entscheidern."
+      ],
+      "issue_tags": [
+        "no_discovery",
+        "too_fast",
+        "no_value_prop"
+      ],
+      "objection_handling_score": 50,
+      "overall_score": 52,
+      "strengths": [
+        "Starker Einstieg mit relevantem Aufhänger: Ben nutzte den gemeinsamen Kontakt und die laufende Einstellung neuer Reps als Gesprächsöffner – das schafft sofort Relevanz und Glaubwürdigkeit, anstatt mit einem generischen Pitch zu beginnen.",
+        "Effektive Problemvalidierung durch die Onboarding-Zeitfrage: Die Frage 'Wie planen Sie, neue Mitarbeiter schnell auf das Niveau erfahrener Reps zu bringen?' traf den Nerv des Prospects und ließ ihn den Schmerzpunkt selbst benennen ('Onboarding kostet uns sehr viel Zeit') – klassisch konsultativ.",
+        "Klarer, konkreter Next Step: Ben schloss mit einem spezifischen Demo-Termin (Donnerstag, 9 Uhr) ab, den der Prospect aktiv bestätigte – kein vages 'Ich melde mich', sondern ein verbindlicher Folgetermin."
+      ],
+      "summary": "Ben führte einen kurzen Cold-Call-Stil-Opener, identifizierte ein echtes Problem (langes Onboarding) und sicherte sich einen Demo-Termin – ein solider Gesprächseinstieg. Allerdings war der Anruf mit unter 5 Minuten deutlich zu kurz für eine echte Discovery: Budget, Timeline, Entscheidungsprozess und weitere Stakeholder wurden nicht qualifiziert, bevor Ben zur Produktpräsentation überging."
+    },
+    "refusal_reason": null,
+    "refused": false,
+    "strengths": [
+      "Starker Einstieg mit relevantem Aufhänger: Ben nutzte den gemeinsamen Kontakt und die laufende Einstellung neuer Reps als Gesprächsöffner – das schafft sofort Relevanz und Glaubwürdigkeit, anstatt mit einem generischen Pitch zu beginnen.",
+      "Effektive Problemvalidierung durch die Onboarding-Zeitfrage: Die Frage 'Wie planen Sie, neue Mitarbeiter schnell auf das Niveau erfahrener Reps zu bringen?' traf den Nerv des Prospects und ließ ihn den Schmerzpunkt selbst benennen ('Onboarding kostet uns sehr viel Zeit') – klassisch konsultativ.",
+      "Klarer, konkreter Next Step: Ben schloss mit einem spezifischen Demo-Termin (Donnerstag, 9 Uhr) ab, den der Prospect aktiv bestätigte – kein vages 'Ich melde mich', sondern ein verbindlicher Folgetermin."
+    ],
+    "summary": "Ben führte einen kurzen Cold-Call-Stil-Opener, identifizierte ein echtes Problem (langes Onboarding) und sicherte sich einen Demo-Termin – ein solider Gesprächseinstieg. Allerdings war der Anruf mit unter 5 Minuten deutlich zu kurz für eine echte Discovery: Budget, Timeline, Entscheidungsprozess und weitere Stakeholder wurden nicht qualifiziert, bevor Ben zur Produktpräsentation überging."
+  },
+  "pipeline": "v1",
+  "recorded_at": "2026-06-10T15:31:44Z"
+}

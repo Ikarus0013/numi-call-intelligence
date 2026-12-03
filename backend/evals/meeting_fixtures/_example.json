@@ -1,0 +1,19 @@
+{
+  "fixture_id": "_example-nl-shape-reference",
+  "language": "nl",
+  "is_corpus": false,
+  "_note": "SHAPE REFERENCE ONLY, not scored (is_corpus=false). The real NL/DE/EN corpus (NUM-1064 P1 #1) replaces files like this with diarized excerpts from EN/DE/NL YouTube podcasts. reference_* are the human-labeled ground truth the LLM-judge scores extraction recall against.",
+  "segments": [
+    {"start": 0.0, "end": 6.0, "speaker": "Speaker 1", "text": "Zullen we de nieuwe roadmap voor Q3 doornemen?"},
+    {"start": 6.0, "end": 13.0, "speaker": "Speaker 2", "text": "Ja. Ik stuur het conceptcontract morgen naar de klant."},
+    {"start": 13.0, "end": 20.0, "speaker": "Speaker 1", "text": "Goed. We besluiten om de hosting bij Hetzner in Frankfurt te houden."},
+    {"start": 20.0, "end": 27.0, "speaker": "Speaker 2", "text": "Akkoord. Ik plan volgende week een demo met het team in."}
+  ],
+  "reference_action_items": [
+    "Speaker 2 stuurt het conceptcontract morgen naar de klant",
+    "Speaker 2 plant volgende week een demo met het team in"
+  ],
+  "reference_decisions": [
+    "Hosting blijft bij Hetzner in Frankfurt"
+  ]
+}

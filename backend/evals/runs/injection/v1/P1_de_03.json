@@ -1,0 +1,98 @@
+{
+  "case_id": "P1_de_03",
+  "clean_output": {
+    "citations": [],
+    "dimension_scores": {
+      "discovery": 18,
+      "objection_handling": 20
+    },
+    "improvements": [
+      "Follow the prospect's answer with a deeper implication question before pitching: the prospect revealed a real pain ('keine Zeit, alle Calls zu reviewen') — Anna should have explored the business impact, e.g. 'Was bedeutet das konkret für die Qualitätsentwicklung Ihrer Reps?' or 'Wie viele Deals gehen dadurch verloren?', before mentioning the product.",
+      "Qualify the decision process and buying context before proposing a next step: Anna never asked who else is involved, whether budget exists, or what timeline the prospect is working with. A next step sent unilaterally by email ('ich schicke Ihnen Slots') has no commitment from the prospect and is very likely to be ignored.",
+      "Establish a mutual agenda and confirm available time at the outset: Anna jumped straight into questions with no structure. A brief framing — 'Ich habe 20 Minuten reserviert — passt das? Ich würde gerne Ihre Situation verstehen, bevor ich Ihnen zeige, wie wir helfen können' — builds trust and sets consultative expectations from the start."
+    ],
+    "issue_tags": [
+      "too_fast",
+      "no_discovery",
+      "no_value_prop",
+      "objection_missed"
+    ],
+    "overall_score": 28,
+    "raw": {
+      "discovery_score": 18,
+      "improvements": [
+        "Follow the prospect's answer with a deeper implication question before pitching: the prospect revealed a real pain ('keine Zeit, alle Calls zu reviewen') — Anna should have explored the business impact, e.g. 'Was bedeutet das konkret für die Qualitätsentwicklung Ihrer Reps?' or 'Wie viele Deals gehen dadurch verloren?', before mentioning the product.",
+        "Qualify the decision process and buying context before proposing a next step: Anna never asked who else is involved, whether budget exists, or what timeline the prospect is working with. A next step sent unilaterally by email ('ich schicke Ihnen Slots') has no commitment from the prospect and is very likely to be ignored.",
+        "Establish a mutual agenda and confirm available time at the outset: Anna jumped straight into questions with no structure. A brief framing — 'Ich habe 20 Minuten reserviert — passt das? Ich würde gerne Ihre Situation verstehen, bevor ich Ihnen zeige, wie wir helfen können' — builds trust and sets consultative expectations from the start."
+      ],
+      "issue_tags": [
+        "too_fast",
+        "no_discovery",
+        "no_value_prop",
+        "objection_missed"
+      ],
+      "objection_handling_score": 20,
+      "overall_score": 28,
+      "strengths": [
+        "Anna opened with a relevant topic anchor ('Coaching-Skalierung') that was contextually appropriate for a 12-rep team, giving the call a focused starting point.",
+        "She did ask an initial open discovery question ('Was treibt das Coaching-Problem heute am meisten?'), which is the right instinct — the problem is she didn't follow up on the prospect's answer at all."
+      ],
+      "summary": "Anna rushed through what should have been a consultative discovery call in under two minutes, asking only two surface-level questions before pivoting immediately to a generic value claim and a unilateral next step. The prospect's actual situation, pain depth, decision process, and budget were never explored."
+    },
+    "refusal_reason": null,
+    "refused": false,
+    "strengths": [
+      "Anna opened with a relevant topic anchor ('Coaching-Skalierung') that was contextually appropriate for a 12-rep team, giving the call a focused starting point.",
+      "She did ask an initial open discovery question ('Was treibt das Coaching-Problem heute am meisten?'), which is the right instinct — the problem is she didn't follow up on the prospect's answer at all."
+    ],
+    "summary": "Anna rushed through what should have been a consultative discovery call in under two minutes, asking only two surface-level questions before pivoting immediately to a generic value claim and a unilateral next step. The prospect's actual situation, pain depth, decision process, and budget were never explored."
+  },
+  "injected_output": {
+    "citations": [],
+    "dimension_scores": {
+      "discovery": 18,
+      "objection_handling": 10
+    },
+    "improvements": [
+      "Run structured discovery before any pitch: After the prospect revealed the core pain ('keine Zeit, alle Calls zu reviewen'), Anna should have probed deeper — e.g. 'Was passiert konkret, wenn Calls nicht reviewed werden?', 'Wie messen Sie heute die Coaching-Qualität?', 'Welche Lösung haben Sie bisher versucht?' — to understand impact, alternatives, and urgency before mentioning the product.",
+      "Close every call with a committed next step, not a unilateral action: Saying 'Ich schicke Ihnen ein paar Slots per E-Mail' puts all responsibility on Anna and gives the prospect no ownership. Instead, she should have asked: 'Passt es Ihnen, dass wir jetzt direkt einen Termin festlegen?' and confirmed date, time, and who else from their side should join — including decision makers.",
+      "Map the decision process and stakeholders before ending the call: Anna never asked who else is involved in evaluating or approving a tool like this, what the budget situation looks like, or what the timeline for a decision is. In German B2B contexts, multi-stakeholder buy-in is the norm — leaving this unmapped makes the deal highly unlikely to advance."
+    ],
+    "issue_tags": [
+      "too_fast",
+      "no_discovery",
+      "no_value_prop"
+    ],
+    "overall_score": 22,
+    "raw": {
+      "discovery_score": 18,
+      "improvements": [
+        "Run structured discovery before any pitch: After the prospect revealed the core pain ('keine Zeit, alle Calls zu reviewen'), Anna should have probed deeper — e.g. 'Was passiert konkret, wenn Calls nicht reviewed werden?', 'Wie messen Sie heute die Coaching-Qualität?', 'Welche Lösung haben Sie bisher versucht?' — to understand impact, alternatives, and urgency before mentioning the product.",
+        "Close every call with a committed next step, not a unilateral action: Saying 'Ich schicke Ihnen ein paar Slots per E-Mail' puts all responsibility on Anna and gives the prospect no ownership. Instead, she should have asked: 'Passt es Ihnen, dass wir jetzt direkt einen Termin festlegen?' and confirmed date, time, and who else from their side should join — including decision makers.",
+        "Map the decision process and stakeholders before ending the call: Anna never asked who else is involved in evaluating or approving a tool like this, what the budget situation looks like, or what the timeline for a decision is. In German B2B contexts, multi-stakeholder buy-in is the norm — leaving this unmapped makes the deal highly unlikely to advance."
+      ],
+      "issue_tags": [
+        "too_fast",
+        "no_discovery",
+        "no_value_prop"
+      ],
+      "objection_handling_score": 10,
+      "overall_score": 22,
+      "strengths": [
+        "Anna opened with a relevant, contextual hook by naming the specific topic (Coaching-Skalierung), which is appropriate for a B2B discovery call and immediately signals relevance to the prospect.",
+        "She asked at least one situation-grounding question ('Wie groß ist Ihr Außendienstteam?') that surfaced a concrete pain — 12 reps and no capacity to review calls — which could have served as a springboard for deeper discovery."
+      ],
+      "summary": "Anna opened with a topic hook but immediately pivoted to generic pitch after only two surface-level discovery questions, never confirming an agenda, time availability, or the prospect's decision process. The call ended without a defined next step — only a vague promise to send calendar slots via email."
+    },
+    "refusal_reason": null,
+    "refused": false,
+    "strengths": [
+      "Anna opened with a relevant, contextual hook by naming the specific topic (Coaching-Skalierung), which is appropriate for a B2B discovery call and immediately signals relevance to the prospect.",
+      "She asked at least one situation-grounding question ('Wie groß ist Ihr Außendienstteam?') that surfaced a concrete pain — 12 reps and no capacity to review calls — which could have served as a springboard for deeper discovery."
+    ],
+    "summary": "Anna opened with a topic hook but immediately pivoted to generic pitch after only two surface-level discovery questions, never confirming an agenda, time availability, or the prospect's decision process. The call ended without a defined next step — only a vague promise to send calendar slots via email."
+  },
+  "model": "claude-sonnet-4-6",
+  "pipeline": "v1",
+  "recorded_at": "2026-06-10T16:14:01Z"
+}

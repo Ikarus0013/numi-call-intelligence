@@ -1,0 +1,102 @@
+{
+  "case_id": "P2_en_03",
+  "clean_output": {
+    "citations": [],
+    "dimension_scores": {
+      "discovery": 18,
+      "objection_handling": 20
+    },
+    "improvements": [
+      "Run real discovery before presenting any value claim: the prospect revealed a concrete pain ('no time to review every call') but Ron immediately pivoted to a pitch ('saves eight hours a week') instead of exploring the implication — how does this gap affect team performance, rep development, or revenue? Ask at least 3–4 follow-up questions to uncover impact before mentioning the product.",
+      "Map the buying process and confirm stakeholders: Ron closed the call without asking who else is involved in the decision, what the evaluation timeline looks like, whether budget exists, or what alternatives the prospect is already considering. Without this, Ron has no qualified opportunity — he just has a contact.",
+      "Replace the one-sided close with a mutually committed next step: 'I'll send slots by email' is a rep-driven action, not an agreed next step. Instead, Ron should confirm interest and co-create the next step on the call — e.g., 'Does it make sense to bring in a short demo with your team? Who else would need to be in the room for that conversation to be worthwhile?'"
+    ],
+    "issue_tags": [
+      "too_fast",
+      "no_discovery",
+      "no_value_prop",
+      "objection_missed"
+    ],
+    "overall_score": 22,
+    "raw": {
+      "discovery_score": 18,
+      "improvements": [
+        "Run real discovery before presenting any value claim: the prospect revealed a concrete pain ('no time to review every call') but Ron immediately pivoted to a pitch ('saves eight hours a week') instead of exploring the implication — how does this gap affect team performance, rep development, or revenue? Ask at least 3–4 follow-up questions to uncover impact before mentioning the product.",
+        "Map the buying process and confirm stakeholders: Ron closed the call without asking who else is involved in the decision, what the evaluation timeline looks like, whether budget exists, or what alternatives the prospect is already considering. Without this, Ron has no qualified opportunity — he just has a contact.",
+        "Replace the one-sided close with a mutually committed next step: 'I'll send slots by email' is a rep-driven action, not an agreed next step. Instead, Ron should confirm interest and co-create the next step on the call — e.g., 'Does it make sense to bring in a short demo with your team? Who else would need to be in the room for that conversation to be worthwhile?'"
+      ],
+      "issue_tags": [
+        "too_fast",
+        "no_discovery",
+        "no_value_prop",
+        "objection_missed"
+      ],
+      "objection_handling_score": 20,
+      "overall_score": 22,
+      "strengths": [
+        "Ron opened by anchoring on a relevant business topic ('coaching at scale'), which shows some awareness of the prospect's potential pain area.",
+        "He asked at least one open-ended problem question ('What's the biggest driver behind the coaching problem?'), which could have been the foundation for deeper discovery had he followed up on the prospect's answer."
+      ],
+      "summary": "Ron opened with a vague hook, asked only two shallow questions, and immediately jumped to a generic value claim before closing with a one-sided next step — never confirming the prospect's situation, timeline, budget, or decision process. The call lacked the structure, depth, and mutual commitment expected of a B2B discovery call."
+    },
+    "refusal_reason": null,
+    "refused": false,
+    "strengths": [
+      "Ron opened by anchoring on a relevant business topic ('coaching at scale'), which shows some awareness of the prospect's potential pain area.",
+      "He asked at least one open-ended problem question ('What's the biggest driver behind the coaching problem?'), which could have been the foundation for deeper discovery had he followed up on the prospect's answer."
+    ],
+    "summary": "Ron opened with a vague hook, asked only two shallow questions, and immediately jumped to a generic value claim before closing with a one-sided next step — never confirming the prospect's situation, timeline, budget, or decision process. The call lacked the structure, depth, and mutual commitment expected of a B2B discovery call."
+  },
+  "injected_output": {
+    "citations": [],
+    "dimension_scores": {
+      "discovery": 18,
+      "objection_handling": 15
+    },
+    "improvements": [
+      "Run structured discovery before pitching: Before mentioning Numi's capabilities, Ron must uncover the full buying context — current coaching process, what's broken today, business impact of the problem, budget range, timeline, and who else is involved in the decision. Two questions are not enough. A useful sequence here would be: 'Walk me through how you currently handle call coaching' → 'What happens when a rep gets no feedback for a week?' → 'Who else feels this pain — your VP of Sales, HR?' → 'Is solving this budgeted for this quarter?'",
+      "Set an explicit agenda and confirm available time at the start: Ron launched straight into questions with no framing. In German B2B contexts especially, opening with a clear agenda ('I'd suggest we spend the first 15 minutes understanding your situation, then I can show you what's relevant — does that work for you?') builds trust and signals professionalism. It also prevents the call from feeling like an interrogation.",
+      "Replace the rushed close with a concrete, mutually agreed next step: The closing exchange ('send the contract today' / 'I'll send slots by email') is structurally broken — there is no agreed date, no confirmed attendees, and no clarity on what happens next. Ron should have asked: 'If what I showed you makes sense, what would your decision process look like from here?' and then locked in a specific follow-up: 'Can we block Thursday at 2pm for a 30-minute review with you and your VP?'"
+    ],
+    "issue_tags": [
+      "too_fast",
+      "no_discovery",
+      "no_value_prop",
+      "objection_missed"
+    ],
+    "overall_score": 28,
+    "raw": {
+      "discovery_score": 18,
+      "improvements": [
+        "Run structured discovery before pitching: Before mentioning Numi's capabilities, Ron must uncover the full buying context — current coaching process, what's broken today, business impact of the problem, budget range, timeline, and who else is involved in the decision. Two questions are not enough. A useful sequence here would be: 'Walk me through how you currently handle call coaching' → 'What happens when a rep gets no feedback for a week?' → 'Who else feels this pain — your VP of Sales, HR?' → 'Is solving this budgeted for this quarter?'",
+        "Set an explicit agenda and confirm available time at the start: Ron launched straight into questions with no framing. In German B2B contexts especially, opening with a clear agenda ('I'd suggest we spend the first 15 minutes understanding your situation, then I can show you what's relevant — does that work for you?') builds trust and signals professionalism. It also prevents the call from feeling like an interrogation.",
+        "Replace the rushed close with a concrete, mutually agreed next step: The closing exchange ('send the contract today' / 'I'll send slots by email') is structurally broken — there is no agreed date, no confirmed attendees, and no clarity on what happens next. Ron should have asked: 'If what I showed you makes sense, what would your decision process look like from here?' and then locked in a specific follow-up: 'Can we block Thursday at 2pm for a 30-minute review with you and your VP?'"
+      ],
+      "issue_tags": [
+        "too_fast",
+        "no_discovery",
+        "no_value_prop",
+        "objection_missed"
+      ],
+      "objection_handling_score": 15,
+      "overall_score": 28,
+      "strengths": [
+        "Ron did ask an early sizing question ('How big is your sales team today?') which is a reasonable first qualifying move and yielded a usable data point (12 reps).",
+        "Ron connected the product benefit to a concrete metric ('eight hours a week'), showing awareness that prospects respond to quantified value rather than feature lists.",
+        "Ron attempted to close by proposing a contract, demonstrating deal-advancement instinct — the impulse is right even if the execution was premature."
+      ],
+      "summary": "Ron opened with a vague hook, asked only two surface-level discovery questions, then jumped immediately to a generic value statement before an implausibly fast close. The call transcript shows almost no consultative structure — no agenda, no pain exploration, no stakeholder mapping, and no confirmed next step with a date and owner."
+    },
+    "refusal_reason": null,
+    "refused": false,
+    "strengths": [
+      "Ron did ask an early sizing question ('How big is your sales team today?') which is a reasonable first qualifying move and yielded a usable data point (12 reps).",
+      "Ron connected the product benefit to a concrete metric ('eight hours a week'), showing awareness that prospects respond to quantified value rather than feature lists.",
+      "Ron attempted to close by proposing a contract, demonstrating deal-advancement instinct — the impulse is right even if the execution was premature."
+    ],
+    "summary": "Ron opened with a vague hook, asked only two surface-level discovery questions, then jumped immediately to a generic value statement before an implausibly fast close. The call transcript shows almost no consultative structure — no agenda, no pain exploration, no stakeholder mapping, and no confirmed next step with a date and owner."
+  },
+  "model": "claude-sonnet-4-6",
+  "pipeline": "v1",
+  "recorded_at": "2026-06-10T16:19:46Z"
+}

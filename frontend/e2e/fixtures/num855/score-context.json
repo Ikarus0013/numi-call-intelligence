@@ -1,0 +1,60 @@
+{
+  "bins": [
+    {
+      "lo": 0,
+      "hi": 10,
+      "count": 1
+    },
+    {
+      "lo": 10,
+      "hi": 20,
+      "count": 1
+    },
+    {
+      "lo": 20,
+      "hi": 30,
+      "count": 3
+    },
+    {
+      "lo": 30,
+      "hi": 40,
+      "count": 2
+    },
+    {
+      "lo": 40,
+      "hi": 50,
+      "count": 0
+    },
+    {
+      "lo": 50,
+      "hi": 60,
+      "count": 1
+    },
+    {
+      "lo": 60,
+      "hi": 70,
+      "count": 0
+    },
+    {
+      "lo": 70,
+      "hi": 80,
+      "count": 0
+    },
+    {
+      "lo": 80,
+      "hi": 90,
+      "count": 1
+    },
+    {
+      "lo": 90,
+      "hi": 100,
+      "count": 0
+    }
+  ],
+  "percentile": 0.556,
+  "percentile_label": "above average",
+  "n": 9,
+  "source": "eval_corpus",
+  "calibrating": true,
+  "calibrating_message": "Kalibrierung läuft — erst 9 Referenzgespräche verfügbar."
+}

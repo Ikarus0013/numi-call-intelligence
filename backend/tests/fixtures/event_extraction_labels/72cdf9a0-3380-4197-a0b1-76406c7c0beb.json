@@ -1,0 +1,39 @@
+{
+  "call_id": "72cdf9a0-3380-4197-a0b1-76406c7c0beb",
+  "call_type": "cold_call",
+  "duration_seconds": 1122,
+  "labeler": "founding-engineer-agent (Opus 4.7)",
+  "labeled_at": "2026-05-19",
+  "notes": "Cold call with Bauer. One clear price objection at 41.3s. One soft references-style buying signal (asking for material).",
+  "events": [
+    {
+      "type": "pain_point",
+      "subtype": "implicit",
+      "timestamp_seconds": 21.1,
+      "verbatim_quote": "Ehrlich gesagt gar nicht. Wir haben keine Zeit dafür."
+    },
+    {
+      "type": "objection",
+      "subtype": "price",
+      "timestamp_seconds": 41.3,
+      "verbatim_quote": "Das klingt interessant, aber wir haben gerade kein Budget dafür."
+    },
+    {
+      "type": "claim",
+      "subtype": "roi",
+      "timestamp_seconds": 45.8,
+      "verbatim_quote": "die meisten sehen ROI schon im zweiten Monat"
+    },
+    {
+      "type": "buying_signal",
+      "subtype": "references",
+      "timestamp_seconds": 60.7,
+      "verbatim_quote": "Ja, schicken Sie mir gerne Infomaterial zu."
+    },
+    {
+      "type": "commitment",
+      "timestamp_seconds": 73.3,
+      "verbatim_quote": "Ja, das ist in Ordnung."
+    }
+  ]
+}

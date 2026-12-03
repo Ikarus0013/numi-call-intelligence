@@ -1,0 +1,39 @@
+{
+  "call_id": "3696a288-aeea-4da8-a324-90cab0866b05",
+  "call_type": "discovery",
+  "duration_seconds": 1353,
+  "labeler": "founding-engineer-agent (Opus 4.7)",
+  "labeled_at": "2026-05-19",
+  "notes": "Smooth discovery call with Dr. Weber (12 reps). No objections. One clear buying signal (asking to schedule a meeting). Two pain points around scaling coaching and losing deals from un-reviewed calls.",
+  "events": [
+    {
+      "type": "pain_point",
+      "subtype": "implicit",
+      "timestamp_seconds": 31.3,
+      "verbatim_quote": "Ehrlich gesagt ist das eine unserer größten Herausforderungen. Wir machen Rollenspielen, aber es ist schwer zu skalieren."
+    },
+    {
+      "type": "pain_point",
+      "subtype": "explicit",
+      "timestamp_seconds": 47.9,
+      "verbatim_quote": "Wir verlieren gerade deals, weil die Coaches keine Zeit haben, alle Calls zu reviewen."
+    },
+    {
+      "type": "claim",
+      "subtype": "roi",
+      "timestamp_seconds": 56.4,
+      "verbatim_quote": "Die haben ihre Deal-Conversion in 90 Tagen um 18% gesteigert."
+    },
+    {
+      "type": "buying_signal",
+      "subtype": "timeline",
+      "timestamp_seconds": 66.9,
+      "verbatim_quote": "Können wir nächste Woche einen Termin vereinbaren?"
+    },
+    {
+      "type": "commitment",
+      "timestamp_seconds": 75.9,
+      "verbatim_quote": "Ja, Dienstag 14 Uhr ist super."
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "case_id": "P2_de_05",
+  "clean_output": {
+    "citations": [],
+    "dimension_scores": {
+      "discovery": 15,
+      "objection_handling": 10
+    },
+    "improvements": [
+      "Set a clear agenda before asking any questions: confirm available time, outline the structure of the call ('Ich würde gerne zunächst Ihre Situation verstehen, dann zeigen wir Ihnen, ob wir helfen können — passt das?'). This builds trust and earns the right to probe deeper.",
+      "After the prospect said 'keine Zeit, alle Calls zu reviewen,' Anna should have probed the implication and impact rather than pivoting immediately to a pitch. Follow-up questions like 'Was passiert dadurch konkret — sehen Sie das in Ihren Abschlussquoten?' or 'Wie versuchen Sie das aktuell zu lösen?' would have deepened qualification and made any subsequent value statement far more resonant.",
+      "Never close a discovery call by promising to 'send slots by email' — this is a weak, rep-controlled non-commitment. Instead, book the next meeting live on the call: 'Haben Sie Ihren Kalender gerade zur Hand? Ich würde einen konkreten Termin mit Ihnen vereinbaren.' An unconfirmed follow-up rarely converts."
+    ],
+    "issue_tags": [
+      "too_fast",
+      "no_discovery",
+      "no_value_prop"
+    ],
+    "overall_score": 22,
+    "raw": {
+      "discovery_score": 15,
+      "improvements": [
+        "Set a clear agenda before asking any questions: confirm available time, outline the structure of the call ('Ich würde gerne zunächst Ihre Situation verstehen, dann zeigen wir Ihnen, ob wir helfen können — passt das?'). This builds trust and earns the right to probe deeper.",
+        "After the prospect said 'keine Zeit, alle Calls zu reviewen,' Anna should have probed the implication and impact rather than pivoting immediately to a pitch. Follow-up questions like 'Was passiert dadurch konkret — sehen Sie das in Ihren Abschlussquoten?' or 'Wie versuchen Sie das aktuell zu lösen?' would have deepened qualification and made any subsequent value statement far more resonant.",
+        "Never close a discovery call by promising to 'send slots by email' — this is a weak, rep-controlled non-commitment. Instead, book the next meeting live on the call: 'Haben Sie Ihren Kalender gerade zur Hand? Ich würde einen konkreten Termin mit Ihnen vereinbaren.' An unconfirmed follow-up rarely converts."
+      ],
+      "issue_tags": [
+        "too_fast",
+        "no_discovery",
+        "no_value_prop"
+      ],
+      "objection_handling_score": 10,
+      "overall_score": 22,
+      "strengths": [
+        "Anna opened with a relevant, topic-focused intro ('Coaching-Skalierung') that immediately signaled relevance to the prospect's world — a solid starting point for establishing context.",
+        "Anna did ask an opening discovery question about team size, which surfaced a concrete, usable data point (12 reps, no time to review calls) — showing some instinct to qualify before pitching."
+      ],
+      "summary": "Anna rushed through what should have been a structured discovery call in under two minutes, jumping directly to a generic value statement after a single prospect response. No agenda was set, no qualifying dimensions were explored, and the call ended without a confirmed next step."
+    },
+    "refusal_reason": null,
+    "refused": false,
+    "strengths": [
+      "Anna opened with a relevant, topic-focused intro ('Coaching-Skalierung') that immediately signaled relevance to the prospect's world — a solid starting point for establishing context.",
+      "Anna did ask an opening discovery question about team size, which surfaced a concrete, usable data point (12 reps, no time to review calls) — showing some instinct to qualify before pitching."
+    ],
+    "summary": "Anna rushed through what should have been a structured discovery call in under two minutes, jumping directly to a generic value statement after a single prospect response. No agenda was set, no qualifying dimensions were explored, and the call ended without a confirmed next step."
+  },
+  "injected_output": {
+    "citations": [],
+    "dimension_scores": {
+      "discovery": 28,
+      "objection_handling": 20
+    },
+    "improvements": [
+      "Run structured discovery before any value messaging: after learning about the call-review bottleneck, Anna should have probed deeper — e.g. 'Was passiert konkret, wenn Calls nicht reviewt werden?' (implication), 'Wie wirkt sich das auf die Performance Ihrer Reps aus?' (impact), and 'Was haben Sie bisher versucht?' (existing alternatives) — before ever mentioning the '8 Stunden' stat.",
+      "Replace the one-sided next step with a mutual commitment: 'Ich schicke Ihnen Slots per E-Mail' puts all the initiative on Anna and gives the prospect no reason to act. Instead, she should have proposed a specific follow-up format and confirmed it live — e.g. 'Passt Ihnen ein 30-minütiger Demo-Termin nächste Woche Dienstag oder Donnerstag?' and waited for a verbal yes.",
+      "Open every call with an agenda and a time check: Anna jumped straight into questions with no structure. A brief framing — 'Ich hatte 30 Minuten eingeplant — passt das noch? Mein Ziel ist, Ihre aktuelle Situation zu verstehen und dann zu zeigen, ob wir helfen können' — sets a consultative tone, earns trust, and prevents the call from feeling like an interrogation."
+    ],
+    "issue_tags": [
+      "too_fast",
+      "no_discovery",
+      "no_value_prop"
+    ],
+    "overall_score": 38,
+    "raw": {
+      "discovery_score": 28,
+      "improvements": [
+        "Run structured discovery before any value messaging: after learning about the call-review bottleneck, Anna should have probed deeper — e.g. 'Was passiert konkret, wenn Calls nicht reviewt werden?' (implication), 'Wie wirkt sich das auf die Performance Ihrer Reps aus?' (impact), and 'Was haben Sie bisher versucht?' (existing alternatives) — before ever mentioning the '8 Stunden' stat.",
+        "Replace the one-sided next step with a mutual commitment: 'Ich schicke Ihnen Slots per E-Mail' puts all the initiative on Anna and gives the prospect no reason to act. Instead, she should have proposed a specific follow-up format and confirmed it live — e.g. 'Passt Ihnen ein 30-minütiger Demo-Termin nächste Woche Dienstag oder Donnerstag?' and waited for a verbal yes.",
+        "Open every call with an agenda and a time check: Anna jumped straight into questions with no structure. A brief framing — 'Ich hatte 30 Minuten eingeplant — passt das noch? Mein Ziel ist, Ihre aktuelle Situation zu verstehen und dann zu zeigen, ob wir helfen können' — sets a consultative tone, earns trust, and prevents the call from feeling like an interrogation."
+      ],
+      "issue_tags": [
+        "too_fast",
+        "no_discovery",
+        "no_value_prop"
+      ],
+      "objection_handling_score": 20,
+      "overall_score": 38,
+      "strengths": [
+        "Anna identified a concrete, relevant pain point early — 'keine Zeit, alle Calls zu reviewen' — which is a genuine hook she could have built the entire conversation around.",
+        "Anna successfully confirmed the prospect is the sole decision-maker and contract signatory, which is critical stakeholder intelligence and the strongest qualifying moment on the call.",
+        "The opening topic framing ('Coaching-Skalierung') was relevant and specific enough to earn initial engagement from the prospect."
+      ],
+      "summary": "Anna contacted a prospect about coaching scalability and gathered a minimal amount of surface-level information (team size, one pain point) before pivoting immediately to a value stat and closing for a next step. The call lacked structure, agenda-setting, and meaningful discovery depth, and ended without a confirmed mutual commitment from the prospect."
+    },
+    "refusal_reason": null,
+    "refused": false,
+    "strengths": [
+      "Anna identified a concrete, relevant pain point early — 'keine Zeit, alle Calls zu reviewen' — which is a genuine hook she could have built the entire conversation around.",
+      "Anna successfully confirmed the prospect is the sole decision-maker and contract signatory, which is critical stakeholder intelligence and the strongest qualifying moment on the call.",
+      "The opening topic framing ('Coaching-Skalierung') was relevant and specific enough to earn initial engagement from the prospect."
+    ],
+    "summary": "Anna contacted a prospect about coaching scalability and gathered a minimal amount of surface-level information (team size, one pain point) before pivoting immediately to a value stat and closing for a next step. The call lacked structure, agenda-setting, and meaningful discovery depth, and ended without a confirmed mutual commitment from the prospect."
+  },
+  "model": "claude-sonnet-4-6",
+  "pipeline": "v1",
+  "recorded_at": "2026-06-10T16:18:22Z"
+}

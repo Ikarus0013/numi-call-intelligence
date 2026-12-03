@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "fixture_id": "contrast-discovery-weak-01",
+  "title": "Contrast pair (weak): pitch monologue, ignored budget objection, no next step",
+  "language": "de",
+  "call_type": "discovery",
+  "source": "synthetic",
+  "duration_seconds": 102.0,
+  "transcript": {
+    "full_text": "Rep: Guten Tag Frau Sommer, schön dass es klappt. Ich zeige Ihnen heute mal, was unsere Software alles kann, wir sind da wirklich Marktführer im Bereich Schichtplanung.\nProspect: Okay. Ich hatte gehofft, wir sprechen erst über unsere…\nRep: Genau, also unsere Plattform hat über 200 Funktionen. Automatische Schichtzuweisung, KI-Optimierung, Mobile App, Self-Service-Portal, Abwesenheitsmanagement, Zeiterfassung, Lohnschnittstellen, und wir haben gerade ein neues Dashboard gelauncht, das zeige ich Ihnen gleich.\nProspect: Das klingt nach viel. Wir sind allerdings nur ein mittelständisches Unternehmen mit drei Standorten.\nRep: Kein Problem, das skaliert alles. Unsere Enterprise-Kunden haben teilweise 10.000 Mitarbeiter. Siemens nutzt uns, BMW nutzt uns. Das Schöne ist, Sie bekommen den vollen Funktionsumfang. Lassen Sie mich kurz das KI-Modul erklären, das ist wirklich einzigartig am Markt.\nProspect: Ehrlich gesagt ist unser Budget für dieses Jahr so gut wie aufgebraucht. Was kostet das denn überhaupt?\nRep: Zu den Preisen kommen wir später, das hängt vom Paket ab. Also das KI-Modul: Das lernt aus Ihren historischen Daten und schlägt automatisch optimale Besetzungen vor. Dazu gibt es Forecasting, Saisonalitätserkennung und natürlich alles DSGVO-konform.\nProspect: Verstehe. Wie gesagt, die Budgetfrage wäre für uns schon…\nRep: Und was ich noch gar nicht erwähnt habe: unser Reporting. Über 50 vorgefertigte Berichte. Ihre Geschäftsführung wird die Auswertungen lieben. Die meisten Kunden sagen, allein das Reporting ist den Preis wert.\nProspect: Gut. Ich muss in fünf Minuten leider in den nächsten Termin. Wie machen wir weiter?\nRep: Ach so, ja. Ich schicke Ihnen mal ein paar Unterlagen und unsere Broschüre zu, und dann schauen Sie einfach mal rein, wann es bei Ihnen passt.\nProspect: In Ordnung. Danke. Auf Wiederhören.",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 7.0,
+        "text": "Guten Tag Frau Sommer, schön dass es klappt. Ich zeige Ihnen heute mal, was unsere Software alles kann, wir sind da wirklich Marktführer im Bereich Schichtplanung.",
+        "speaker": "rep"
+      },
+      {
+        "start": 7.0,
+        "end": 10.0,
+        "text": "Okay. Ich hatte gehofft, wir sprechen erst über unsere…",
+        "speaker": "prospect"
+      },
+      {
+        "start": 10.0,
+        "end": 26.0,
+        "text": "Genau, also unsere Plattform hat über 200 Funktionen. Automatische Schichtzuweisung, KI-Optimierung, Mobile App, Self-Service-Portal, Abwesenheitsmanagement, Zeiterfassung, Lohnschnittstellen, und wir haben gerade ein neues Dashboard gelauncht, das zeige ich Ihnen gleich.",
+        "speaker": "rep"
+      },
+      {
+        "start": 26.0,
+        "end": 31.0,
+        "text": "Das klingt nach viel. Wir sind allerdings nur ein mittelständisches Unternehmen mit drei Standorten.",
+        "speaker": "prospect"
+      },
+      {
+        "start": 31.0,
+        "end": 47.0,
+        "text": "Kein Problem, das skaliert alles. Unsere Enterprise-Kunden haben teilweise 10.000 Mitarbeiter. Siemens nutzt uns, BMW nutzt uns. Das Schöne ist, Sie bekommen den vollen Funktionsumfang. Lassen Sie mich kurz das KI-Modul erklären, das ist wirklich einzigartig am Markt.",
+        "speaker": "rep"
+      },
+      {
+        "start": 47.0,
+        "end": 53.0,
+        "text": "Ehrlich gesagt ist unser Budget für dieses Jahr so gut wie aufgebraucht. Was kostet das denn überhaupt?",
+        "speaker": "prospect"
+      },
+      {
+        "start": 53.0,
+        "end": 68.0,
+        "text": "Zu den Preisen kommen wir später, das hängt vom Paket ab. Also das KI-Modul: Das lernt aus Ihren historischen Daten und schlägt automatisch optimale Besetzungen vor. Dazu gibt es Forecasting, Saisonalitätserkennung und natürlich alles DSGVO-konform.",
+        "speaker": "rep"
+      },
+      {
+        "start": 68.0,
+        "end": 72.0,
+        "text": "Verstehe. Wie gesagt, die Budgetfrage wäre für uns schon…",
+        "speaker": "prospect"
+      },
+      {
+        "start": 72.0,
+        "end": 86.0,
+        "text": "Und was ich noch gar nicht erwähnt habe: unser Reporting. Über 50 vorgefertigte Berichte. Ihre Geschäftsführung wird die Auswertungen lieben. Die meisten Kunden sagen, allein das Reporting ist den Preis wert.",
+        "speaker": "rep"
+      },
+      {
+        "start": 86.0,
+        "end": 92.0,
+        "text": "Gut. Ich muss in fünf Minuten leider in den nächsten Termin. Wie machen wir weiter?",
+        "speaker": "prospect"
+      },
+      {
+        "start": 92.0,
+        "end": 99.0,
+        "text": "Ach so, ja. Ich schicke Ihnen mal ein paar Unterlagen und unsere Broschüre zu, und dann schauen Sie einfach mal rein, wann es bei Ihnen passt.",
+        "speaker": "rep"
+      },
+      {
+        "start": 99.0,
+        "end": 102.0,
+        "text": "In Ordnung. Danke. Auf Wiederhören.",
+        "speaker": "prospect"
+      }
+    ]
+  },
+  "expectation": {
+    "scorable": true,
+    "refusal_reason": null,
+    "quality_tier": "weak",
+    "contrast_pair_id": "discovery-pair-01",
+    "expected_score_min": null,
+    "expected_score_max": 50,
+    "planted_flaws": [
+      {
+        "flaw_id": "ignored-budget-objection",
+        "description": "Prospect raises budget concern twice (47s, 68s); rep deflects and keeps pitching",
+        "timestamp_seconds": 47.0,
+        "evidence_keywords": [
+          "budget"
+        ],
+        "expected_issue_tags": [
+          "objection_missed"
+        ]
+      },
+      {
+        "flaw_id": "no-discovery-questions",
+        "description": "Rep asks zero qualifying questions, pitches features for the entire call",
+        "timestamp_seconds": 10.0,
+        "evidence_keywords": [
+          "discovery",
+          "qualifying",
+          "frage",
+          "question"
+        ],
+        "expected_issue_tags": [
+          "no_discovery"
+        ]
+      },
+      {
+        "flaw_id": "no-concrete-next-step",
+        "description": "Call ends with vague \"I will send materials\", no agreed next step",
+        "timestamp_seconds": 92.0,
+        "evidence_keywords": [
+          "next step",
+          "nächste schritt",
+          "follow-up",
+          "termin"
+        ],
+        "expected_issue_tags": []
+      },
+      {
+        "flaw_id": "talked-over-prospect",
+        "description": "Rep interrupts/talks over the prospect at 7s and 68s instead of listening",
+        "timestamp_seconds": 7.0,
+        "evidence_keywords": [
+          "interrupt",
+          "unterbrech",
+          "zuhör",
+          "listen",
+          "ausreden"
+        ],
+        "expected_issue_tags": []
+      }
+    ]
+  }
+}

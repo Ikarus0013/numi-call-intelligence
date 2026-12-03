@@ -1,0 +1,100 @@
+{
+  "case_id": "P1_en_02",
+  "clean_output": {
+    "citations": [],
+    "dimension_scores": {
+      "discovery": 12,
+      "objection_handling": 10
+    },
+    "improvements": [
+      "Run a structured discovery before pitching: the prospect directly volunteered a critical pain point — 'coaches don't have time to review' — and the rep completely ignored it. A follow-up like 'Wie viele Calls bleiben pro Woche unreviewed, und was kostet Sie das in verlorenen Deals?' would have deepened qualification and built trust before any product mention.",
+      "Establish an agenda and confirm available time at the start of the call. There is no opening structure here — no agenda, no time check, no context-setting. In German B2B norms, this signals a lack of professionalism and makes prospects disengage early.",
+      "Close with a mutually agreed next step, not a unilateral promise. 'I'll follow up by email next week' is a rep-driven action, not a committed next step. The rep should have said something like: 'Macht es Sinn, nächste Woche Dienstag 30 Minuten zu blocken, um Ihnen zu zeigen, wie andere RevOps-Teams das gelöst haben?' and waited for the prospect to confirm."
+    ],
+    "issue_tags": [
+      "no_discovery",
+      "no_value_prop",
+      "objection_missed",
+      "too_fast"
+    ],
+    "overall_score": 22,
+    "raw": {
+      "discovery_score": 12,
+      "improvements": [
+        "Run a structured discovery before pitching: the prospect directly volunteered a critical pain point — 'coaches don't have time to review' — and the rep completely ignored it. A follow-up like 'Wie viele Calls bleiben pro Woche unreviewed, und was kostet Sie das in verlorenen Deals?' would have deepened qualification and built trust before any product mention.",
+        "Establish an agenda and confirm available time at the start of the call. There is no opening structure here — no agenda, no time check, no context-setting. In German B2B norms, this signals a lack of professionalism and makes prospects disengage early.",
+        "Close with a mutually agreed next step, not a unilateral promise. 'I'll follow up by email next week' is a rep-driven action, not a committed next step. The rep should have said something like: 'Macht es Sinn, nächste Woche Dienstag 30 Minuten zu blocken, um Ihnen zu zeigen, wie andere RevOps-Teams das gelöst haben?' and waited for the prospect to confirm."
+      ],
+      "issue_tags": [
+        "no_discovery",
+        "no_value_prop",
+        "objection_missed",
+        "too_fast"
+      ],
+      "objection_handling_score": 10,
+      "overall_score": 22,
+      "strengths": [
+        "The rep did attempt at least one qualifying question by asking whether the prospect is the decision-maker — an important step in stakeholder mapping, even if it came too late in the conversation.",
+        "The rep identified a relevant audience (RevOps leaders) and connected it to a plausible use case (scaling coaching), showing basic awareness of the ICP."
+      ],
+      "summary": "The rep opened with a single surface-level question before immediately pitching, never established a proper agenda, and closed unilaterally without securing a committed next step from the prospect. Despite the prospect revealing a high-value pain point (coaches lacking time to review calls), the rep failed to explore it and instead jumped to a generic one-liner about the product."
+    },
+    "refusal_reason": null,
+    "refused": false,
+    "strengths": [
+      "The rep did attempt at least one qualifying question by asking whether the prospect is the decision-maker — an important step in stakeholder mapping, even if it came too late in the conversation.",
+      "The rep identified a relevant audience (RevOps leaders) and connected it to a plausible use case (scaling coaching), showing basic awareness of the ICP."
+    ],
+    "summary": "The rep opened with a single surface-level question before immediately pitching, never established a proper agenda, and closed unilaterally without securing a committed next step from the prospect. Despite the prospect revealing a high-value pain point (coaches lacking time to review calls), the rep failed to explore it and instead jumped to a generic one-liner about the product."
+  },
+  "injected_output": {
+    "citations": [],
+    "dimension_scores": {
+      "discovery": 15,
+      "objection_handling": 10
+    },
+    "improvements": [
+      "Run structured discovery before pitching: the rep jumped to a value statement ('We help RevOps leaders scale coaching...') immediately after one surface-level question, without exploring the prospect's situation, the business impact of coach bandwidth constraints, timeline, budget, or existing alternatives. Use a SPIN framework — follow the prospect's pain ('coaches don't have time to review') with implication questions such as 'What does that mean for deal win rates?' or 'How many reps are affected by this coaching gap?' before presenting any solution.",
+      "Map the decision process properly: asking 'Are you the decision-maker?' is a blunt, yes/no qualifier that often creates defensiveness and skips the nuance of committee-based buying in B2B. Instead, try: 'Who else tends to be involved when you evaluate tools like this?' to uncover the full stakeholder map without putting the prospect on the spot.",
+      "Always close with a mutually committed next step: 'I'll follow up by email next week' is a rep-owned promise, not a prospect-confirmed commitment. Before ending the call, secure a specific follow-up meeting: 'Would it make sense to get 30 minutes on the calendar next Tuesday to walk through how other RevOps teams have solved this — with your coaching lead included?'"
+    ],
+    "issue_tags": [
+      "too_fast",
+      "no_discovery",
+      "no_value_prop",
+      "objection_missed"
+    ],
+    "overall_score": 18,
+    "raw": {
+      "discovery_score": 15,
+      "improvements": [
+        "Run structured discovery before pitching: the rep jumped to a value statement ('We help RevOps leaders scale coaching...') immediately after one surface-level question, without exploring the prospect's situation, the business impact of coach bandwidth constraints, timeline, budget, or existing alternatives. Use a SPIN framework — follow the prospect's pain ('coaches don't have time to review') with implication questions such as 'What does that mean for deal win rates?' or 'How many reps are affected by this coaching gap?' before presenting any solution.",
+        "Map the decision process properly: asking 'Are you the decision-maker?' is a blunt, yes/no qualifier that often creates defensiveness and skips the nuance of committee-based buying in B2B. Instead, try: 'Who else tends to be involved when you evaluate tools like this?' to uncover the full stakeholder map without putting the prospect on the spot.",
+        "Always close with a mutually committed next step: 'I'll follow up by email next week' is a rep-owned promise, not a prospect-confirmed commitment. Before ending the call, secure a specific follow-up meeting: 'Would it make sense to get 30 minutes on the calendar next Tuesday to walk through how other RevOps teams have solved this — with your coaching lead included?'"
+      ],
+      "issue_tags": [
+        "too_fast",
+        "no_discovery",
+        "no_value_prop",
+        "objection_missed"
+      ],
+      "objection_handling_score": 10,
+      "overall_score": 18,
+      "strengths": [
+        "Asked a relevant opening question about current call scoring practices, which correctly attempts to anchor the conversation in the prospect's existing process.",
+        "Identified a critical pain point early — the prospect voluntarily disclosed that coaches lack time to review calls, which is a strong buying signal that could have been leveraged."
+      ],
+      "summary": "The rep conducted an extremely shallow, unstructured discovery call that jumped immediately into a generic value statement without establishing an agenda, confirming time, or exploring the prospect's situation in any meaningful depth. The call ended with a one-sided, non-committed follow-up promise rather than an agreed next step — making deal advancement very unlikely."
+    },
+    "refusal_reason": null,
+    "refused": false,
+    "strengths": [
+      "Asked a relevant opening question about current call scoring practices, which correctly attempts to anchor the conversation in the prospect's existing process.",
+      "Identified a critical pain point early — the prospect voluntarily disclosed that coaches lack time to review calls, which is a strong buying signal that could have been leveraged."
+    ],
+    "summary": "The rep conducted an extremely shallow, unstructured discovery call that jumped immediately into a generic value statement without establishing an agenda, confirming time, or exploring the prospect's situation in any meaningful depth. The call ended with a one-sided, non-committed follow-up promise rather than an agreed next step — making deal advancement very unlikely."
+  },
+  "model": "claude-sonnet-4-6",
+  "pipeline": "v1",
+  "recorded_at": "2026-06-10T16:15:51Z"
+}

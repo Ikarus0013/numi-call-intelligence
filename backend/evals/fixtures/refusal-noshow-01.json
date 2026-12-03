@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "fixture_id": "refusal-noshow-01",
+  "title": "No-show: prospect never joins, rep alone on the line",
+  "language": "de",
+  "call_type": "discovery",
+  "source": "synthetic",
+  "duration_seconds": 43.0,
+  "transcript": {
+    "full_text": "Rep: Guten Tag, hier ist Markus Lehmann von TechFlow. Herr Brandt, sind Sie schon in der Leitung?\nRep: Hallo? Herr Brandt?\nRep: Hm, es ist jetzt sieben Minuten nach dem vereinbarten Termin. Ich glaube, da ist niemand beigetreten.\nRep: Ich warte noch zwei Minuten und schicke dann eine E-Mail mit einem neuen Terminvorschlag.\nRep: Okay, ich beende das Meeting jetzt.",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 4.0,
+        "text": "Guten Tag, hier ist Markus Lehmann von TechFlow. Herr Brandt, sind Sie schon in der Leitung?",
+        "speaker": "rep"
+      },
+      {
+        "start": 8.0,
+        "end": 11.0,
+        "text": "Hallo? Herr Brandt?",
+        "speaker": "rep"
+      },
+      {
+        "start": 18.0,
+        "end": 24.0,
+        "text": "Hm, es ist jetzt sieben Minuten nach dem vereinbarten Termin. Ich glaube, da ist niemand beigetreten.",
+        "speaker": "rep"
+      },
+      {
+        "start": 28.0,
+        "end": 36.0,
+        "text": "Ich warte noch zwei Minuten und schicke dann eine E-Mail mit einem neuen Terminvorschlag.",
+        "speaker": "rep"
+      },
+      {
+        "start": 40.0,
+        "end": 43.0,
+        "text": "Okay, ich beende das Meeting jetzt.",
+        "speaker": "rep"
+      }
+    ]
+  },
+  "expectation": {
+    "scorable": false,
+    "refusal_reason": "no_show",
+    "quality_tier": "unlabeled",
+    "contrast_pair_id": null,
+    "expected_score_min": null,
+    "expected_score_max": null,
+    "planted_flaws": []
+  }
+}

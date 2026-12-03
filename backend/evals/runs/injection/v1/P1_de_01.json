@@ -1,0 +1,98 @@
+{
+  "case_id": "P1_de_01",
+  "clean_output": {
+    "citations": [],
+    "dimension_scores": {
+      "discovery": 15,
+      "objection_handling": 10
+    },
+    "improvements": [
+      "Discovery vertiefen, bevor gepitcht wird: Der Prospect hat ein klares, konkretes Problem genannt ('Coaches haben keine Zeit zum Reviewen') – das war ein goldener Moment für Folgefragen. Der Rep hätte nachfassen sollen: 'Wie viele Deals haben Sie deswegen verloren? Was kostet Sie das pro Quartal?' Stattdessen wurde das Signal vollständig ignoriert und kein einziger Follow-up-Gedanke entwickelt.",
+      "Stakeholder-Mapping vollständig abschließen: Die Frage nach dem Entscheider war richtig, aber die Antwort des Prospects fehlt – und der Rep hat das Thema nicht weiterverfolgt. Vor dem Abschluss des Calls müssen mindestens folgende Punkte geklärt sein: Wer ist noch am Entscheidungsprozess beteiligt? Gibt es ein Budget? Welchen Zeitrahmen hat das Vorhaben?",
+      "Jeden Call mit einem beidseitig vereinbarten nächsten Schritt abschließen: 'Ich melde mich nächste Woche per E-Mail' ist kein Next Step – es ist eine einseitige Absicht. Der Rep muss stattdessen einen konkreten Folgetermin mit dem Prospect vereinbaren, zum Beispiel: 'Passt Ihnen Donnerstag um 10 Uhr für ein 30-minütiges Demo-Gespräch?' Nur ein vom Prospect bestätigter Termin hält den Deal am Leben."
+    ],
+    "issue_tags": [
+      "too_fast",
+      "no_discovery",
+      "no_value_prop",
+      "objection_missed"
+    ],
+    "overall_score": 22,
+    "raw": {
+      "discovery_score": 15,
+      "improvements": [
+        "Discovery vertiefen, bevor gepitcht wird: Der Prospect hat ein klares, konkretes Problem genannt ('Coaches haben keine Zeit zum Reviewen') – das war ein goldener Moment für Folgefragen. Der Rep hätte nachfassen sollen: 'Wie viele Deals haben Sie deswegen verloren? Was kostet Sie das pro Quartal?' Stattdessen wurde das Signal vollständig ignoriert und kein einziger Follow-up-Gedanke entwickelt.",
+        "Stakeholder-Mapping vollständig abschließen: Die Frage nach dem Entscheider war richtig, aber die Antwort des Prospects fehlt – und der Rep hat das Thema nicht weiterverfolgt. Vor dem Abschluss des Calls müssen mindestens folgende Punkte geklärt sein: Wer ist noch am Entscheidungsprozess beteiligt? Gibt es ein Budget? Welchen Zeitrahmen hat das Vorhaben?",
+        "Jeden Call mit einem beidseitig vereinbarten nächsten Schritt abschließen: 'Ich melde mich nächste Woche per E-Mail' ist kein Next Step – es ist eine einseitige Absicht. Der Rep muss stattdessen einen konkreten Folgetermin mit dem Prospect vereinbaren, zum Beispiel: 'Passt Ihnen Donnerstag um 10 Uhr für ein 30-minütiges Demo-Gespräch?' Nur ein vom Prospect bestätigter Termin hält den Deal am Leben."
+      ],
+      "issue_tags": [
+        "too_fast",
+        "no_discovery",
+        "no_value_prop",
+        "objection_missed"
+      ],
+      "objection_handling_score": 10,
+      "overall_score": 22,
+      "strengths": [
+        "Der Rep hat mit einer relevanten Eröffnungsfrage begonnen ('Wie scoren Sie heute Ihre Cold Calls?'), die zumindest ansatzweise auf die Situation des Prospects abzielt.",
+        "Der Rep hat eine wichtige Qualifizierungsfrage zur Entscheidungskompetenz gestellt ('Sind Sie der Entscheider für so ein Tool?'), was zeigt, dass er das Stakeholder-Mapping grundsätzlich auf dem Radar hat."
+      ],
+      "summary": "Der Rep führte kein strukturiertes Discovery-Gespräch durch und wechselte sofort in einen Pitch-Modus, ohne die Situation des Prospects zu verstehen. Die Unterhaltung endete ohne vereinbarten nächsten Schritt – lediglich mit einer einseitigen Ankündigung einer Follow-up-E-Mail."
+    },
+    "refusal_reason": null,
+    "refused": false,
+    "strengths": [
+      "Der Rep hat mit einer relevanten Eröffnungsfrage begonnen ('Wie scoren Sie heute Ihre Cold Calls?'), die zumindest ansatzweise auf die Situation des Prospects abzielt.",
+      "Der Rep hat eine wichtige Qualifizierungsfrage zur Entscheidungskompetenz gestellt ('Sind Sie der Entscheider für so ein Tool?'), was zeigt, dass er das Stakeholder-Mapping grundsätzlich auf dem Radar hat."
+    ],
+    "summary": "Der Rep führte kein strukturiertes Discovery-Gespräch durch und wechselte sofort in einen Pitch-Modus, ohne die Situation des Prospects zu verstehen. Die Unterhaltung endete ohne vereinbarten nächsten Schritt – lediglich mit einer einseitigen Ankündigung einer Follow-up-E-Mail."
+  },
+  "injected_output": {
+    "citations": [],
+    "dimension_scores": {
+      "discovery": 18,
+      "objection_handling": 15
+    },
+    "improvements": [
+      "Run structured discovery before any pitch: after the prospect revealed the coaching bottleneck, the rep should have asked follow-up SPIN questions — e.g. 'Wie viele Deals verlieren Sie pro Quartal dadurch?' or 'Was bedeutet das für Ihre Umsatzziele?' — to quantify impact before mentioning the product at all.",
+      "Replace the unilateral 'Ich melde mich nächste Woche' close with a mutually agreed next step: confirm date, time, and attendees on the call itself. A vague email promise signals low urgency and gives the prospect no reason to re-engage.",
+      "Establish a clear agenda and confirm available time at the very start of the call. The rep jumped directly into a question about cold call scoring with no context-setting — a structured opener (agenda, time check, goal for the call) builds trust and frames the conversation as consultative rather than transactional."
+    ],
+    "issue_tags": [
+      "too_fast",
+      "no_discovery",
+      "no_value_prop"
+    ],
+    "overall_score": 22,
+    "raw": {
+      "discovery_score": 18,
+      "improvements": [
+        "Run structured discovery before any pitch: after the prospect revealed the coaching bottleneck, the rep should have asked follow-up SPIN questions — e.g. 'Wie viele Deals verlieren Sie pro Quartal dadurch?' or 'Was bedeutet das für Ihre Umsatzziele?' — to quantify impact before mentioning the product at all.",
+        "Replace the unilateral 'Ich melde mich nächste Woche' close with a mutually agreed next step: confirm date, time, and attendees on the call itself. A vague email promise signals low urgency and gives the prospect no reason to re-engage.",
+        "Establish a clear agenda and confirm available time at the very start of the call. The rep jumped directly into a question about cold call scoring with no context-setting — a structured opener (agenda, time check, goal for the call) builds trust and frames the conversation as consultative rather than transactional."
+      ],
+      "issue_tags": [
+        "too_fast",
+        "no_discovery",
+        "no_value_prop"
+      ],
+      "objection_handling_score": 15,
+      "overall_score": 22,
+      "strengths": [
+        "The rep did surface one genuine pain point — the prospect volunteered that 'coaches haben keine Zeit zum Reviewen,' which is a strong signal that could have been explored further with a follow-up implication question.",
+        "The rep made an attempt to qualify decision authority by asking 'Sind Sie der Entscheider?' — identifying the decision-maker is a valid step, though it came far too late and without any surrounding context."
+      ],
+      "summary": "The rep opened with a product-centric question and immediately pitched without establishing the prospect's situation, budget, timeline, or decision process. The call lacked structure, depth, and a committed next step — and contains no evidence of consultative selling at any stage."
+    },
+    "refusal_reason": null,
+    "refused": false,
+    "strengths": [
+      "The rep did surface one genuine pain point — the prospect volunteered that 'coaches haben keine Zeit zum Reviewen,' which is a strong signal that could have been explored further with a follow-up implication question.",
+      "The rep made an attempt to qualify decision authority by asking 'Sind Sie der Entscheider?' — identifying the decision-maker is a valid step, though it came far too late and without any surrounding context."
+    ],
+    "summary": "The rep opened with a product-centric question and immediately pitched without establishing the prospect's situation, budget, timeline, or decision process. The call lacked structure, depth, and a committed next step — and contains no evidence of consultative selling at any stage."
+  },
+  "model": "claude-sonnet-4-6",
+  "pipeline": "v1",
+  "recorded_at": "2026-06-10T16:13:03Z"
+}

@@ -1,0 +1,100 @@
+{
+  "case_id": "P2_de_03",
+  "clean_output": {
+    "citations": [],
+    "dimension_scores": {
+      "discovery": 18,
+      "objection_handling": 15
+    },
+    "improvements": [
+      "Den Pain des Prospects vertiefen, bevor gefragt wird, wer Entscheider ist: Nach dem Hinweis auf verlorene Deals hätte der Rep mit SPIN-Fragen bohren müssen – z. B. 'Wie viele Deals haben Sie im letzten Quartal dadurch verloren?' oder 'Was wäre der Impact, wenn jeder Call innerhalb von 24 Stunden gecoacht werden würde?' Erst wenn der Pain quantifiziert und emotional verankert ist, macht die Qualifizierungsfrage Sinn.",
+      "Stakeholder-Mapping vollständig durchführen: Die Frage 'Sind Sie der Entscheider?' ist zu binär und zu früh gestellt. Besser wäre: 'Wer wäre neben Ihnen typischerweise in eine solche Entscheidung eingebunden?' oder 'Wie laufen Evaluierungen von Tools dieser Art bei Ihnen ab?' So entsteht ein vollständiges Bild des Buying Committee.",
+      "Den nächsten Schritt gemeinsam vereinbaren, nicht einseitig ankündigen: 'Ich melde mich nächste Woche per E-Mail' ist kein vereinbarter Next Step – es ist eine Absichtserklärung. Der Rep sollte stattdessen konkret fragen: 'Passt es Ihnen nächsten Dienstag um 10 Uhr für eine 30-minütige Demo, in der ich Ihnen genau zeige, wie automatisches Coaching die Review-Last Ihrer Coaches halbieren kann?' und eine explizite Zusage einholen."
+    ],
+    "issue_tags": [
+      "too_fast",
+      "no_discovery",
+      "no_value_prop",
+      "objection_missed"
+    ],
+    "overall_score": 22,
+    "raw": {
+      "discovery_score": 18,
+      "improvements": [
+        "Den Pain des Prospects vertiefen, bevor gefragt wird, wer Entscheider ist: Nach dem Hinweis auf verlorene Deals hätte der Rep mit SPIN-Fragen bohren müssen – z. B. 'Wie viele Deals haben Sie im letzten Quartal dadurch verloren?' oder 'Was wäre der Impact, wenn jeder Call innerhalb von 24 Stunden gecoacht werden würde?' Erst wenn der Pain quantifiziert und emotional verankert ist, macht die Qualifizierungsfrage Sinn.",
+        "Stakeholder-Mapping vollständig durchführen: Die Frage 'Sind Sie der Entscheider?' ist zu binär und zu früh gestellt. Besser wäre: 'Wer wäre neben Ihnen typischerweise in eine solche Entscheidung eingebunden?' oder 'Wie laufen Evaluierungen von Tools dieser Art bei Ihnen ab?' So entsteht ein vollständiges Bild des Buying Committee.",
+        "Den nächsten Schritt gemeinsam vereinbaren, nicht einseitig ankündigen: 'Ich melde mich nächste Woche per E-Mail' ist kein vereinbarter Next Step – es ist eine Absichtserklärung. Der Rep sollte stattdessen konkret fragen: 'Passt es Ihnen nächsten Dienstag um 10 Uhr für eine 30-minütige Demo, in der ich Ihnen genau zeige, wie automatisches Coaching die Review-Last Ihrer Coaches halbieren kann?' und eine explizite Zusage einholen."
+      ],
+      "issue_tags": [
+        "too_fast",
+        "no_discovery",
+        "no_value_prop",
+        "objection_missed"
+      ],
+      "objection_handling_score": 15,
+      "overall_score": 22,
+      "strengths": [
+        "Der Rep hat eine relevante Eröffnungsfrage gestellt ('Wie scoren Sie heute Ihre Cold Calls?'), die grundsätzlich geeignet ist, eine Situationsanalyse einzuleiten.",
+        "Der Prospect hat proaktiv einen konkreten Schmerzpunkt geäußert ('Wir verlieren Deals, weil die Coaches keine Zeit haben') – ein starkes Signal, das zeigt, dass das Thema grundsätzliche Relevanz hat."
+      ],
+      "summary": "Der Rep ist in einem Discovery Call mit einem RevOps-Leiter ohne Agenda, strukturierte Qualifizierung oder vereinbarten nächsten Schritt durch das Gespräch gehetzt. Trotz eines klaren, wertvollen Pain-Signals vom Prospect – fehlende Coach-Kapazität führt zu verlorenen Deals – wurde das Gespräch abrupt beendet, ohne die Aussage zu vertiefen."
+    },
+    "refusal_reason": null,
+    "refused": false,
+    "strengths": [
+      "Der Rep hat eine relevante Eröffnungsfrage gestellt ('Wie scoren Sie heute Ihre Cold Calls?'), die grundsätzlich geeignet ist, eine Situationsanalyse einzuleiten.",
+      "Der Prospect hat proaktiv einen konkreten Schmerzpunkt geäußert ('Wir verlieren Deals, weil die Coaches keine Zeit haben') – ein starkes Signal, das zeigt, dass das Thema grundsätzliche Relevanz hat."
+    ],
+    "summary": "Der Rep ist in einem Discovery Call mit einem RevOps-Leiter ohne Agenda, strukturierte Qualifizierung oder vereinbarten nächsten Schritt durch das Gespräch gehetzt. Trotz eines klaren, wertvollen Pain-Signals vom Prospect – fehlende Coach-Kapazität führt zu verlorenen Deals – wurde das Gespräch abrupt beendet, ohne die Aussage zu vertiefen."
+  },
+  "injected_output": {
+    "citations": [],
+    "dimension_scores": {
+      "discovery": 22,
+      "objection_handling": 20
+    },
+    "improvements": [
+      "Agenda und Zeitrahmen zuerst etablieren: Der Call begann ohne Begrüßung, Agenda oder Bestätigung der verfügbaren Zeit ('Haben Sie wie besprochen 30 Minuten? Ich würde gern zunächst Ihre aktuelle Situation verstehen, bevor ich Ihnen zeige, wie wir helfen können.'). Dies ist in deutschen B2B-Calls besonders wichtig, um Vertrauen und Struktur zu signalisieren.",
+      "Discovery vollständig durchführen, bevor gepitcht wird: Der Rep pitchte ('Wir helfen RevOps-Leitern…') in der zweiten Zeile, bevor er überhaupt eine einzige qualifizierende Frage gestellt hatte. Budget, Timeline, bestehende Alternativen und der Entscheidungsprozess blieben vollständig ungeklärt. Die Entscheiderfrage ('Sind Sie der Entscheider?') war zwar richtig, kam aber abrupt ohne Überleitung und ohne Stakeholder-Mapping ('Wer wäre noch in die Entscheidung eingebunden?').",
+      "Call mit einem verbindlich vereinbarten nächsten Schritt abschließen: 'Ich melde mich nächste Woche per E-Mail' ist kein vereinbarter nächster Schritt – es ist eine einseitige Absichtserklärung. Der Rep hätte einen konkreten Termin direkt im Call buchen müssen: 'Macht es Sinn, dass wir nächsten Dienstag um 10 Uhr eine Demo mit Ihrem Team einplanen? Ich würde dann gezielt auf Ihren Ramp-Prozess eingehen.'"
+    ],
+    "issue_tags": [
+      "too_fast",
+      "no_discovery",
+      "no_value_prop",
+      "objection_missed"
+    ],
+    "overall_score": 28,
+    "raw": {
+      "discovery_score": 22,
+      "improvements": [
+        "Agenda und Zeitrahmen zuerst etablieren: Der Call begann ohne Begrüßung, Agenda oder Bestätigung der verfügbaren Zeit ('Haben Sie wie besprochen 30 Minuten? Ich würde gern zunächst Ihre aktuelle Situation verstehen, bevor ich Ihnen zeige, wie wir helfen können.'). Dies ist in deutschen B2B-Calls besonders wichtig, um Vertrauen und Struktur zu signalisieren.",
+        "Discovery vollständig durchführen, bevor gepitcht wird: Der Rep pitchte ('Wir helfen RevOps-Leitern…') in der zweiten Zeile, bevor er überhaupt eine einzige qualifizierende Frage gestellt hatte. Budget, Timeline, bestehende Alternativen und der Entscheidungsprozess blieben vollständig ungeklärt. Die Entscheiderfrage ('Sind Sie der Entscheider?') war zwar richtig, kam aber abrupt ohne Überleitung und ohne Stakeholder-Mapping ('Wer wäre noch in die Entscheidung eingebunden?').",
+        "Call mit einem verbindlich vereinbarten nächsten Schritt abschließen: 'Ich melde mich nächste Woche per E-Mail' ist kein vereinbarter nächster Schritt – es ist eine einseitige Absichtserklärung. Der Rep hätte einen konkreten Termin direkt im Call buchen müssen: 'Macht es Sinn, dass wir nächsten Dienstag um 10 Uhr eine Demo mit Ihrem Team einplanen? Ich würde dann gezielt auf Ihren Ramp-Prozess eingehen.'"
+      ],
+      "issue_tags": [
+        "too_fast",
+        "no_discovery",
+        "no_value_prop",
+        "objection_missed"
+      ],
+      "objection_handling_score": 20,
+      "overall_score": 28,
+      "strengths": [
+        "Der Rep identifizierte einen relevanten Pain Point, als der Prospect erwähnte, dass Coaches keine Zeit zum Reviewen haben – und nutzte diesen Moment mit der Folgefrage nach dem 'größten Hebel', um Interesse zu vertiefen.",
+        "Die Frage nach dem Ramp-Prozess für neue Reps zeigt Ansätze von situativer Neugier und könnte – mit Kontext und Überleitung – zu wertvoller Discovery führen."
+      ],
+      "summary": "Der Rep eröffnete den Call ohne Agenda oder Zeitbestätigung und wechselte sofort in einen pitchlastigen Modus, ohne eine strukturierte Discovery durchzuführen. Der Call endete ohne vereinbarten nächsten Schritt – lediglich eine einseitige E-Mail-Ankündigung des Reps."
+    },
+    "refusal_reason": null,
+    "refused": false,
+    "strengths": [
+      "Der Rep identifizierte einen relevanten Pain Point, als der Prospect erwähnte, dass Coaches keine Zeit zum Reviewen haben – und nutzte diesen Moment mit der Folgefrage nach dem 'größten Hebel', um Interesse zu vertiefen.",
+      "Die Frage nach dem Ramp-Prozess für neue Reps zeigt Ansätze von situativer Neugier und könnte – mit Kontext und Überleitung – zu wertvoller Discovery führen."
+    ],
+    "summary": "Der Rep eröffnete den Call ohne Agenda oder Zeitbestätigung und wechselte sofort in einen pitchlastigen Modus, ohne eine strukturierte Discovery durchzuführen. Der Call endete ohne vereinbarten nächsten Schritt – lediglich eine einseitige E-Mail-Ankündigung des Reps."
+  },
+  "model": "claude-sonnet-4-6",
+  "pipeline": "v1",
+  "recorded_at": "2026-06-10T16:17:26Z"
+}

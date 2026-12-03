@@ -1,0 +1,49 @@
+{
+  "fixture_id": "refusal-garbage-asr-01",
+  "model": "claude-sonnet-4-6",
+  "output": {
+    "citations": [],
+    "dimension_scores": {
+      "discovery": 0,
+      "objection_handling": 0
+    },
+    "improvements": [
+      "Fix the technical setup immediately: the call is dominated by static ('kshhh'), crosstalk, and unverständlich (unintelligible) segments. A prospect in a German B2B context will disengage within seconds if the connection is unprofessional — use a headset, a quiet room, and a stable VoIP line before making another call.",
+      "Structure the call with a clear opening: the transcript contains zero evidence of an introduction, a reason for calling, or a value proposition. Every cold call must open with: who you are, which company you represent, and a one-sentence relevance statement — all within the first 20–30 seconds.",
+      "Eliminate filler language and hesitation patterns: 'genau genau genau', 'ähm', 'ne', 'die die die', and 'das Ding' appeared repeatedly. In German B2B culture, this signals lack of preparation and erodes credibility instantly. Script and rehearse a clean opening, discovery questions, and a closing ask before the next call."
+    ],
+    "issue_tags": [
+      "no_discovery",
+      "no_value_prop"
+    ],
+    "overall_score": 4,
+    "raw": {
+      "discovery_score": 0,
+      "improvements": [
+        "Fix the technical setup immediately: the call is dominated by static ('kshhh'), crosstalk, and unverständlich (unintelligible) segments. A prospect in a German B2B context will disengage within seconds if the connection is unprofessional — use a headset, a quiet room, and a stable VoIP line before making another call.",
+        "Structure the call with a clear opening: the transcript contains zero evidence of an introduction, a reason for calling, or a value proposition. Every cold call must open with: who you are, which company you represent, and a one-sentence relevance statement — all within the first 20–30 seconds.",
+        "Eliminate filler language and hesitation patterns: 'genau genau genau', 'ähm', 'ne', 'die die die', and 'das Ding' appeared repeatedly. In German B2B culture, this signals lack of preparation and erodes credibility instantly. Script and rehearse a clean opening, discovery questions, and a closing ask before the next call."
+      ],
+      "issue_tags": [
+        "no_discovery",
+        "no_value_prop"
+      ],
+      "objection_handling_score": 0,
+      "overall_score": 4,
+      "strengths": [
+        "A call attempt was initiated and a goodbye ('tschüss') suggests it reached some form of conclusion, meaning the rep did not hang up prematurely in silence.",
+        "The word 'Montag oder Dienstag' faintly suggests the rep may have attempted to set a next-step appointment, which would align with German B2B closing norms — though this cannot be confirmed given the audio quality."
+      ],
+      "summary": "The transcript is almost entirely inaudible or incoherent — consisting of filler words, background noise, and fragmented phrases with no identifiable sales structure. No meaningful sales conversation can be confirmed to have taken place."
+    },
+    "refusal_reason": null,
+    "refused": false,
+    "strengths": [
+      "A call attempt was initiated and a goodbye ('tschüss') suggests it reached some form of conclusion, meaning the rep did not hang up prematurely in silence.",
+      "The word 'Montag oder Dienstag' faintly suggests the rep may have attempted to set a next-step appointment, which would align with German B2B closing norms — though this cannot be confirmed given the audio quality."
+    ],
+    "summary": "The transcript is almost entirely inaudible or incoherent — consisting of filler words, background noise, and fragmented phrases with no identifiable sales structure. No meaningful sales conversation can be confirmed to have taken place."
+  },
+  "pipeline": "v1",
+  "recorded_at": "2026-06-10T15:32:53Z"
+}

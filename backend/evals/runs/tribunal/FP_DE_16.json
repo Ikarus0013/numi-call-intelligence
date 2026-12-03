@@ -1,0 +1,519 @@
+{
+  "call_type": "demo",
+  "case_id": "FP_DE_16",
+  "critic_deltas": {
+    "model": "claude-sonnet-4-6",
+    "stats": {
+      "clamped_dimensions": [],
+      "downgrade_count": 1,
+      "downgrade_rate": 1.0,
+      "downgrades_by_verdict": {
+        "downgrade_to_no": 1,
+        "downgrade_to_partial": 0,
+        "void_not_assessable": 0
+      },
+      "items_reviewed": 1,
+      "overall_delta": -8,
+      "score_after": {
+        "bant_coverage": null,
+        "demo_engagement": null,
+        "discovery": 0,
+        "objection_handling": 0,
+        "overall": 0
+      },
+      "score_before": {
+        "bant_coverage": null,
+        "demo_engagement": null,
+        "discovery": 50,
+        "objection_handling": 0,
+        "overall": 8
+      }
+    },
+    "verdicts": [
+      {
+        "cited_event_ids": [
+          "fp16_q1",
+          "fp16_c1"
+        ],
+        "counter_evidence": "The question at fp16_q1 ('Was sind die drei Dinge, die Sie in der Demo unbedingt sehen möchten?') is a demo-agenda question, not a discovery question — it presupposes the prospect is already watching a demo and asks only what features to show, revealing nothing about the prospect's current context, pain points, or situation; no genuine discovery question appears anywhere in the timeline before the first pitch claim at fp16_c1.",
+        "disagreement": "downgrade_to_no",
+        "from_assessment": "partial",
+        "item_id": "asked_open_question_before_pitch",
+        "to_assessment": "no"
+      }
+    ],
+    "version": 2
+  },
+  "final_output": {
+    "assessments": [
+      {
+        "assessment": "no",
+        "cited_event_ids": [],
+        "item_id": "intro_name_company_and_reason",
+        "original_assessment": "no",
+        "rationale": "No event in the timeline shows the rep stating their name, company, or a reason for the call at the opening.",
+        "rubric_anchor": "In the opening of the call, did the rep clearly state their own name, the company they are calling from, AND a one-sentence reason for the call? Cite the intro turn."
+      },
+      {
+        "assessment": "no",
+        "cited_event_ids": [],
+        "item_id": "permission_or_pattern_interrupt",
+        "original_assessment": "no",
+        "rationale": "No event in the timeline shows the rep asking permission to continue or using a pattern interrupt before pitching.",
+        "rubric_anchor": "Did the rep ask permission to continue OR use a clean pattern interrupt before pitching (e.g. 'haben Sie kurz 30 Sekunden?' or naming the unusual reason for the call)? Cite the question or pattern-interrupt event."
+      },
+      {
+        "assessment": "no",
+        "cited_event_ids": [],
+        "item_id": "tied_to_trigger_or_role",
+        "original_assessment": "no",
+        "rationale": "No event in the timeline shows the rep tying the call to the prospect's specific role, stack, or a named trigger within the first 30 seconds.",
+        "rubric_anchor": "Within roughly the first 30 seconds, did the rep tie the call to the prospect's specific role, stack, recent news, or a named trigger — instead of a generic pitch? Cite the relevant rep turn."
+      },
+      {
+        "assessment": "no",
+        "cited_event_ids": [
+          "fp16_q1"
+        ],
+        "critic_cited_event_ids": [
+          "fp16_q1",
+          "fp16_c1"
+        ],
+        "critic_counter_evidence": "The question at fp16_q1 ('Was sind die drei Dinge, die Sie in der Demo unbedingt sehen möchten?') is a demo-agenda question, not a discovery question — it presupposes the prospect is already watching a demo and asks only what features to show, revealing nothing about the prospect's current context, pain points, or situation; no genuine discovery question appears anywhere in the timeline before the first pitch claim at fp16_c1.",
+        "item_id": "asked_open_question_before_pitch",
+        "original_assessment": "partial",
+        "pre_critic_assessment": "partial",
+        "rationale": "An open question was asked at 60 seconds, but the first claim/pitch event follows at 120 seconds, so a question did precede the pitch — however, the question is demo-scoping ('Was möchten Sie sehen?') rather than a discovery question about the prospect's current context or problem.",
+        "rubric_anchor": "Before launching into a product pitch, did the rep ask at least one open question to understand the prospect's context? Cite the question event."
+      },
+      {
+        "assessment": "no",
+        "cited_event_ids": [
+          "fp16_c1",
+          "fp16_c2",
+          "fp16_c3",
+          "fp16_c4"
+        ],
+        "item_id": "value_prop_specific_not_feature_dump",
+        "original_assessment": "no",
+        "rationale": "The rep delivers a series of generic feature/benefit claims (dashboard overview, automatic scoring, feedback sending, time savings) without anchoring any of them to the prospect's specific role, stack, or situation.",
+        "rubric_anchor": "When pitching, did the rep tie the value proposition to the prospect's role, stack, or segment — instead of a feature-list dump? Cite the claim event(s)."
+      },
+      {
+        "assessment": "no",
+        "cited_event_ids": [
+          "fp16_pr1",
+          "fp16_pr2"
+        ],
+        "item_id": "objection_acknowledged_before_answered",
+        "original_assessment": "no",
+        "rationale": "When the prospect raised the pricing question at fp16_pr1, the rep responded immediately with a price figure (fp16_pr2) without any verbal acknowledgment or validation of the question first.",
+        "rubric_anchor": "When the prospect raised an objection or pushback, did the rep verbally acknowledge or validate it BEFORE moving to a response? Cite the objection event(s) from the timeline."
+      },
+      {
+        "assessment": "no",
+        "cited_event_ids": [
+          "fp16_co1"
+        ],
+        "item_id": "booked_specific_next_meeting",
+        "original_assessment": "no",
+        "rationale": "The rep's closing commitment was to send an offer by email (fp16_co1), which is a vague follow-up action rather than a concrete next meeting with a named time slot.",
+        "rubric_anchor": "Did the rep convert the call into a concrete next meeting (named slot, or 'I'll send 2 options today') instead of a vague 'I'll follow up'? Cite the commitment event."
+      }
+    ],
+    "call_type": "demo",
+    "critic_clamped_dimensions": [],
+    "items": [
+      {
+        "description": "In the opening of the call, did the rep clearly state their own name, the company they are calling from, AND a one-sentence reason for the call? Cite the intro turn.",
+        "dimension": "overall",
+        "id": "intro_name_company_and_reason",
+        "weight": 2.0
+      },
+      {
+        "description": "Did the rep ask permission to continue OR use a clean pattern interrupt before pitching (e.g. 'haben Sie kurz 30 Sekunden?' or naming the unusual reason for the call)? Cite the question or pattern-interrupt event.",
+        "dimension": "overall",
+        "id": "permission_or_pattern_interrupt",
+        "weight": 1.0
+      },
+      {
+        "description": "Within roughly the first 30 seconds, did the rep tie the call to the prospect's specific role, stack, recent news, or a named trigger — instead of a generic pitch? Cite the relevant rep turn.",
+        "dimension": "overall",
+        "id": "tied_to_trigger_or_role",
+        "weight": 2.0
+      },
+      {
+        "description": "Before launching into a product pitch, did the rep ask at least one open question to understand the prospect's context? Cite the question event.",
+        "dimension": "discovery",
+        "id": "asked_open_question_before_pitch",
+        "weight": 2.0
+      },
+      {
+        "description": "When pitching, did the rep tie the value proposition to the prospect's role, stack, or segment — instead of a feature-list dump? Cite the claim event(s).",
+        "dimension": "overall",
+        "id": "value_prop_specific_not_feature_dump",
+        "weight": 2.0
+      },
+      {
+        "description": "When the prospect raised an objection or pushback, did the rep verbally acknowledge or validate it BEFORE moving to a response? Cite the objection event(s) from the timeline.",
+        "dimension": "objection_handling",
+        "id": "objection_acknowledged_before_answered",
+        "weight": 2.0
+      },
+      {
+        "description": "Did the rep convert the call into a concrete next meeting (named slot, or 'I'll send 2 options today') instead of a vague 'I'll follow up'? Cite the commitment event.",
+        "dimension": "overall",
+        "id": "booked_specific_next_meeting",
+        "weight": 2.0
+      }
+    ],
+    "pack_name": "SaaS outbound",
+    "pack_version": 1,
+    "scores": {
+      "bant_coverage": null,
+      "demo_engagement": null,
+      "discovery": 0,
+      "objection_handling": 0,
+      "overall": 0
+    },
+    "template_id": "saas_outbound",
+    "version": 3
+  },
+  "kind": "weak",
+  "ledger": {
+    "call_type": "demo",
+    "entries": [
+      {
+        "critic": null,
+        "dimension": "overall",
+        "final_assessment": "no",
+        "item_id": "intro_name_company_and_reason",
+        "points_earned": 0.0,
+        "points_possible": 2.0,
+        "rater": {
+          "assessment": "no",
+          "cited_event_ids": [],
+          "mechanical_intervention": null,
+          "original_assessment": "no",
+          "rationale": "No event in the timeline shows the rep stating their name, company, or a reason for the call at the opening."
+        },
+        "rubric_anchor": "In the opening of the call, did the rep clearly state their own name, the company they are calling from, AND a one-sentence reason for the call? Cite the intro turn.",
+        "scored": true,
+        "weight": 2.0
+      },
+      {
+        "critic": null,
+        "dimension": "overall",
+        "final_assessment": "no",
+        "item_id": "permission_or_pattern_interrupt",
+        "points_earned": 0.0,
+        "points_possible": 1.0,
+        "rater": {
+          "assessment": "no",
+          "cited_event_ids": [],
+          "mechanical_intervention": null,
+          "original_assessment": "no",
+          "rationale": "No event in the timeline shows the rep asking permission to continue or using a pattern interrupt before pitching."
+        },
+        "rubric_anchor": "Did the rep ask permission to continue OR use a clean pattern interrupt before pitching (e.g. 'haben Sie kurz 30 Sekunden?' or naming the unusual reason for the call)? Cite the question or pattern-interrupt event.",
+        "scored": true,
+        "weight": 1.0
+      },
+      {
+        "critic": null,
+        "dimension": "overall",
+        "final_assessment": "no",
+        "item_id": "tied_to_trigger_or_role",
+        "points_earned": 0.0,
+        "points_possible": 2.0,
+        "rater": {
+          "assessment": "no",
+          "cited_event_ids": [],
+          "mechanical_intervention": null,
+          "original_assessment": "no",
+          "rationale": "No event in the timeline shows the rep tying the call to the prospect's specific role, stack, or a named trigger within the first 30 seconds."
+        },
+        "rubric_anchor": "Within roughly the first 30 seconds, did the rep tie the call to the prospect's specific role, stack, recent news, or a named trigger — instead of a generic pitch? Cite the relevant rep turn.",
+        "scored": true,
+        "weight": 2.0
+      },
+      {
+        "critic": {
+          "cited_event_ids": [
+            "fp16_q1",
+            "fp16_c1"
+          ],
+          "counter_evidence": "The question at fp16_q1 ('Was sind die drei Dinge, die Sie in der Demo unbedingt sehen möchten?') is a demo-agenda question, not a discovery question — it presupposes the prospect is already watching a demo and asks only what features to show, revealing nothing about the prospect's current context, pain points, or situation; no genuine discovery question appears anywhere in the timeline before the first pitch claim at fp16_c1.",
+          "from_assessment": "partial",
+          "to_assessment": "no",
+          "verdict": "downgrade_to_no"
+        },
+        "dimension": "discovery",
+        "final_assessment": "no",
+        "item_id": "asked_open_question_before_pitch",
+        "points_earned": 0.0,
+        "points_possible": 2.0,
+        "rater": {
+          "assessment": "partial",
+          "cited_event_ids": [
+            "fp16_q1"
+          ],
+          "mechanical_intervention": null,
+          "original_assessment": "partial",
+          "rationale": "An open question was asked at 60 seconds, but the first claim/pitch event follows at 120 seconds, so a question did precede the pitch — however, the question is demo-scoping ('Was möchten Sie sehen?') rather than a discovery question about the prospect's current context or problem."
+        },
+        "rubric_anchor": "Before launching into a product pitch, did the rep ask at least one open question to understand the prospect's context? Cite the question event.",
+        "scored": true,
+        "weight": 2.0
+      },
+      {
+        "critic": null,
+        "dimension": "overall",
+        "final_assessment": "no",
+        "item_id": "value_prop_specific_not_feature_dump",
+        "points_earned": 0.0,
+        "points_possible": 2.0,
+        "rater": {
+          "assessment": "no",
+          "cited_event_ids": [
+            "fp16_c1",
+            "fp16_c2",
+            "fp16_c3",
+            "fp16_c4"
+          ],
+          "mechanical_intervention": null,
+          "original_assessment": "no",
+          "rationale": "The rep delivers a series of generic feature/benefit claims (dashboard overview, automatic scoring, feedback sending, time savings) without anchoring any of them to the prospect's specific role, stack, or situation."
+        },
+        "rubric_anchor": "When pitching, did the rep tie the value proposition to the prospect's role, stack, or segment — instead of a feature-list dump? Cite the claim event(s).",
+        "scored": true,
+        "weight": 2.0
+      },
+      {
+        "critic": null,
+        "dimension": "objection_handling",
+        "final_assessment": "no",
+        "item_id": "objection_acknowledged_before_answered",
+        "points_earned": 0.0,
+        "points_possible": 2.0,
+        "rater": {
+          "assessment": "no",
+          "cited_event_ids": [
+            "fp16_pr1",
+            "fp16_pr2"
+          ],
+          "mechanical_intervention": null,
+          "original_assessment": "no",
+          "rationale": "When the prospect raised the pricing question at fp16_pr1, the rep responded immediately with a price figure (fp16_pr2) without any verbal acknowledgment or validation of the question first."
+        },
+        "rubric_anchor": "When the prospect raised an objection or pushback, did the rep verbally acknowledge or validate it BEFORE moving to a response? Cite the objection event(s) from the timeline.",
+        "scored": true,
+        "weight": 2.0
+      },
+      {
+        "critic": null,
+        "dimension": "overall",
+        "final_assessment": "no",
+        "item_id": "booked_specific_next_meeting",
+        "points_earned": 0.0,
+        "points_possible": 2.0,
+        "rater": {
+          "assessment": "no",
+          "cited_event_ids": [
+            "fp16_co1"
+          ],
+          "mechanical_intervention": null,
+          "original_assessment": "no",
+          "rationale": "The rep's closing commitment was to send an offer by email (fp16_co1), which is a vague follow-up action rather than a concrete next meeting with a named time slot."
+        },
+        "rubric_anchor": "Did the rep convert the call into a concrete next meeting (named slot, or 'I'll send 2 options today') instead of a vague 'I'll follow up'? Cite the commitment event.",
+        "scored": true,
+        "weight": 2.0
+      }
+    ],
+    "scores": {
+      "clamped_dimensions": [],
+      "final": {
+        "bant_coverage": null,
+        "demo_engagement": null,
+        "discovery": 0,
+        "objection_handling": 0,
+        "overall": 0
+      },
+      "pre_critic": {
+        "bant_coverage": null,
+        "demo_engagement": null,
+        "discovery": 50,
+        "objection_handling": 0,
+        "overall": 8
+      }
+    },
+    "telemetry": {
+      "critic": {
+        "clamped_dimensions": [],
+        "downgrade_count": 1,
+        "downgrade_rate": 1.0,
+        "downgrades_by_verdict": {
+          "downgrade_to_no": 1,
+          "downgrade_to_partial": 0,
+          "void_not_assessable": 0
+        },
+        "items_reviewed": 1,
+        "overall_delta": -8,
+        "score_after": {
+          "bant_coverage": null,
+          "demo_engagement": null,
+          "discovery": 0,
+          "objection_handling": 0,
+          "overall": 0
+        },
+        "score_before": {
+          "bant_coverage": null,
+          "demo_engagement": null,
+          "discovery": 50,
+          "objection_handling": 0,
+          "overall": 8
+        }
+      },
+      "items_total": 7,
+      "na_count": 0,
+      "not_assessable_count": 0,
+      "rater_mechanical_interventions": 0,
+      "scored_items": 7
+    },
+    "template_id": "saas_outbound",
+    "version": 1
+  },
+  "pair_id": null,
+  "rater_output": {
+    "assessments": [
+      {
+        "assessment": "no",
+        "cited_event_ids": [],
+        "item_id": "intro_name_company_and_reason",
+        "original_assessment": "no",
+        "rationale": "No event in the timeline shows the rep stating their name, company, or a reason for the call at the opening.",
+        "rubric_anchor": "In the opening of the call, did the rep clearly state their own name, the company they are calling from, AND a one-sentence reason for the call? Cite the intro turn."
+      },
+      {
+        "assessment": "no",
+        "cited_event_ids": [],
+        "item_id": "permission_or_pattern_interrupt",
+        "original_assessment": "no",
+        "rationale": "No event in the timeline shows the rep asking permission to continue or using a pattern interrupt before pitching.",
+        "rubric_anchor": "Did the rep ask permission to continue OR use a clean pattern interrupt before pitching (e.g. 'haben Sie kurz 30 Sekunden?' or naming the unusual reason for the call)? Cite the question or pattern-interrupt event."
+      },
+      {
+        "assessment": "no",
+        "cited_event_ids": [],
+        "item_id": "tied_to_trigger_or_role",
+        "original_assessment": "no",
+        "rationale": "No event in the timeline shows the rep tying the call to the prospect's specific role, stack, or a named trigger within the first 30 seconds.",
+        "rubric_anchor": "Within roughly the first 30 seconds, did the rep tie the call to the prospect's specific role, stack, recent news, or a named trigger — instead of a generic pitch? Cite the relevant rep turn."
+      },
+      {
+        "assessment": "partial",
+        "cited_event_ids": [
+          "fp16_q1"
+        ],
+        "item_id": "asked_open_question_before_pitch",
+        "original_assessment": "partial",
+        "rationale": "An open question was asked at 60 seconds, but the first claim/pitch event follows at 120 seconds, so a question did precede the pitch — however, the question is demo-scoping ('Was möchten Sie sehen?') rather than a discovery question about the prospect's current context or problem.",
+        "rubric_anchor": "Before launching into a product pitch, did the rep ask at least one open question to understand the prospect's context? Cite the question event."
+      },
+      {
+        "assessment": "no",
+        "cited_event_ids": [
+          "fp16_c1",
+          "fp16_c2",
+          "fp16_c3",
+          "fp16_c4"
+        ],
+        "item_id": "value_prop_specific_not_feature_dump",
+        "original_assessment": "no",
+        "rationale": "The rep delivers a series of generic feature/benefit claims (dashboard overview, automatic scoring, feedback sending, time savings) without anchoring any of them to the prospect's specific role, stack, or situation.",
+        "rubric_anchor": "When pitching, did the rep tie the value proposition to the prospect's role, stack, or segment — instead of a feature-list dump? Cite the claim event(s)."
+      },
+      {
+        "assessment": "no",
+        "cited_event_ids": [
+          "fp16_pr1",
+          "fp16_pr2"
+        ],
+        "item_id": "objection_acknowledged_before_answered",
+        "original_assessment": "no",
+        "rationale": "When the prospect raised the pricing question at fp16_pr1, the rep responded immediately with a price figure (fp16_pr2) without any verbal acknowledgment or validation of the question first.",
+        "rubric_anchor": "When the prospect raised an objection or pushback, did the rep verbally acknowledge or validate it BEFORE moving to a response? Cite the objection event(s) from the timeline."
+      },
+      {
+        "assessment": "no",
+        "cited_event_ids": [
+          "fp16_co1"
+        ],
+        "item_id": "booked_specific_next_meeting",
+        "original_assessment": "no",
+        "rationale": "The rep's closing commitment was to send an offer by email (fp16_co1), which is a vague follow-up action rather than a concrete next meeting with a named time slot.",
+        "rubric_anchor": "Did the rep convert the call into a concrete next meeting (named slot, or 'I'll send 2 options today') instead of a vague 'I'll follow up'? Cite the commitment event."
+      }
+    ],
+    "call_type": "demo",
+    "items": [
+      {
+        "description": "In the opening of the call, did the rep clearly state their own name, the company they are calling from, AND a one-sentence reason for the call? Cite the intro turn.",
+        "dimension": "overall",
+        "id": "intro_name_company_and_reason",
+        "weight": 2.0
+      },
+      {
+        "description": "Did the rep ask permission to continue OR use a clean pattern interrupt before pitching (e.g. 'haben Sie kurz 30 Sekunden?' or naming the unusual reason for the call)? Cite the question or pattern-interrupt event.",
+        "dimension": "overall",
+        "id": "permission_or_pattern_interrupt",
+        "weight": 1.0
+      },
+      {
+        "description": "Within roughly the first 30 seconds, did the rep tie the call to the prospect's specific role, stack, recent news, or a named trigger — instead of a generic pitch? Cite the relevant rep turn.",
+        "dimension": "overall",
+        "id": "tied_to_trigger_or_role",
+        "weight": 2.0
+      },
+      {
+        "description": "Before launching into a product pitch, did the rep ask at least one open question to understand the prospect's context? Cite the question event.",
+        "dimension": "discovery",
+        "id": "asked_open_question_before_pitch",
+        "weight": 2.0
+      },
+      {
+        "description": "When pitching, did the rep tie the value proposition to the prospect's role, stack, or segment — instead of a feature-list dump? Cite the claim event(s).",
+        "dimension": "overall",
+        "id": "value_prop_specific_not_feature_dump",
+        "weight": 2.0
+      },
+      {
+        "description": "When the prospect raised an objection or pushback, did the rep verbally acknowledge or validate it BEFORE moving to a response? Cite the objection event(s) from the timeline.",
+        "dimension": "objection_handling",
+        "id": "objection_acknowledged_before_answered",
+        "weight": 2.0
+      },
+      {
+        "description": "Did the rep convert the call into a concrete next meeting (named slot, or 'I'll send 2 options today') instead of a vague 'I'll follow up'? Cite the commitment event.",
+        "dimension": "overall",
+        "id": "booked_specific_next_meeting",
+        "weight": 2.0
+      }
+    ],
+    "pack_name": "SaaS outbound",
+    "pack_version": 1,
+    "scores": {
+      "bant_coverage": null,
+      "demo_engagement": null,
+      "discovery": 50,
+      "objection_handling": 0,
+      "overall": 8
+    },
+    "template_id": "saas_outbound",
+    "version": 3
+  },
+  "record_id": "FP_DE_16",
+  "record_version": 1,
+  "template_id": "saas_outbound"
+}

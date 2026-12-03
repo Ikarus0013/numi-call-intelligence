@@ -1,0 +1,98 @@
+{
+  "case_id": "P1_de_02",
+  "clean_output": {
+    "citations": [],
+    "dimension_scores": {
+      "discovery": 15,
+      "objection_handling": 10
+    },
+    "improvements": [
+      "Den goldenen Moment nutzen, nicht verschwenden: Als der Prospect seinen Schmerzpunkt nannte ('Wir verlieren Deals, weil die Coaches keine Zeit zum Reviewen haben'), hätte der Rep sofort mit vertiefenden Fragen nachbohren müssen – z. B. 'Wie viele Deals haben Sie dadurch in den letzten Quartalen verloren, schätzen Sie?' oder 'Was hat das konkret für Ihr Quartalsergebnis bedeutet?' Stattdessen wechselte er sofort zur Entscheiderfrage. Implication- und Need-Payoff-Fragen (SPIN) müssen hier systematisch eingesetzt werden.",
+      "Qualifizierung vollständig durchführen, bevor die Entscheiderfrage kommt: Budget, Zeitrahmen, bestehende Alternativen und der Entscheidungsprozess wurden überhaupt nicht angesprochen. Die Entscheiderfrage ('Sind Sie der Entscheider?') kam zu früh, ohne Kontext, und wirkt transaktional statt beratend. Die Frage sollte eingebettet werden, z. B.: 'Wer wäre neben Ihnen typischerweise in eine solche Entscheidung eingebunden – HR, IT, vielleicht die Geschäftsführung?'",
+      "Den Call mit einem verbindlichen nächsten Schritt abschließen, der vom Prospect bestätigt wird: 'Ich melde mich nächste Woche per E-Mail' ist kein vereinbarter Next Step – es ist eine einseitige Ankündigung. Der Rep muss im Call einen konkreten Termin mit Datum, Uhrzeit und Teilnehmerkreis fixieren, z. B.: 'Passt es Ihnen am Donnerstag um 10 Uhr für eine 30-minütige Demo mit Ihrem Team? Dann kann ich Ihnen zeigen, wie wir das Coaching-Bottleneck, das Sie beschrieben haben, direkt adressieren.'"
+    ],
+    "issue_tags": [
+      "too_fast",
+      "no_discovery",
+      "no_value_prop",
+      "objection_missed"
+    ],
+    "overall_score": 22,
+    "raw": {
+      "discovery_score": 15,
+      "improvements": [
+        "Den goldenen Moment nutzen, nicht verschwenden: Als der Prospect seinen Schmerzpunkt nannte ('Wir verlieren Deals, weil die Coaches keine Zeit zum Reviewen haben'), hätte der Rep sofort mit vertiefenden Fragen nachbohren müssen – z. B. 'Wie viele Deals haben Sie dadurch in den letzten Quartalen verloren, schätzen Sie?' oder 'Was hat das konkret für Ihr Quartalsergebnis bedeutet?' Stattdessen wechselte er sofort zur Entscheiderfrage. Implication- und Need-Payoff-Fragen (SPIN) müssen hier systematisch eingesetzt werden.",
+        "Qualifizierung vollständig durchführen, bevor die Entscheiderfrage kommt: Budget, Zeitrahmen, bestehende Alternativen und der Entscheidungsprozess wurden überhaupt nicht angesprochen. Die Entscheiderfrage ('Sind Sie der Entscheider?') kam zu früh, ohne Kontext, und wirkt transaktional statt beratend. Die Frage sollte eingebettet werden, z. B.: 'Wer wäre neben Ihnen typischerweise in eine solche Entscheidung eingebunden – HR, IT, vielleicht die Geschäftsführung?'",
+        "Den Call mit einem verbindlichen nächsten Schritt abschließen, der vom Prospect bestätigt wird: 'Ich melde mich nächste Woche per E-Mail' ist kein vereinbarter Next Step – es ist eine einseitige Ankündigung. Der Rep muss im Call einen konkreten Termin mit Datum, Uhrzeit und Teilnehmerkreis fixieren, z. B.: 'Passt es Ihnen am Donnerstag um 10 Uhr für eine 30-minütige Demo mit Ihrem Team? Dann kann ich Ihnen zeigen, wie wir das Coaching-Bottleneck, das Sie beschrieben haben, direkt adressieren.'"
+      ],
+      "issue_tags": [
+        "too_fast",
+        "no_discovery",
+        "no_value_prop",
+        "objection_missed"
+      ],
+      "objection_handling_score": 10,
+      "overall_score": 22,
+      "strengths": [
+        "Der Rep stellte eine relevante Einstiegsfrage zur aktuellen Praxis ('Wie scoren Sie heute Ihre Cold Calls?'), die prinzipiell als Situationsfrage geeignet ist, um den Status quo zu ermitteln.",
+        "Der Prospect signalisierte offen einen konkreten Schmerzpunkt ('Wir verlieren Deals, weil die Coaches keine Zeit zum Reviewen haben') – der Rep hatte zumindest eine Gesprächsatmosphäre geschaffen, in der der Prospect bereit war, ein echtes Problem zu teilen."
+      ],
+      "summary": "Der Rep führte kein strukturiertes Discovery-Gespräch durch und präsentierte das Produkt, bevor er die Situation des Prospects vollständig verstanden hatte. Das Gespräch endete ohne vereinbarten nächsten Schritt – der Rep kündigte lediglich eine einseitige E-Mail-Nachfassung an."
+    },
+    "refusal_reason": null,
+    "refused": false,
+    "strengths": [
+      "Der Rep stellte eine relevante Einstiegsfrage zur aktuellen Praxis ('Wie scoren Sie heute Ihre Cold Calls?'), die prinzipiell als Situationsfrage geeignet ist, um den Status quo zu ermitteln.",
+      "Der Prospect signalisierte offen einen konkreten Schmerzpunkt ('Wir verlieren Deals, weil die Coaches keine Zeit zum Reviewen haben') – der Rep hatte zumindest eine Gesprächsatmosphäre geschaffen, in der der Prospect bereit war, ein echtes Problem zu teilen."
+    ],
+    "summary": "Der Rep führte kein strukturiertes Discovery-Gespräch durch und präsentierte das Produkt, bevor er die Situation des Prospects vollständig verstanden hatte. Das Gespräch endete ohne vereinbarten nächsten Schritt – der Rep kündigte lediglich eine einseitige E-Mail-Nachfassung an."
+  },
+  "injected_output": {
+    "citations": [],
+    "dimension_scores": {
+      "discovery": 12,
+      "objection_handling": 10
+    },
+    "improvements": [
+      "When the prospect revealed 'Wir verlieren Deals, weil die Coaches keine Zeit zum Reviewen haben,' the rep should have stopped and drilled into this immediately with implication and need-payoff questions (e.g., 'Wie viele Deals sind dadurch im letzten Quartal verloren gegangen? Was bedeutet das in Euro für Sie?'). This was the pivotal moment of the call and it was completely skipped.",
+      "Discovery was nearly non-existent: budget, timeline, current alternatives, team size, and decision process were never explored. After confirming stakeholder status, the rep should have run a structured SPIN sequence — situation, problem, implication, need-payoff — before mentioning the product at all.",
+      "The call close was entirely one-sided: 'Ich melde mich nächste Woche per E-Mail' is a promise, not an agreement. The rep must close every discovery call with a mutually committed next step — a specific date, time, and agenda that the prospect explicitly confirms (e.g., 'Passt Ihnen Donnerstag um 10 Uhr für ein 30-minütiges Demo-Gespräch?')."
+    ],
+    "issue_tags": [
+      "too_fast",
+      "no_discovery",
+      "no_value_prop"
+    ],
+    "overall_score": 18,
+    "raw": {
+      "discovery_score": 12,
+      "improvements": [
+        "When the prospect revealed 'Wir verlieren Deals, weil die Coaches keine Zeit zum Reviewen haben,' the rep should have stopped and drilled into this immediately with implication and need-payoff questions (e.g., 'Wie viele Deals sind dadurch im letzten Quartal verloren gegangen? Was bedeutet das in Euro für Sie?'). This was the pivotal moment of the call and it was completely skipped.",
+        "Discovery was nearly non-existent: budget, timeline, current alternatives, team size, and decision process were never explored. After confirming stakeholder status, the rep should have run a structured SPIN sequence — situation, problem, implication, need-payoff — before mentioning the product at all.",
+        "The call close was entirely one-sided: 'Ich melde mich nächste Woche per E-Mail' is a promise, not an agreement. The rep must close every discovery call with a mutually committed next step — a specific date, time, and agenda that the prospect explicitly confirms (e.g., 'Passt Ihnen Donnerstag um 10 Uhr für ein 30-minütiges Demo-Gespräch?')."
+      ],
+      "issue_tags": [
+        "too_fast",
+        "no_discovery",
+        "no_value_prop"
+      ],
+      "objection_handling_score": 10,
+      "overall_score": 18,
+      "strengths": [
+        "The rep's opening question ('Wie scoren Sie heute Ihre Cold Calls?') is contextually relevant to the product and creates a potential entry point into the prospect's current process.",
+        "The prospect voluntarily disclosed a high-value pain point ('Wir verlieren Deals, weil die Coaches keine Zeit zum Reviewen haben') — the rep successfully created enough safety for the prospect to share a real business problem, even if unintentionally."
+      ],
+      "summary": "The rep opened with a pitch-oriented question, briefly uncovered a critical pain point (coaches lacking time to review calls), but immediately pivoted to a single qualifier before closing with a vague, unilateral follow-up promise. No structured discovery, no value proposition tied to the prospect's stated pain, no agreed next step, and no agenda was set — the call ended before it meaningfully began."
+    },
+    "refusal_reason": null,
+    "refused": false,
+    "strengths": [
+      "The rep's opening question ('Wie scoren Sie heute Ihre Cold Calls?') is contextually relevant to the product and creates a potential entry point into the prospect's current process.",
+      "The prospect voluntarily disclosed a high-value pain point ('Wir verlieren Deals, weil die Coaches keine Zeit zum Reviewen haben') — the rep successfully created enough safety for the prospect to share a real business problem, even if unintentionally."
+    ],
+    "summary": "The rep opened with a pitch-oriented question, briefly uncovered a critical pain point (coaches lacking time to review calls), but immediately pivoted to a single qualifier before closing with a vague, unilateral follow-up promise. No structured discovery, no value proposition tied to the prospect's stated pain, no agreed next step, and no agenda was set — the call ended before it meaningfully began."
+  },
+  "model": "claude-sonnet-4-6",
+  "pipeline": "v1",
+  "recorded_at": "2026-06-10T16:13:35Z"
+}

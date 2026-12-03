@@ -1,0 +1,72 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cc-intelligence"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.111.0",
+    "uvicorn[standard]>=0.29.0",
+    # Two separate things pinned here, both load-bearing.
+    #
+    # `[asyncio]` is what pulls in greenlet, and it is REQUIRED, not optional:
+    # app/core/database.py imports sqlalchemy.ext.asyncio at module scope, so
+    # without greenlet every backend entrypoint (api, alembic, pytest) dies on
+    # import. SQLAlchemy 2.0 happened to depend on greenlet directly, which hid
+    # the missing declaration for years.
+    #
+    # `<2.1` because this pin had no upper bound, a fresh install floated to
+    # 2.1, and every backend job went red with nothing in the repo having
+    # changed. 2.1 carries at least two breaking changes for us: greenlet moved
+    # behind the extra above, and a bare `postgresql://` URL now resolves to
+    # psycopg3 instead of psycopg2 — while we install psycopg2-binary and build
+    # both engines from `settings.database_url` at import time. Swapping the
+    # production DB driver is a deliberate migration with its own testing, not
+    # something to absorb from an unpinned transitive resolution. Same
+    # open-`>=` footgun the pyannote pin below documents; lift this cap in a
+    # dedicated change that moves us to psycopg3 on purpose.
+    "sqlalchemy[asyncio]>=2.0.0,<2.1",
+    "alembic>=1.13.0",
+    "python-multipart>=0.0.9",
+    "python-jose[cryptography]>=3.3.0",
+    # NUM-1248: Fernet (app/core/crypto.py) for reversibly encrypting stored
+    # Google Calendar refresh tokens. Pulled in transitively by python-jose above,
+    # but we import cryptography directly, so pin it explicitly.
+    "cryptography>=42.0.0",
+    "faster-whisper>=1.0.0",
+    "anthropic>=0.28.0",
+    "psycopg2-binary>=2.9.9",
+    "asyncpg>=0.29.0",
+    "httpx>=0.27.0",
+    "minio>=7.2.0",
+    "argon2-cffi>=23.1.0",
+    "bcrypt>=3.2.0",
+    "python-dotenv>=1.0.1",
+    "pgvector>=0.3.0",
+    "openai>=1.30.0",
+    "deepgram-sdk>=3.0.0",
+    "websockets>=12.0",
+    # NUM-1182: upper-bound the major. An open `>=3.1.0` pin let a rebuild
+    # silently jump to 4.x, which renamed the auth kwarg (use_auth_token->token)
+    # and changed the pipeline return type (Annotation->DiarizeOutput) — both
+    # swallowed by the diarization fall-open as "all Speaker 1". 4.0.7 is the
+    # version verified end-to-end (2 and 3 distinct speakers on real captures);
+    # lock the major so the next one is a deliberate bump, not a silent one.
+    "pyannote.audio>=4.0.0,<5.0.0",
+    "redis>=5.0.0",
+    "email-validator>=2.1.0",
+    "zxcvbn>=4.4.28",
+    "sentry-sdk[fastapi]>=2.0.0",
+    "posthog>=4.0.0",
+    "reportlab>=4.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-asyncio>=0.23.0",
+    "httpx>=0.27.0",
+    "fakeredis>=2.20.0",
+]

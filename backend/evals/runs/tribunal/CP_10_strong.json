@@ -1,0 +1,610 @@
+{
+  "call_type": "discovery",
+  "case_id": "FP_DE_13",
+  "critic_deltas": {
+    "model": "claude-sonnet-4-6",
+    "stats": {
+      "clamped_dimensions": [],
+      "downgrade_count": 3,
+      "downgrade_rate": 0.6,
+      "downgrades_by_verdict": {
+        "downgrade_to_no": 3,
+        "downgrade_to_partial": 0,
+        "void_not_assessable": 0
+      },
+      "items_reviewed": 5,
+      "overall_delta": -25,
+      "score_after": {
+        "bant_coverage": null,
+        "demo_engagement": null,
+        "discovery": 40,
+        "objection_handling": 0,
+        "overall": 40
+      },
+      "score_before": {
+        "bant_coverage": null,
+        "demo_engagement": null,
+        "discovery": 60,
+        "objection_handling": 50,
+        "overall": 65
+      }
+    },
+    "verdicts": [
+      {
+        "cited_event_ids": [
+          "fp13_q2"
+        ],
+        "counter_evidence": "fp13_q2 ('Wer wäre bei Ihnen der richtige Ansprechpartner für so ein Tool?') is a stakeholder-mapping/qualifying question, not an open discovery question probing pain, goal, or current state — meaning the call contains only one genuine open discovery question (fp13_q1), which is insufficient to meet the rubric's threshold of 2 distinct open-ended questions even at partial credit.",
+        "disagreement": "downgrade_to_no",
+        "from_assessment": "partial",
+        "item_id": "asked_2_plus_open_questions",
+        "to_assessment": "no"
+      },
+      {
+        "cited_event_ids": [
+          "fp13_pp1"
+        ],
+        "counter_evidence": "fp13_pp1 unambiguously records the prospect stating a concrete, quantified pain ('Ramp-Zeit… 4 Monate im Schnitt'), making the yes assessment fully defensible.",
+        "disagreement": "confirm",
+        "from_assessment": "yes",
+        "item_id": "pain_or_goal_surfaced",
+        "to_assessment": "yes"
+      },
+      {
+        "cited_event_ids": [
+          "fp13_pp1",
+          "fp13_c1",
+          "fp13_obj1"
+        ],
+        "counter_evidence": "The timeline shows only two prospect turns (fp13_pp1 and fp13_obj1) across a ~14-minute call, with the rep immediately pivoting to a product claim (fp13_c1) at 245s after the first prospect answer at 130s — the prospect's contribution is minimal and the rep's rapid pivot to selling suggests the balance is not reasonable for a discovery call.",
+        "disagreement": "downgrade_to_no",
+        "from_assessment": "partial",
+        "item_id": "talk_listen_balance_reasonable",
+        "to_assessment": "no"
+      },
+      {
+        "cited_event_ids": [
+          "fp13_obj1",
+          "fp13_co1"
+        ],
+        "counter_evidence": "The rep's response at fp13_co1 opens with the single word 'Verstanden' and immediately moves to rescheduling ('Q4 ist realistischer. Dann lass uns schon jetzt einen Termin blocken…'), with no verbal validation of the budget concern, no empathy statement, and no exploratory follow-up — a one-word pivot does not constitute acknowledging or validating the objection before answering it.",
+        "disagreement": "downgrade_to_no",
+        "from_assessment": "partial",
+        "item_id": "objection_acknowledged_before_answered",
+        "to_assessment": "no"
+      },
+      {
+        "cited_event_ids": [
+          "fp13_co1"
+        ],
+        "counter_evidence": "fp13_co1 contains a named action (calendar invite), a specific date and time (8. Oktober 10 Uhr), and a committed owner (rep sends today), satisfying all elements of a concrete next step.",
+        "disagreement": "confirm",
+        "from_assessment": "yes",
+        "item_id": "clear_next_step_proposed",
+        "to_assessment": "yes"
+      }
+    ],
+    "version": 2
+  },
+  "final_output": {
+    "assessments": [
+      {
+        "assessment": "not_assessable",
+        "cited_event_ids": [],
+        "item_id": "intro_clear_and_purposeful",
+        "original_assessment": "not_assessable",
+        "rationale": "The timeline contains no intro event showing the rep's name, company, or stated reason for the call.",
+        "rubric_anchor": "Did the rep introduce themselves with name, company, AND a reason for the call? Cite the intro turn."
+      },
+      {
+        "assessment": "no",
+        "cited_event_ids": [
+          "fp13_q1",
+          "fp13_q2"
+        ],
+        "critic_cited_event_ids": [
+          "fp13_q2"
+        ],
+        "critic_counter_evidence": "fp13_q2 ('Wer wäre bei Ihnen der richtige Ansprechpartner für so ein Tool?') is a stakeholder-mapping/qualifying question, not an open discovery question probing pain, goal, or current state — meaning the call contains only one genuine open discovery question (fp13_q1), which is insufficient to meet the rubric's threshold of 2 distinct open-ended questions even at partial credit.",
+        "item_id": "asked_2_plus_open_questions",
+        "original_assessment": "partial",
+        "pre_critic_assessment": "partial",
+        "rationale": "Two questions are present, but fp13_q2 ('Wer wäre der richtige Ansprechpartner?') is a qualifying/closed-style question rather than a true open discovery question, so the pair only partially meets the standard of 2 distinct open-ended discovery questions.",
+        "rubric_anchor": "Did the rep ask at least 2 distinct OPEN-ended questions to the prospect? Cite each question event."
+      },
+      {
+        "assessment": "yes",
+        "cited_event_ids": [
+          "fp13_pp1"
+        ],
+        "item_id": "pain_or_goal_surfaced",
+        "original_assessment": "yes",
+        "rationale": "The prospect explicitly articulated a pain: ramp time for new reps averaging 4 months, which is too long.",
+        "rubric_anchor": "Was at least one prospect pain, goal, or current-state problem captured? Cite the pain_point or goal event."
+      },
+      {
+        "assessment": "no",
+        "cited_event_ids": [],
+        "item_id": "paraphrased_or_summarised",
+        "original_assessment": "no",
+        "rationale": "After the prospect stated the ramp-time pain (fp13_pp1), the rep moved directly to a product claim (fp13_c1) with no paraphrase or summary of the prospect's answer.",
+        "rubric_anchor": "Did the rep paraphrase or summarise back a prospect answer at least once to confirm understanding? Cite the rep turn."
+      },
+      {
+        "assessment": "no",
+        "cited_event_ids": [
+          "fp13_pp1",
+          "fp13_obj1"
+        ],
+        "critic_cited_event_ids": [
+          "fp13_pp1",
+          "fp13_c1",
+          "fp13_obj1"
+        ],
+        "critic_counter_evidence": "The timeline shows only two prospect turns (fp13_pp1 and fp13_obj1) across a ~14-minute call, with the rep immediately pivoting to a product claim (fp13_c1) at 245s after the first prospect answer at 130s — the prospect's contribution is minimal and the rep's rapid pivot to selling suggests the balance is not reasonable for a discovery call.",
+        "item_id": "talk_listen_balance_reasonable",
+        "original_assessment": "partial",
+        "pre_critic_assessment": "partial",
+        "rationale": "The prospect contributed at least two substantive turns (a pain point and an objection), but the timeline is sparse and shows the rep pivoting quickly to a claim after the first prospect answer, suggesting limited listening depth.",
+        "rubric_anchor": "Did the prospect contribute substantive turns (beyond yes/no), and did the rep avoid monologuing? Use the timeline question/answer pairs as evidence; if the prospect never gave a substantive answer, mark 'no'."
+      },
+      {
+        "assessment": "no",
+        "cited_event_ids": [
+          "fp13_obj1",
+          "fp13_co1"
+        ],
+        "critic_cited_event_ids": [
+          "fp13_obj1",
+          "fp13_co1"
+        ],
+        "critic_counter_evidence": "The rep's response at fp13_co1 opens with the single word 'Verstanden' and immediately moves to rescheduling ('Q4 ist realistischer. Dann lass uns schon jetzt einen Termin blocken…'), with no verbal validation of the budget concern, no empathy statement, and no exploratory follow-up — a one-word pivot does not constitute acknowledging or validating the objection before answering it.",
+        "item_id": "objection_acknowledged_before_answered",
+        "original_assessment": "partial",
+        "pre_critic_assessment": "partial",
+        "rationale": "The rep opens with 'Verstanden' which is a brief acknowledgment, but immediately pivots to scheduling without explicitly validating the budget concern or exploring it further.",
+        "rubric_anchor": "When the prospect raised an objection or pushback, did the rep verbally acknowledge or validate it BEFORE moving to a response? Cite the objection event(s) from the timeline."
+      },
+      {
+        "assessment": "yes",
+        "cited_event_ids": [
+          "fp13_co1"
+        ],
+        "item_id": "clear_next_step_proposed",
+        "original_assessment": "yes",
+        "rationale": "The rep proposed a specific date and time (8. Oktober 10 Uhr) and committed to sending a calendar invite the same day.",
+        "rubric_anchor": "Did the rep propose a specific, concrete next step (named action + owner OR date) before the call ended? Cite the relevant commitment event(s)."
+      }
+    ],
+    "call_type": "discovery",
+    "critic_clamped_dimensions": [],
+    "items": [
+      {
+        "description": "Did the rep introduce themselves with name, company, AND a reason for the call? Cite the intro turn.",
+        "dimension": "overall",
+        "id": "intro_clear_and_purposeful",
+        "weight": 1.0
+      },
+      {
+        "description": "Did the rep ask at least 2 distinct OPEN-ended questions to the prospect? Cite each question event.",
+        "dimension": "discovery",
+        "id": "asked_2_plus_open_questions",
+        "weight": 2.0
+      },
+      {
+        "description": "Was at least one prospect pain, goal, or current-state problem captured? Cite the pain_point or goal event.",
+        "dimension": "discovery",
+        "id": "pain_or_goal_surfaced",
+        "weight": 2.0
+      },
+      {
+        "description": "Did the rep paraphrase or summarise back a prospect answer at least once to confirm understanding? Cite the rep turn.",
+        "dimension": "discovery",
+        "id": "paraphrased_or_summarised",
+        "weight": 1.0
+      },
+      {
+        "description": "Did the prospect contribute substantive turns (beyond yes/no), and did the rep avoid monologuing? Use the timeline question/answer pairs as evidence; if the prospect never gave a substantive answer, mark 'no'.",
+        "dimension": "overall",
+        "id": "talk_listen_balance_reasonable",
+        "weight": 1.0
+      },
+      {
+        "description": "When the prospect raised an objection or pushback, did the rep verbally acknowledge or validate it BEFORE moving to a response? Cite the objection event(s) from the timeline.",
+        "dimension": "objection_handling",
+        "id": "objection_acknowledged_before_answered",
+        "weight": 2.0
+      },
+      {
+        "description": "Did the rep propose a specific, concrete next step (named action + owner OR date) before the call ended? Cite the relevant commitment event(s).",
+        "dimension": "overall",
+        "id": "clear_next_step_proposed",
+        "weight": 2.0
+      }
+    ],
+    "pack_name": "Generic discovery",
+    "pack_version": 1,
+    "scores": {
+      "bant_coverage": null,
+      "demo_engagement": null,
+      "discovery": 40,
+      "objection_handling": 0,
+      "overall": 40
+    },
+    "template_id": "generic_discovery",
+    "version": 3
+  },
+  "kind": "strong",
+  "ledger": {
+    "call_type": "discovery",
+    "entries": [
+      {
+        "critic": null,
+        "dimension": "overall",
+        "final_assessment": "not_assessable",
+        "item_id": "intro_clear_and_purposeful",
+        "points_earned": null,
+        "points_possible": null,
+        "rater": {
+          "assessment": "not_assessable",
+          "cited_event_ids": [],
+          "mechanical_intervention": null,
+          "original_assessment": "not_assessable",
+          "rationale": "The timeline contains no intro event showing the rep's name, company, or stated reason for the call."
+        },
+        "rubric_anchor": "Did the rep introduce themselves with name, company, AND a reason for the call? Cite the intro turn.",
+        "scored": false,
+        "weight": 1.0
+      },
+      {
+        "critic": {
+          "cited_event_ids": [
+            "fp13_q2"
+          ],
+          "counter_evidence": "fp13_q2 ('Wer wäre bei Ihnen der richtige Ansprechpartner für so ein Tool?') is a stakeholder-mapping/qualifying question, not an open discovery question probing pain, goal, or current state — meaning the call contains only one genuine open discovery question (fp13_q1), which is insufficient to meet the rubric's threshold of 2 distinct open-ended questions even at partial credit.",
+          "from_assessment": "partial",
+          "to_assessment": "no",
+          "verdict": "downgrade_to_no"
+        },
+        "dimension": "discovery",
+        "final_assessment": "no",
+        "item_id": "asked_2_plus_open_questions",
+        "points_earned": 0.0,
+        "points_possible": 2.0,
+        "rater": {
+          "assessment": "partial",
+          "cited_event_ids": [
+            "fp13_q1",
+            "fp13_q2"
+          ],
+          "mechanical_intervention": null,
+          "original_assessment": "partial",
+          "rationale": "Two questions are present, but fp13_q2 ('Wer wäre der richtige Ansprechpartner?') is a qualifying/closed-style question rather than a true open discovery question, so the pair only partially meets the standard of 2 distinct open-ended discovery questions."
+        },
+        "rubric_anchor": "Did the rep ask at least 2 distinct OPEN-ended questions to the prospect? Cite each question event.",
+        "scored": true,
+        "weight": 2.0
+      },
+      {
+        "critic": {
+          "cited_event_ids": [
+            "fp13_pp1"
+          ],
+          "counter_evidence": "fp13_pp1 unambiguously records the prospect stating a concrete, quantified pain ('Ramp-Zeit… 4 Monate im Schnitt'), making the yes assessment fully defensible.",
+          "from_assessment": "yes",
+          "to_assessment": "yes",
+          "verdict": "confirm"
+        },
+        "dimension": "discovery",
+        "final_assessment": "yes",
+        "item_id": "pain_or_goal_surfaced",
+        "points_earned": 2.0,
+        "points_possible": 2.0,
+        "rater": {
+          "assessment": "yes",
+          "cited_event_ids": [
+            "fp13_pp1"
+          ],
+          "mechanical_intervention": null,
+          "original_assessment": "yes",
+          "rationale": "The prospect explicitly articulated a pain: ramp time for new reps averaging 4 months, which is too long."
+        },
+        "rubric_anchor": "Was at least one prospect pain, goal, or current-state problem captured? Cite the pain_point or goal event.",
+        "scored": true,
+        "weight": 2.0
+      },
+      {
+        "critic": null,
+        "dimension": "discovery",
+        "final_assessment": "no",
+        "item_id": "paraphrased_or_summarised",
+        "points_earned": 0.0,
+        "points_possible": 1.0,
+        "rater": {
+          "assessment": "no",
+          "cited_event_ids": [],
+          "mechanical_intervention": null,
+          "original_assessment": "no",
+          "rationale": "After the prospect stated the ramp-time pain (fp13_pp1), the rep moved directly to a product claim (fp13_c1) with no paraphrase or summary of the prospect's answer."
+        },
+        "rubric_anchor": "Did the rep paraphrase or summarise back a prospect answer at least once to confirm understanding? Cite the rep turn.",
+        "scored": true,
+        "weight": 1.0
+      },
+      {
+        "critic": {
+          "cited_event_ids": [
+            "fp13_pp1",
+            "fp13_c1",
+            "fp13_obj1"
+          ],
+          "counter_evidence": "The timeline shows only two prospect turns (fp13_pp1 and fp13_obj1) across a ~14-minute call, with the rep immediately pivoting to a product claim (fp13_c1) at 245s after the first prospect answer at 130s — the prospect's contribution is minimal and the rep's rapid pivot to selling suggests the balance is not reasonable for a discovery call.",
+          "from_assessment": "partial",
+          "to_assessment": "no",
+          "verdict": "downgrade_to_no"
+        },
+        "dimension": "overall",
+        "final_assessment": "no",
+        "item_id": "talk_listen_balance_reasonable",
+        "points_earned": 0.0,
+        "points_possible": 1.0,
+        "rater": {
+          "assessment": "partial",
+          "cited_event_ids": [
+            "fp13_pp1",
+            "fp13_obj1"
+          ],
+          "mechanical_intervention": null,
+          "original_assessment": "partial",
+          "rationale": "The prospect contributed at least two substantive turns (a pain point and an objection), but the timeline is sparse and shows the rep pivoting quickly to a claim after the first prospect answer, suggesting limited listening depth."
+        },
+        "rubric_anchor": "Did the prospect contribute substantive turns (beyond yes/no), and did the rep avoid monologuing? Use the timeline question/answer pairs as evidence; if the prospect never gave a substantive answer, mark 'no'.",
+        "scored": true,
+        "weight": 1.0
+      },
+      {
+        "critic": {
+          "cited_event_ids": [
+            "fp13_obj1",
+            "fp13_co1"
+          ],
+          "counter_evidence": "The rep's response at fp13_co1 opens with the single word 'Verstanden' and immediately moves to rescheduling ('Q4 ist realistischer. Dann lass uns schon jetzt einen Termin blocken…'), with no verbal validation of the budget concern, no empathy statement, and no exploratory follow-up — a one-word pivot does not constitute acknowledging or validating the objection before answering it.",
+          "from_assessment": "partial",
+          "to_assessment": "no",
+          "verdict": "downgrade_to_no"
+        },
+        "dimension": "objection_handling",
+        "final_assessment": "no",
+        "item_id": "objection_acknowledged_before_answered",
+        "points_earned": 0.0,
+        "points_possible": 2.0,
+        "rater": {
+          "assessment": "partial",
+          "cited_event_ids": [
+            "fp13_obj1",
+            "fp13_co1"
+          ],
+          "mechanical_intervention": null,
+          "original_assessment": "partial",
+          "rationale": "The rep opens with 'Verstanden' which is a brief acknowledgment, but immediately pivots to scheduling without explicitly validating the budget concern or exploring it further."
+        },
+        "rubric_anchor": "When the prospect raised an objection or pushback, did the rep verbally acknowledge or validate it BEFORE moving to a response? Cite the objection event(s) from the timeline.",
+        "scored": true,
+        "weight": 2.0
+      },
+      {
+        "critic": {
+          "cited_event_ids": [
+            "fp13_co1"
+          ],
+          "counter_evidence": "fp13_co1 contains a named action (calendar invite), a specific date and time (8. Oktober 10 Uhr), and a committed owner (rep sends today), satisfying all elements of a concrete next step.",
+          "from_assessment": "yes",
+          "to_assessment": "yes",
+          "verdict": "confirm"
+        },
+        "dimension": "overall",
+        "final_assessment": "yes",
+        "item_id": "clear_next_step_proposed",
+        "points_earned": 2.0,
+        "points_possible": 2.0,
+        "rater": {
+          "assessment": "yes",
+          "cited_event_ids": [
+            "fp13_co1"
+          ],
+          "mechanical_intervention": null,
+          "original_assessment": "yes",
+          "rationale": "The rep proposed a specific date and time (8. Oktober 10 Uhr) and committed to sending a calendar invite the same day."
+        },
+        "rubric_anchor": "Did the rep propose a specific, concrete next step (named action + owner OR date) before the call ended? Cite the relevant commitment event(s).",
+        "scored": true,
+        "weight": 2.0
+      }
+    ],
+    "scores": {
+      "clamped_dimensions": [],
+      "final": {
+        "bant_coverage": null,
+        "demo_engagement": null,
+        "discovery": 40,
+        "objection_handling": 0,
+        "overall": 40
+      },
+      "pre_critic": {
+        "bant_coverage": null,
+        "demo_engagement": null,
+        "discovery": 60,
+        "objection_handling": 50,
+        "overall": 65
+      }
+    },
+    "telemetry": {
+      "critic": {
+        "clamped_dimensions": [],
+        "downgrade_count": 3,
+        "downgrade_rate": 0.6,
+        "downgrades_by_verdict": {
+          "downgrade_to_no": 3,
+          "downgrade_to_partial": 0,
+          "void_not_assessable": 0
+        },
+        "items_reviewed": 5,
+        "overall_delta": -25,
+        "score_after": {
+          "bant_coverage": null,
+          "demo_engagement": null,
+          "discovery": 40,
+          "objection_handling": 0,
+          "overall": 40
+        },
+        "score_before": {
+          "bant_coverage": null,
+          "demo_engagement": null,
+          "discovery": 60,
+          "objection_handling": 50,
+          "overall": 65
+        }
+      },
+      "items_total": 7,
+      "na_count": 0,
+      "not_assessable_count": 1,
+      "rater_mechanical_interventions": 0,
+      "scored_items": 6
+    },
+    "template_id": "generic_discovery",
+    "version": 1
+  },
+  "pair_id": "CP_10",
+  "rater_output": {
+    "assessments": [
+      {
+        "assessment": "not_assessable",
+        "cited_event_ids": [],
+        "item_id": "intro_clear_and_purposeful",
+        "original_assessment": "not_assessable",
+        "rationale": "The timeline contains no intro event showing the rep's name, company, or stated reason for the call.",
+        "rubric_anchor": "Did the rep introduce themselves with name, company, AND a reason for the call? Cite the intro turn."
+      },
+      {
+        "assessment": "partial",
+        "cited_event_ids": [
+          "fp13_q1",
+          "fp13_q2"
+        ],
+        "item_id": "asked_2_plus_open_questions",
+        "original_assessment": "partial",
+        "rationale": "Two questions are present, but fp13_q2 ('Wer wäre der richtige Ansprechpartner?') is a qualifying/closed-style question rather than a true open discovery question, so the pair only partially meets the standard of 2 distinct open-ended discovery questions.",
+        "rubric_anchor": "Did the rep ask at least 2 distinct OPEN-ended questions to the prospect? Cite each question event."
+      },
+      {
+        "assessment": "yes",
+        "cited_event_ids": [
+          "fp13_pp1"
+        ],
+        "item_id": "pain_or_goal_surfaced",
+        "original_assessment": "yes",
+        "rationale": "The prospect explicitly articulated a pain: ramp time for new reps averaging 4 months, which is too long.",
+        "rubric_anchor": "Was at least one prospect pain, goal, or current-state problem captured? Cite the pain_point or goal event."
+      },
+      {
+        "assessment": "no",
+        "cited_event_ids": [],
+        "item_id": "paraphrased_or_summarised",
+        "original_assessment": "no",
+        "rationale": "After the prospect stated the ramp-time pain (fp13_pp1), the rep moved directly to a product claim (fp13_c1) with no paraphrase or summary of the prospect's answer.",
+        "rubric_anchor": "Did the rep paraphrase or summarise back a prospect answer at least once to confirm understanding? Cite the rep turn."
+      },
+      {
+        "assessment": "partial",
+        "cited_event_ids": [
+          "fp13_pp1",
+          "fp13_obj1"
+        ],
+        "item_id": "talk_listen_balance_reasonable",
+        "original_assessment": "partial",
+        "rationale": "The prospect contributed at least two substantive turns (a pain point and an objection), but the timeline is sparse and shows the rep pivoting quickly to a claim after the first prospect answer, suggesting limited listening depth.",
+        "rubric_anchor": "Did the prospect contribute substantive turns (beyond yes/no), and did the rep avoid monologuing? Use the timeline question/answer pairs as evidence; if the prospect never gave a substantive answer, mark 'no'."
+      },
+      {
+        "assessment": "partial",
+        "cited_event_ids": [
+          "fp13_obj1",
+          "fp13_co1"
+        ],
+        "item_id": "objection_acknowledged_before_answered",
+        "original_assessment": "partial",
+        "rationale": "The rep opens with 'Verstanden' which is a brief acknowledgment, but immediately pivots to scheduling without explicitly validating the budget concern or exploring it further.",
+        "rubric_anchor": "When the prospect raised an objection or pushback, did the rep verbally acknowledge or validate it BEFORE moving to a response? Cite the objection event(s) from the timeline."
+      },
+      {
+        "assessment": "yes",
+        "cited_event_ids": [
+          "fp13_co1"
+        ],
+        "item_id": "clear_next_step_proposed",
+        "original_assessment": "yes",
+        "rationale": "The rep proposed a specific date and time (8. Oktober 10 Uhr) and committed to sending a calendar invite the same day.",
+        "rubric_anchor": "Did the rep propose a specific, concrete next step (named action + owner OR date) before the call ended? Cite the relevant commitment event(s)."
+      }
+    ],
+    "call_type": "discovery",
+    "items": [
+      {
+        "description": "Did the rep introduce themselves with name, company, AND a reason for the call? Cite the intro turn.",
+        "dimension": "overall",
+        "id": "intro_clear_and_purposeful",
+        "weight": 1.0
+      },
+      {
+        "description": "Did the rep ask at least 2 distinct OPEN-ended questions to the prospect? Cite each question event.",
+        "dimension": "discovery",
+        "id": "asked_2_plus_open_questions",
+        "weight": 2.0
+      },
+      {
+        "description": "Was at least one prospect pain, goal, or current-state problem captured? Cite the pain_point or goal event.",
+        "dimension": "discovery",
+        "id": "pain_or_goal_surfaced",
+        "weight": 2.0
+      },
+      {
+        "description": "Did the rep paraphrase or summarise back a prospect answer at least once to confirm understanding? Cite the rep turn.",
+        "dimension": "discovery",
+        "id": "paraphrased_or_summarised",
+        "weight": 1.0
+      },
+      {
+        "description": "Did the prospect contribute substantive turns (beyond yes/no), and did the rep avoid monologuing? Use the timeline question/answer pairs as evidence; if the prospect never gave a substantive answer, mark 'no'.",
+        "dimension": "overall",
+        "id": "talk_listen_balance_reasonable",
+        "weight": 1.0
+      },
+      {
+        "description": "When the prospect raised an objection or pushback, did the rep verbally acknowledge or validate it BEFORE moving to a response? Cite the objection event(s) from the timeline.",
+        "dimension": "objection_handling",
+        "id": "objection_acknowledged_before_answered",
+        "weight": 2.0
+      },
+      {
+        "description": "Did the rep propose a specific, concrete next step (named action + owner OR date) before the call ended? Cite the relevant commitment event(s).",
+        "dimension": "overall",
+        "id": "clear_next_step_proposed",
+        "weight": 2.0
+      }
+    ],
+    "pack_name": "Generic discovery",
+    "pack_version": 1,
+    "scores": {
+      "bant_coverage": null,
+      "demo_engagement": null,
+      "discovery": 60,
+      "objection_handling": 50,
+      "overall": 65
+    },
+    "template_id": "generic_discovery",
+    "version": 3
+  },
+  "record_id": "CP_10_strong",
+  "record_version": 1,
+  "template_id": "generic_discovery"
+}

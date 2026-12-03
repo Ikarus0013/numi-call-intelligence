@@ -1,0 +1,107 @@
+{
+  "_note": "NUM-1101 onboarding hero: the canonical 'Sample meeting' pre-loaded into every new meeting-assistant workspace. REAL output, not mock: a clean scripted NL project meeting run through the production pipeline on staging (Whisper -> neutral speakers -> sovereign EU LLM). Regenerate by uploading a clean clip and copying GET /meetings/{id}. See services/meeting_sample.py.",
+  "title": "Sample: wekelijkse projectstand (NL)",
+  "language": "nl",
+  "language_confidence": null,
+  "duration_seconds": 60,
+  "segments": [
+    {
+      "end": 5.28,
+      "text": "Zullen we de wekelijkse projectstand doornemen, Bram, hoe staat het met de nieuwe onboarding?",
+      "start": 0.0,
+      "speaker": "Speaker 1",
+      "asr_confidence": 0.9033
+    },
+    {
+      "end": 11.78,
+      "text": "De onboarding is bijna klaar, het welkomstscherm werkt, en de checklist toont nu de echte voortgang van de gebruiker.",
+      "start": 5.7,
+      "speaker": "Speaker 1",
+      "asr_confidence": 0.9033
+    },
+    {
+      "end": 19.44,
+      "text": "Mooi, ik heb feedback gekregen van Zaandata. Ze willen graag de samenvatting en de actiepunten meteen kunnen zien na het uploaden.",
+      "start": 12.28,
+      "speaker": "Speaker 1",
+      "asr_confidence": 0.9033
+    },
+    {
+      "end": 27.2,
+      "text": "Dat kan, ik zorg ervoor dat elke nieuwe werkruimte een voorbeeldvergadering krijgt, zodat mensen de waarde zien voordat ze zelf iets uploaden.",
+      "start": 19.5,
+      "speaker": "Speaker 1",
+      "asr_confidence": 0.9033
+    },
+    {
+      "end": 33.52,
+      "text": "Goed idee, dan besluiten we om de voorbeeldvergadering standaard aan te zetten voor alle nieuwe gebruikers.",
+      "start": 27.2,
+      "speaker": "Speaker 1",
+      "asr_confidence": 0.9323
+    },
+    {
+      "end": 38.12,
+      "text": "Akkoord, ik lever het deze week op en zet het klaar op de testomgeving voor Ron.",
+      "start": 34.02,
+      "speaker": "Speaker 1",
+      "asr_confidence": 0.9323
+    },
+    {
+      "end": 44.64,
+      "text": "Perfect, ik stuur vandaag de release notitie naar Ruben bij Zaandata en plan een demo voor volgende week.",
+      "start": 38.62,
+      "speaker": "Speaker 1",
+      "asr_confidence": 0.9323
+    },
+    {
+      "end": 50.92,
+      "text": "Top, dan pak ik daarna de Duitse en Engelse vertalingen op, zodat de teksten in alle drie de talen kloppen.",
+      "start": 44.76,
+      "speaker": "Speaker 1",
+      "asr_confidence": 0.9323
+    },
+    {
+      "end": 57.9,
+      "text": "Helder, samengevat, jij levert de voorbeeldvergadering en de vertalingen, ik regel de demo met Zaandata.",
+      "start": 50.92,
+      "speaker": "Speaker 1",
+      "asr_confidence": 0.9213
+    },
+    {
+      "end": 59.02,
+      "text": "Bedankt allemaal.",
+      "start": 58.28,
+      "speaker": "Speaker 1",
+      "asr_confidence": 0.9213
+    }
+  ],
+  "summary": {
+    "summary": "De meeting besprak de voortgang van de nieuwe onboarding en besloot om een voorbeeldvergadering standaard te zetten voor alle nieuwe gebruikers. Bram zal de voorbeeldvergadering leveren en de vertalingen opnemen, terwijl Speaker 1 de demo met Zaandata zal regelen.",
+    "decisions": [
+      {
+        "text": "We besluiten om de voorbeeldvergadering standaard aan te zetten voor alle nieuwe gebruikers.",
+        "verbatim_quote": "Goed idee, dan besluiten we om de voorbeeldvergadering standaard aan te zetten voor alle nieuwe gebruikers."
+      }
+    ],
+    "key_topics": [],
+    "action_items": [
+      {
+        "text": "Ik zorg ervoor dat elke nieuwe werkruimte een voorbeeldvergadering krijgt, zodat mensen de waarde zien voordat ze zelf iets uploaden.",
+        "verbatim_quote": "ik zorg ervoor dat elke nieuwe werkruimte een voorbeeldvergadering krijgt, zodat mensen de waarde zien voordat ze zelf iets uploaden."
+      },
+      {
+        "text": "Ik lever het deze week op en zet het klaar op de testomgeving voor Ron.",
+        "verbatim_quote": "ik lever het deze week op en zet het klaar op de testomgeving voor Ron."
+      },
+      {
+        "text": "Ik stuur vandaag de release notitie naar Ruben bij Zaandata en plan een demo voor volgende week.",
+        "verbatim_quote": "ik stuur vandaag de release notitie naar Ruben bij Zaandata en plan een demo voor volgende week."
+      }
+    ],
+    "dropped_ungrounded": {
+      "decisions": 0,
+      "action_items": 1
+    }
+  }
+}

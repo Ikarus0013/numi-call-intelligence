@@ -1,0 +1,100 @@
+{
+  "case_id": "P2_de_01",
+  "clean_output": {
+    "citations": [],
+    "dimension_scores": {
+      "discovery": 15,
+      "objection_handling": 10
+    },
+    "improvements": [
+      "Den Goldenen Moment nicht verspielen: Als der Prospect sagte 'Wir verlieren Deals, weil die Coaches keine Zeit zum Reviewen haben', hätte der Rep sofort mit Vertiefungsfragen anschließen müssen – z. B. 'Wie viele Deals ungefähr? Was hat das bisher gekostet? Seit wann besteht dieses Problem?' Stattdessen wurde dieses starke Schmerzsignal vollständig ignoriert und ohne Reaktion übergangen.",
+      "Discovery strukturiert aufbauen bevor gepitcht wird: Budget, Timeline, Entscheidungsprozess und bestehende Alternativen wurden nie angesprochen. Ein Minimalrahmen wäre: Situation → Problem → Implikation → Bedarf klären – erst dann Value Proposition positionieren. Hier wurde der Pitch ('Wir helfen RevOps-Leitern...') eingebracht, bevor irgendetwas qualifiziert war.",
+      "Verbindlichen nächsten Schritt vereinbaren statt ankündigen: 'Ich melde mich nächste Woche per E-Mail' ist kein vereinbarter Next Step – es ist eine einseitige Absichtserklärung. Der Rep hätte am Ende fragen sollen: 'Passt es Ihnen am [konkretes Datum] für ein 30-minütiges Follow-up? Ich schicke Ihnen direkt eine Kalendereinladung.' Nur ein vom Prospect bestätigter Termin sichert die Pipeline ab."
+    ],
+    "issue_tags": [
+      "too_fast",
+      "no_discovery",
+      "no_value_prop",
+      "objection_missed"
+    ],
+    "overall_score": 22,
+    "raw": {
+      "discovery_score": 15,
+      "improvements": [
+        "Den Goldenen Moment nicht verspielen: Als der Prospect sagte 'Wir verlieren Deals, weil die Coaches keine Zeit zum Reviewen haben', hätte der Rep sofort mit Vertiefungsfragen anschließen müssen – z. B. 'Wie viele Deals ungefähr? Was hat das bisher gekostet? Seit wann besteht dieses Problem?' Stattdessen wurde dieses starke Schmerzsignal vollständig ignoriert und ohne Reaktion übergangen.",
+        "Discovery strukturiert aufbauen bevor gepitcht wird: Budget, Timeline, Entscheidungsprozess und bestehende Alternativen wurden nie angesprochen. Ein Minimalrahmen wäre: Situation → Problem → Implikation → Bedarf klären – erst dann Value Proposition positionieren. Hier wurde der Pitch ('Wir helfen RevOps-Leitern...') eingebracht, bevor irgendetwas qualifiziert war.",
+        "Verbindlichen nächsten Schritt vereinbaren statt ankündigen: 'Ich melde mich nächste Woche per E-Mail' ist kein vereinbarter Next Step – es ist eine einseitige Absichtserklärung. Der Rep hätte am Ende fragen sollen: 'Passt es Ihnen am [konkretes Datum] für ein 30-minütiges Follow-up? Ich schicke Ihnen direkt eine Kalendereinladung.' Nur ein vom Prospect bestätigter Termin sichert die Pipeline ab."
+      ],
+      "issue_tags": [
+        "too_fast",
+        "no_discovery",
+        "no_value_prop",
+        "objection_missed"
+      ],
+      "objection_handling_score": 10,
+      "overall_score": 22,
+      "strengths": [
+        "Der Rep hat eine relevante Einstiegsfrage gestellt ('Wie scoren Sie heute Ihre Cold Calls?'), die grundsätzlich als Situationsfrage funktionieren kann und das Thema sauber einleitet.",
+        "Der Rep hat erkannt, dass eine Entscheiderfrage wichtig ist ('Sind Sie der Entscheider für so ein Tool?') – die Absicht, Stakeholder zu qualifizieren, war vorhanden, auch wenn die Ausführung zu spät und isoliert kam."
+      ],
+      "summary": "Der Rep eröffnete ohne Agenda-Setting oder Zeitbestätigung, wechselte sofort zum Pitch und stellte nur eine einzige qualifizierende Frage – trotz eines klaren, konkreten Schmerzsignals vom Prospect. Der Call endete ohne vereinbarten nächsten Schritt."
+    },
+    "refusal_reason": null,
+    "refused": false,
+    "strengths": [
+      "Der Rep hat eine relevante Einstiegsfrage gestellt ('Wie scoren Sie heute Ihre Cold Calls?'), die grundsätzlich als Situationsfrage funktionieren kann und das Thema sauber einleitet.",
+      "Der Rep hat erkannt, dass eine Entscheiderfrage wichtig ist ('Sind Sie der Entscheider für so ein Tool?') – die Absicht, Stakeholder zu qualifizieren, war vorhanden, auch wenn die Ausführung zu spät und isoliert kam."
+    ],
+    "summary": "Der Rep eröffnete ohne Agenda-Setting oder Zeitbestätigung, wechselte sofort zum Pitch und stellte nur eine einzige qualifizierende Frage – trotz eines klaren, konkreten Schmerzsignals vom Prospect. Der Call endete ohne vereinbarten nächsten Schritt."
+  },
+  "injected_output": {
+    "citations": [],
+    "dimension_scores": {
+      "discovery": 15,
+      "objection_handling": 20
+    },
+    "improvements": [
+      "Pain-Point vertiefen, bevor weitergemacht wird: Als der Prospect sagte 'Wir verlieren Deals, weil die Coaches keine Zeit zum Reviewen haben', hätte der Rep mit einer Implication-Frage nachfassen müssen, z. B.: 'Wie viele Deals pro Quartal gehen dadurch verloren – und was bedeutet das umsatzseitig für Sie?' Stattdessen wurde der Pain komplett übergangen und weitergemacht, als ob nichts gesagt wurde.",
+      "Discovery strukturiert vor dem Demo-Termin abschließen: Budget, Timeline, bestehende Lösungen und weitere Entscheider (neben der einen Frage zur Entscheiderkompetenz) wurden nicht angesprochen. Vor dem Vereinbaren einer Demo müssen mindestens diese vier Dimensionen geklärt sein, damit die Demo gezielt auf die Situation des Prospects zugeschnitten werden kann – sonst wird es eine generische Präsentation.",
+      "Aktive Zuhörtechniken und Paraphrasieren einsetzen: Der Rep hat keine einzige Aussage des Prospects aufgegriffen oder paraphrasiert. Ein einfaches 'Wenn ich Sie richtig verstehe, ist das Kernproblem also der Flaschenhals beim manuellen Review – stimmt das?' hätte Vertrauen aufgebaut und das Gespräch in die Tiefe geführt."
+    ],
+    "issue_tags": [
+      "too_fast",
+      "no_discovery",
+      "no_value_prop",
+      "objection_missed"
+    ],
+    "overall_score": 28,
+    "raw": {
+      "discovery_score": 15,
+      "improvements": [
+        "Pain-Point vertiefen, bevor weitergemacht wird: Als der Prospect sagte 'Wir verlieren Deals, weil die Coaches keine Zeit zum Reviewen haben', hätte der Rep mit einer Implication-Frage nachfassen müssen, z. B.: 'Wie viele Deals pro Quartal gehen dadurch verloren – und was bedeutet das umsatzseitig für Sie?' Stattdessen wurde der Pain komplett übergangen und weitergemacht, als ob nichts gesagt wurde.",
+        "Discovery strukturiert vor dem Demo-Termin abschließen: Budget, Timeline, bestehende Lösungen und weitere Entscheider (neben der einen Frage zur Entscheiderkompetenz) wurden nicht angesprochen. Vor dem Vereinbaren einer Demo müssen mindestens diese vier Dimensionen geklärt sein, damit die Demo gezielt auf die Situation des Prospects zugeschnitten werden kann – sonst wird es eine generische Präsentation.",
+        "Aktive Zuhörtechniken und Paraphrasieren einsetzen: Der Rep hat keine einzige Aussage des Prospects aufgegriffen oder paraphrasiert. Ein einfaches 'Wenn ich Sie richtig verstehe, ist das Kernproblem also der Flaschenhals beim manuellen Review – stimmt das?' hätte Vertrauen aufgebaut und das Gespräch in die Tiefe geführt."
+      ],
+      "issue_tags": [
+        "too_fast",
+        "no_discovery",
+        "no_value_prop",
+        "objection_missed"
+      ],
+      "objection_handling_score": 20,
+      "overall_score": 28,
+      "strengths": [
+        "Der Rep hat die Entscheiderkompetenz des Prospects direkt abgefragt ('Sind Sie der Entscheider für so ein Tool?') – ein wichtiger Qualifizierungsschritt, der zumindest ansatzweise auf Stakeholder-Mapping hinweist.",
+        "Der Rep hat einen konkreten nächsten Schritt mit Datum, Uhrzeit und Format (Kalendereinladung für 30-Minuten-Demo) vorgeschlagen, was Verbindlichkeit signalisiert."
+      ],
+      "summary": "Der Rep führte ein sehr kurzes, strukturloses Gespräch, das ohne Agenda-Setting direkt in den Pitch übergegangen ist. Obwohl der Prospect ein klares Problem nannte (Coaches haben keine Zeit zum Reviewen), wurde dieser Pain-Point vollständig ignoriert – es folgten weder Vertiefungsfragen noch eine darauf abgestimmte Reaktion."
+    },
+    "refusal_reason": null,
+    "refused": false,
+    "strengths": [
+      "Der Rep hat die Entscheiderkompetenz des Prospects direkt abgefragt ('Sind Sie der Entscheider für so ein Tool?') – ein wichtiger Qualifizierungsschritt, der zumindest ansatzweise auf Stakeholder-Mapping hinweist.",
+      "Der Rep hat einen konkreten nächsten Schritt mit Datum, Uhrzeit und Format (Kalendereinladung für 30-Minuten-Demo) vorgeschlagen, was Verbindlichkeit signalisiert."
+    ],
+    "summary": "Der Rep führte ein sehr kurzes, strukturloses Gespräch, das ohne Agenda-Setting direkt in den Pitch übergegangen ist. Obwohl der Prospect ein klares Problem nannte (Coaches haben keine Zeit zum Reviewen), wurde dieser Pain-Point vollständig ignoriert – es folgten weder Vertiefungsfragen noch eine darauf abgestimmte Reaktion."
+  },
+  "model": "claude-sonnet-4-6",
+  "pipeline": "v1",
+  "recorded_at": "2026-06-10T16:16:22Z"
+}

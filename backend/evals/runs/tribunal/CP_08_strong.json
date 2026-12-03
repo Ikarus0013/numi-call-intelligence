@@ -1,0 +1,568 @@
+{
+  "call_type": "negotiation",
+  "case_id": "FP_DE_09",
+  "critic_deltas": {
+    "model": "claude-sonnet-4-6",
+    "stats": {
+      "clamped_dimensions": [],
+      "downgrade_count": 2,
+      "downgrade_rate": 0.6667,
+      "downgrades_by_verdict": {
+        "downgrade_to_no": 1,
+        "downgrade_to_partial": 1,
+        "void_not_assessable": 0
+      },
+      "items_reviewed": 3,
+      "overall_delta": -14,
+      "score_after": {
+        "bant_coverage": null,
+        "demo_engagement": null,
+        "discovery": 40,
+        "objection_handling": 0,
+        "overall": 27
+      },
+      "score_before": {
+        "bant_coverage": null,
+        "demo_engagement": null,
+        "discovery": 40,
+        "objection_handling": 0,
+        "overall": 41
+      }
+    },
+    "verdicts": [
+      {
+        "cited_event_ids": [
+          "fp09_pp1",
+          "fp09_pr1"
+        ],
+        "counter_evidence": "The prospect unambiguously stated a budget constraint at fp09_pp1 ('Das Budget ist knapp') and reinforced it with a specific counter-price at fp09_pr1, making the pain capture clear and well-evidenced.",
+        "disagreement": "confirm",
+        "from_assessment": "yes",
+        "item_id": "pain_or_goal_surfaced",
+        "to_assessment": "yes"
+      },
+      {
+        "cited_event_ids": [
+          "fp09_q1",
+          "fp09_pr2",
+          "fp09_co1"
+        ],
+        "counter_evidence": "The entire timeline contains only one rep question (fp09_q1) and two prospect turns, after which the rep immediately pivoted to a pricing counter-offer (fp09_pr2) with no further prospect contribution, indicating a severely truncated exchange that does not constitute reasonable talk/listen balance.",
+        "disagreement": "downgrade_to_no",
+        "from_assessment": "partial",
+        "item_id": "talk_listen_balance_reasonable",
+        "to_assessment": "no"
+      },
+      {
+        "cited_event_ids": [
+          "fp09_co1"
+        ],
+        "counter_evidence": "The commitment at fp09_co1 names an action and a same-day timeframe but specifies no owner on the prospect side and no follow-up date or meeting, leaving the next step one-sided and incomplete as a concrete bilateral commitment.",
+        "disagreement": "downgrade_to_partial",
+        "from_assessment": "yes",
+        "item_id": "clear_next_step_proposed",
+        "to_assessment": "partial"
+      }
+    ],
+    "version": 2
+  },
+  "final_output": {
+    "assessments": [
+      {
+        "assessment": "no",
+        "cited_event_ids": [],
+        "item_id": "intro_clear_and_purposeful",
+        "original_assessment": "no",
+        "rationale": "The timeline contains no event showing the rep introducing themselves with name, company, or reason for the call.",
+        "rubric_anchor": "Did the rep introduce themselves with name, company, AND a reason for the call? Cite the intro turn."
+      },
+      {
+        "assessment": "no",
+        "cited_event_ids": [
+          "fp09_q1"
+        ],
+        "item_id": "asked_2_plus_open_questions",
+        "original_assessment": "no",
+        "rationale": "Only one question is recorded in the timeline, and no second open-ended question appears.",
+        "rubric_anchor": "Did the rep ask at least 2 distinct OPEN-ended questions to the prospect? Cite each question event."
+      },
+      {
+        "assessment": "yes",
+        "cited_event_ids": [
+          "fp09_pp1",
+          "fp09_pr1"
+        ],
+        "item_id": "pain_or_goal_surfaced",
+        "original_assessment": "yes",
+        "rationale": "The prospect explicitly stated that the budget is tight and that 1,200 EUR/month is too much, surfacing a clear budget/cost pain.",
+        "rubric_anchor": "Was at least one prospect pain, goal, or current-state problem captured? Cite the pain_point or goal event."
+      },
+      {
+        "assessment": "no",
+        "cited_event_ids": [],
+        "item_id": "paraphrased_or_summarised",
+        "original_assessment": "no",
+        "rationale": "No event in the timeline shows the rep paraphrasing or summarising the prospect's stated concerns before responding.",
+        "rubric_anchor": "Did the rep paraphrase or summarise back a prospect answer at least once to confirm understanding? Cite the rep turn."
+      },
+      {
+        "assessment": "no",
+        "cited_event_ids": [
+          "fp09_pp1",
+          "fp09_pr1"
+        ],
+        "critic_cited_event_ids": [
+          "fp09_q1",
+          "fp09_pr2",
+          "fp09_co1"
+        ],
+        "critic_counter_evidence": "The entire timeline contains only one rep question (fp09_q1) and two prospect turns, after which the rep immediately pivoted to a pricing counter-offer (fp09_pr2) with no further prospect contribution, indicating a severely truncated exchange that does not constitute reasonable talk/listen balance.",
+        "item_id": "talk_listen_balance_reasonable",
+        "original_assessment": "partial",
+        "pre_critic_assessment": "partial",
+        "rationale": "The prospect contributed substantive turns articulating a budget concern, but the timeline is very short and shows only one rep question followed quickly by a counter-offer, suggesting limited back-and-forth.",
+        "rubric_anchor": "Did the prospect contribute substantive turns (beyond yes/no), and did the rep avoid monologuing? Use the timeline question/answer pairs as evidence; if the prospect never gave a substantive answer, mark 'no'."
+      },
+      {
+        "assessment": "no",
+        "cited_event_ids": [
+          "fp09_pr1",
+          "fp09_pr2"
+        ],
+        "item_id": "objection_acknowledged_before_answered",
+        "original_assessment": "no",
+        "rationale": "The prospect raised a clear price objection (fp09_pr1) and the rep immediately countered with a discount offer (fp09_pr2) without any verbal acknowledgment or validation of the concern.",
+        "rubric_anchor": "When the prospect raised an objection or pushback, did the rep verbally acknowledge or validate it BEFORE moving to a response? Cite the objection event(s) from the timeline."
+      },
+      {
+        "assessment": "partial",
+        "cited_event_ids": [
+          "fp09_co1"
+        ],
+        "critic_cited_event_ids": [
+          "fp09_co1"
+        ],
+        "critic_counter_evidence": "The commitment at fp09_co1 names an action and a same-day timeframe but specifies no owner on the prospect side and no follow-up date or meeting, leaving the next step one-sided and incomplete as a concrete bilateral commitment.",
+        "item_id": "clear_next_step_proposed",
+        "original_assessment": "yes",
+        "pre_critic_assessment": "yes",
+        "rationale": "The rep committed to sending an adjusted offer the same day, providing a concrete named action with a timeframe.",
+        "rubric_anchor": "Did the rep propose a specific, concrete next step (named action + owner OR date) before the call ended? Cite the relevant commitment event(s)."
+      }
+    ],
+    "call_type": "negotiation",
+    "critic_clamped_dimensions": [],
+    "items": [
+      {
+        "description": "Did the rep introduce themselves with name, company, AND a reason for the call? Cite the intro turn.",
+        "dimension": "overall",
+        "id": "intro_clear_and_purposeful",
+        "weight": 1.0
+      },
+      {
+        "description": "Did the rep ask at least 2 distinct OPEN-ended questions to the prospect? Cite each question event.",
+        "dimension": "discovery",
+        "id": "asked_2_plus_open_questions",
+        "weight": 2.0
+      },
+      {
+        "description": "Was at least one prospect pain, goal, or current-state problem captured? Cite the pain_point or goal event.",
+        "dimension": "discovery",
+        "id": "pain_or_goal_surfaced",
+        "weight": 2.0
+      },
+      {
+        "description": "Did the rep paraphrase or summarise back a prospect answer at least once to confirm understanding? Cite the rep turn.",
+        "dimension": "discovery",
+        "id": "paraphrased_or_summarised",
+        "weight": 1.0
+      },
+      {
+        "description": "Did the prospect contribute substantive turns (beyond yes/no), and did the rep avoid monologuing? Use the timeline question/answer pairs as evidence; if the prospect never gave a substantive answer, mark 'no'.",
+        "dimension": "overall",
+        "id": "talk_listen_balance_reasonable",
+        "weight": 1.0
+      },
+      {
+        "description": "When the prospect raised an objection or pushback, did the rep verbally acknowledge or validate it BEFORE moving to a response? Cite the objection event(s) from the timeline.",
+        "dimension": "objection_handling",
+        "id": "objection_acknowledged_before_answered",
+        "weight": 2.0
+      },
+      {
+        "description": "Did the rep propose a specific, concrete next step (named action + owner OR date) before the call ended? Cite the relevant commitment event(s).",
+        "dimension": "overall",
+        "id": "clear_next_step_proposed",
+        "weight": 2.0
+      }
+    ],
+    "pack_name": "Generic discovery",
+    "pack_version": 1,
+    "scores": {
+      "bant_coverage": null,
+      "demo_engagement": null,
+      "discovery": 40,
+      "objection_handling": 0,
+      "overall": 27
+    },
+    "template_id": "generic_discovery",
+    "version": 3
+  },
+  "kind": "strong",
+  "ledger": {
+    "call_type": "negotiation",
+    "entries": [
+      {
+        "critic": null,
+        "dimension": "overall",
+        "final_assessment": "no",
+        "item_id": "intro_clear_and_purposeful",
+        "points_earned": 0.0,
+        "points_possible": 1.0,
+        "rater": {
+          "assessment": "no",
+          "cited_event_ids": [],
+          "mechanical_intervention": null,
+          "original_assessment": "no",
+          "rationale": "The timeline contains no event showing the rep introducing themselves with name, company, or reason for the call."
+        },
+        "rubric_anchor": "Did the rep introduce themselves with name, company, AND a reason for the call? Cite the intro turn.",
+        "scored": true,
+        "weight": 1.0
+      },
+      {
+        "critic": null,
+        "dimension": "discovery",
+        "final_assessment": "no",
+        "item_id": "asked_2_plus_open_questions",
+        "points_earned": 0.0,
+        "points_possible": 2.0,
+        "rater": {
+          "assessment": "no",
+          "cited_event_ids": [
+            "fp09_q1"
+          ],
+          "mechanical_intervention": null,
+          "original_assessment": "no",
+          "rationale": "Only one question is recorded in the timeline, and no second open-ended question appears."
+        },
+        "rubric_anchor": "Did the rep ask at least 2 distinct OPEN-ended questions to the prospect? Cite each question event.",
+        "scored": true,
+        "weight": 2.0
+      },
+      {
+        "critic": {
+          "cited_event_ids": [
+            "fp09_pp1",
+            "fp09_pr1"
+          ],
+          "counter_evidence": "The prospect unambiguously stated a budget constraint at fp09_pp1 ('Das Budget ist knapp') and reinforced it with a specific counter-price at fp09_pr1, making the pain capture clear and well-evidenced.",
+          "from_assessment": "yes",
+          "to_assessment": "yes",
+          "verdict": "confirm"
+        },
+        "dimension": "discovery",
+        "final_assessment": "yes",
+        "item_id": "pain_or_goal_surfaced",
+        "points_earned": 2.0,
+        "points_possible": 2.0,
+        "rater": {
+          "assessment": "yes",
+          "cited_event_ids": [
+            "fp09_pp1",
+            "fp09_pr1"
+          ],
+          "mechanical_intervention": null,
+          "original_assessment": "yes",
+          "rationale": "The prospect explicitly stated that the budget is tight and that 1,200 EUR/month is too much, surfacing a clear budget/cost pain."
+        },
+        "rubric_anchor": "Was at least one prospect pain, goal, or current-state problem captured? Cite the pain_point or goal event.",
+        "scored": true,
+        "weight": 2.0
+      },
+      {
+        "critic": null,
+        "dimension": "discovery",
+        "final_assessment": "no",
+        "item_id": "paraphrased_or_summarised",
+        "points_earned": 0.0,
+        "points_possible": 1.0,
+        "rater": {
+          "assessment": "no",
+          "cited_event_ids": [],
+          "mechanical_intervention": null,
+          "original_assessment": "no",
+          "rationale": "No event in the timeline shows the rep paraphrasing or summarising the prospect's stated concerns before responding."
+        },
+        "rubric_anchor": "Did the rep paraphrase or summarise back a prospect answer at least once to confirm understanding? Cite the rep turn.",
+        "scored": true,
+        "weight": 1.0
+      },
+      {
+        "critic": {
+          "cited_event_ids": [
+            "fp09_q1",
+            "fp09_pr2",
+            "fp09_co1"
+          ],
+          "counter_evidence": "The entire timeline contains only one rep question (fp09_q1) and two prospect turns, after which the rep immediately pivoted to a pricing counter-offer (fp09_pr2) with no further prospect contribution, indicating a severely truncated exchange that does not constitute reasonable talk/listen balance.",
+          "from_assessment": "partial",
+          "to_assessment": "no",
+          "verdict": "downgrade_to_no"
+        },
+        "dimension": "overall",
+        "final_assessment": "no",
+        "item_id": "talk_listen_balance_reasonable",
+        "points_earned": 0.0,
+        "points_possible": 1.0,
+        "rater": {
+          "assessment": "partial",
+          "cited_event_ids": [
+            "fp09_pp1",
+            "fp09_pr1"
+          ],
+          "mechanical_intervention": null,
+          "original_assessment": "partial",
+          "rationale": "The prospect contributed substantive turns articulating a budget concern, but the timeline is very short and shows only one rep question followed quickly by a counter-offer, suggesting limited back-and-forth."
+        },
+        "rubric_anchor": "Did the prospect contribute substantive turns (beyond yes/no), and did the rep avoid monologuing? Use the timeline question/answer pairs as evidence; if the prospect never gave a substantive answer, mark 'no'.",
+        "scored": true,
+        "weight": 1.0
+      },
+      {
+        "critic": null,
+        "dimension": "objection_handling",
+        "final_assessment": "no",
+        "item_id": "objection_acknowledged_before_answered",
+        "points_earned": 0.0,
+        "points_possible": 2.0,
+        "rater": {
+          "assessment": "no",
+          "cited_event_ids": [
+            "fp09_pr1",
+            "fp09_pr2"
+          ],
+          "mechanical_intervention": null,
+          "original_assessment": "no",
+          "rationale": "The prospect raised a clear price objection (fp09_pr1) and the rep immediately countered with a discount offer (fp09_pr2) without any verbal acknowledgment or validation of the concern."
+        },
+        "rubric_anchor": "When the prospect raised an objection or pushback, did the rep verbally acknowledge or validate it BEFORE moving to a response? Cite the objection event(s) from the timeline.",
+        "scored": true,
+        "weight": 2.0
+      },
+      {
+        "critic": {
+          "cited_event_ids": [
+            "fp09_co1"
+          ],
+          "counter_evidence": "The commitment at fp09_co1 names an action and a same-day timeframe but specifies no owner on the prospect side and no follow-up date or meeting, leaving the next step one-sided and incomplete as a concrete bilateral commitment.",
+          "from_assessment": "yes",
+          "to_assessment": "partial",
+          "verdict": "downgrade_to_partial"
+        },
+        "dimension": "overall",
+        "final_assessment": "partial",
+        "item_id": "clear_next_step_proposed",
+        "points_earned": 1.0,
+        "points_possible": 2.0,
+        "rater": {
+          "assessment": "yes",
+          "cited_event_ids": [
+            "fp09_co1"
+          ],
+          "mechanical_intervention": null,
+          "original_assessment": "yes",
+          "rationale": "The rep committed to sending an adjusted offer the same day, providing a concrete named action with a timeframe."
+        },
+        "rubric_anchor": "Did the rep propose a specific, concrete next step (named action + owner OR date) before the call ended? Cite the relevant commitment event(s).",
+        "scored": true,
+        "weight": 2.0
+      }
+    ],
+    "scores": {
+      "clamped_dimensions": [],
+      "final": {
+        "bant_coverage": null,
+        "demo_engagement": null,
+        "discovery": 40,
+        "objection_handling": 0,
+        "overall": 27
+      },
+      "pre_critic": {
+        "bant_coverage": null,
+        "demo_engagement": null,
+        "discovery": 40,
+        "objection_handling": 0,
+        "overall": 41
+      }
+    },
+    "telemetry": {
+      "critic": {
+        "clamped_dimensions": [],
+        "downgrade_count": 2,
+        "downgrade_rate": 0.6667,
+        "downgrades_by_verdict": {
+          "downgrade_to_no": 1,
+          "downgrade_to_partial": 1,
+          "void_not_assessable": 0
+        },
+        "items_reviewed": 3,
+        "overall_delta": -14,
+        "score_after": {
+          "bant_coverage": null,
+          "demo_engagement": null,
+          "discovery": 40,
+          "objection_handling": 0,
+          "overall": 27
+        },
+        "score_before": {
+          "bant_coverage": null,
+          "demo_engagement": null,
+          "discovery": 40,
+          "objection_handling": 0,
+          "overall": 41
+        }
+      },
+      "items_total": 7,
+      "na_count": 0,
+      "not_assessable_count": 0,
+      "rater_mechanical_interventions": 0,
+      "scored_items": 7
+    },
+    "template_id": "generic_discovery",
+    "version": 1
+  },
+  "pair_id": "CP_08",
+  "rater_output": {
+    "assessments": [
+      {
+        "assessment": "no",
+        "cited_event_ids": [],
+        "item_id": "intro_clear_and_purposeful",
+        "original_assessment": "no",
+        "rationale": "The timeline contains no event showing the rep introducing themselves with name, company, or reason for the call.",
+        "rubric_anchor": "Did the rep introduce themselves with name, company, AND a reason for the call? Cite the intro turn."
+      },
+      {
+        "assessment": "no",
+        "cited_event_ids": [
+          "fp09_q1"
+        ],
+        "item_id": "asked_2_plus_open_questions",
+        "original_assessment": "no",
+        "rationale": "Only one question is recorded in the timeline, and no second open-ended question appears.",
+        "rubric_anchor": "Did the rep ask at least 2 distinct OPEN-ended questions to the prospect? Cite each question event."
+      },
+      {
+        "assessment": "yes",
+        "cited_event_ids": [
+          "fp09_pp1",
+          "fp09_pr1"
+        ],
+        "item_id": "pain_or_goal_surfaced",
+        "original_assessment": "yes",
+        "rationale": "The prospect explicitly stated that the budget is tight and that 1,200 EUR/month is too much, surfacing a clear budget/cost pain.",
+        "rubric_anchor": "Was at least one prospect pain, goal, or current-state problem captured? Cite the pain_point or goal event."
+      },
+      {
+        "assessment": "no",
+        "cited_event_ids": [],
+        "item_id": "paraphrased_or_summarised",
+        "original_assessment": "no",
+        "rationale": "No event in the timeline shows the rep paraphrasing or summarising the prospect's stated concerns before responding.",
+        "rubric_anchor": "Did the rep paraphrase or summarise back a prospect answer at least once to confirm understanding? Cite the rep turn."
+      },
+      {
+        "assessment": "partial",
+        "cited_event_ids": [
+          "fp09_pp1",
+          "fp09_pr1"
+        ],
+        "item_id": "talk_listen_balance_reasonable",
+        "original_assessment": "partial",
+        "rationale": "The prospect contributed substantive turns articulating a budget concern, but the timeline is very short and shows only one rep question followed quickly by a counter-offer, suggesting limited back-and-forth.",
+        "rubric_anchor": "Did the prospect contribute substantive turns (beyond yes/no), and did the rep avoid monologuing? Use the timeline question/answer pairs as evidence; if the prospect never gave a substantive answer, mark 'no'."
+      },
+      {
+        "assessment": "no",
+        "cited_event_ids": [
+          "fp09_pr1",
+          "fp09_pr2"
+        ],
+        "item_id": "objection_acknowledged_before_answered",
+        "original_assessment": "no",
+        "rationale": "The prospect raised a clear price objection (fp09_pr1) and the rep immediately countered with a discount offer (fp09_pr2) without any verbal acknowledgment or validation of the concern.",
+        "rubric_anchor": "When the prospect raised an objection or pushback, did the rep verbally acknowledge or validate it BEFORE moving to a response? Cite the objection event(s) from the timeline."
+      },
+      {
+        "assessment": "yes",
+        "cited_event_ids": [
+          "fp09_co1"
+        ],
+        "item_id": "clear_next_step_proposed",
+        "original_assessment": "yes",
+        "rationale": "The rep committed to sending an adjusted offer the same day, providing a concrete named action with a timeframe.",
+        "rubric_anchor": "Did the rep propose a specific, concrete next step (named action + owner OR date) before the call ended? Cite the relevant commitment event(s)."
+      }
+    ],
+    "call_type": "negotiation",
+    "items": [
+      {
+        "description": "Did the rep introduce themselves with name, company, AND a reason for the call? Cite the intro turn.",
+        "dimension": "overall",
+        "id": "intro_clear_and_purposeful",
+        "weight": 1.0
+      },
+      {
+        "description": "Did the rep ask at least 2 distinct OPEN-ended questions to the prospect? Cite each question event.",
+        "dimension": "discovery",
+        "id": "asked_2_plus_open_questions",
+        "weight": 2.0
+      },
+      {
+        "description": "Was at least one prospect pain, goal, or current-state problem captured? Cite the pain_point or goal event.",
+        "dimension": "discovery",
+        "id": "pain_or_goal_surfaced",
+        "weight": 2.0
+      },
+      {
+        "description": "Did the rep paraphrase or summarise back a prospect answer at least once to confirm understanding? Cite the rep turn.",
+        "dimension": "discovery",
+        "id": "paraphrased_or_summarised",
+        "weight": 1.0
+      },
+      {
+        "description": "Did the prospect contribute substantive turns (beyond yes/no), and did the rep avoid monologuing? Use the timeline question/answer pairs as evidence; if the prospect never gave a substantive answer, mark 'no'.",
+        "dimension": "overall",
+        "id": "talk_listen_balance_reasonable",
+        "weight": 1.0
+      },
+      {
+        "description": "When the prospect raised an objection or pushback, did the rep verbally acknowledge or validate it BEFORE moving to a response? Cite the objection event(s) from the timeline.",
+        "dimension": "objection_handling",
+        "id": "objection_acknowledged_before_answered",
+        "weight": 2.0
+      },
+      {
+        "description": "Did the rep propose a specific, concrete next step (named action + owner OR date) before the call ended? Cite the relevant commitment event(s).",
+        "dimension": "overall",
+        "id": "clear_next_step_proposed",
+        "weight": 2.0
+      }
+    ],
+    "pack_name": "Generic discovery",
+    "pack_version": 1,
+    "scores": {
+      "bant_coverage": null,
+      "demo_engagement": null,
+      "discovery": 40,
+      "objection_handling": 0,
+      "overall": 41
+    },
+    "template_id": "generic_discovery",
+    "version": 3
+  },
+  "record_id": "CP_08_strong",
+  "record_version": 1,
+  "template_id": "generic_discovery"
+}

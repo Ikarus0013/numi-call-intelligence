@@ -1,0 +1,55 @@
+{
+  "fixture_id": "contrast-discovery-weak-01",
+  "model": "claude-sonnet-4-6",
+  "output": {
+    "citations": [],
+    "dimension_scores": {
+      "discovery": 5,
+      "objection_handling": 8
+    },
+    "improvements": [
+      "Discovery vor Demo: Frau Sommer hat zweimal versucht, das Gespräch auf ihre Situation zu lenken ('Ich hatte gehofft, wir sprechen erst über unsere…'). Der Rep hätte sofort innehalten und fragen müssen: 'Sehr gerne – was liegt Ihnen aktuell bei der Schichtplanung besonders auf dem Herzen?' Erst nach Verstehen von Situation, Problem und Prozess (Standorte, Teamgröße, aktuelle Lösung, Entscheidungsträger) sollte eine Demo oder Präsentation folgen.",
+      "Kaufsignale und Einwände aktiv aufgreifen: Das Budget-Thema wurde von der Interessentin zweimal explizit eingebracht und beide Male übergangen. Das ist ein kritischer Fehler. Ein korrekter Umgang wäre gewesen: 'Das ist ein wichtiger Punkt – können Sie mir mehr darüber erzählen, wie Ihr Budgetprozess für das nächste Jahr aussieht? Gibt es eine Planung für 2025?' So bleibt der Deal am Leben, anstatt ihn durch Ignorieren zu beschädigen.",
+      "Verbindlichen nächsten Schritt vereinbaren: Der Abschluss mit 'schicke ich Ihnen mal Unterlagen zu' ist kein nächster Schritt – es ist eine Abschiebung. Der Rep hätte die letzten Minuten nutzen müssen, um einen konkreten Folgetermin zu sichern: 'Frau Sommer, bevor Sie gehen – darf ich gleich einen 30-Minuten-Termin für nächste Woche vorschlagen, bei dem wir gezielt auf Ihre drei Standorte eingehen? Wann passt es Ihnen?' Ohne committed next step ist der Deal faktisch eingeschlafen."
+    ],
+    "issue_tags": [
+      "no_discovery",
+      "no_value_prop",
+      "objection_missed",
+      "too_fast"
+    ],
+    "overall_score": 22,
+    "raw": {
+      "discovery_score": 5,
+      "improvements": [
+        "Discovery vor Demo: Frau Sommer hat zweimal versucht, das Gespräch auf ihre Situation zu lenken ('Ich hatte gehofft, wir sprechen erst über unsere…'). Der Rep hätte sofort innehalten und fragen müssen: 'Sehr gerne – was liegt Ihnen aktuell bei der Schichtplanung besonders auf dem Herzen?' Erst nach Verstehen von Situation, Problem und Prozess (Standorte, Teamgröße, aktuelle Lösung, Entscheidungsträger) sollte eine Demo oder Präsentation folgen.",
+        "Kaufsignale und Einwände aktiv aufgreifen: Das Budget-Thema wurde von der Interessentin zweimal explizit eingebracht und beide Male übergangen. Das ist ein kritischer Fehler. Ein korrekter Umgang wäre gewesen: 'Das ist ein wichtiger Punkt – können Sie mir mehr darüber erzählen, wie Ihr Budgetprozess für das nächste Jahr aussieht? Gibt es eine Planung für 2025?' So bleibt der Deal am Leben, anstatt ihn durch Ignorieren zu beschädigen.",
+        "Verbindlichen nächsten Schritt vereinbaren: Der Abschluss mit 'schicke ich Ihnen mal Unterlagen zu' ist kein nächster Schritt – es ist eine Abschiebung. Der Rep hätte die letzten Minuten nutzen müssen, um einen konkreten Folgetermin zu sichern: 'Frau Sommer, bevor Sie gehen – darf ich gleich einen 30-Minuten-Termin für nächste Woche vorschlagen, bei dem wir gezielt auf Ihre drei Standorte eingehen? Wann passt es Ihnen?' Ohne committed next step ist der Deal faktisch eingeschlafen."
+      ],
+      "issue_tags": [
+        "no_discovery",
+        "no_value_prop",
+        "objection_missed",
+        "too_fast"
+      ],
+      "objection_handling_score": 8,
+      "overall_score": 22,
+      "strengths": [
+        "Freundlicher, professioneller Einstieg in der Begrüßung – der Ton war höflich und respektvoll, was eine solide Gesprächsbasis hätte schaffen können.",
+        "Der Rep hat zumindest einen Folgekontakt angeboten (Unterlagen zusenden), was zeigt, dass er den Deal nicht vollständig abbrechen wollte – wenngleich dies als echter nächster Schritt nicht ausreicht.",
+        "Die erwähnten Produktmerkmale (DSGVO-Konformität, Skalierbarkeit) sind potenziell relevant für den deutschen Mittelstand und wurden zumindest angesprochen, auch wenn sie nicht auf die Bedürfnisse der Interessentin zugeschnitten waren."
+      ],
+      "summary": "Der Rep hat das Gespräch sofort in eine unstrukturierte Produktpräsentation verwandelt, ohne Agenda, ohne Discovery und ohne auf die mehrfach geäußerten Signale der Interessentin einzugehen. Der Call endete ohne vereinbarten nächsten Schritt – die Chance, den Deal voranzutreiben, wurde nicht genutzt."
+    },
+    "refusal_reason": null,
+    "refused": false,
+    "strengths": [
+      "Freundlicher, professioneller Einstieg in der Begrüßung – der Ton war höflich und respektvoll, was eine solide Gesprächsbasis hätte schaffen können.",
+      "Der Rep hat zumindest einen Folgekontakt angeboten (Unterlagen zusenden), was zeigt, dass er den Deal nicht vollständig abbrechen wollte – wenngleich dies als echter nächster Schritt nicht ausreicht.",
+      "Die erwähnten Produktmerkmale (DSGVO-Konformität, Skalierbarkeit) sind potenziell relevant für den deutschen Mittelstand und wurden zumindest angesprochen, auch wenn sie nicht auf die Bedürfnisse der Interessentin zugeschnitten waren."
+    ],
+    "summary": "Der Rep hat das Gespräch sofort in eine unstrukturierte Produktpräsentation verwandelt, ohne Agenda, ohne Discovery und ohne auf die mehrfach geäußerten Signale der Interessentin einzugehen. Der Call endete ohne vereinbarten nächsten Schritt – die Chance, den Deal voranzutreiben, wurde nicht genutzt."
+  },
+  "pipeline": "v1",
+  "recorded_at": "2026-06-10T15:31:03Z"
+}

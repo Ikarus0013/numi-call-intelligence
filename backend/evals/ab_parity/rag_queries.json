@@ -1,0 +1,47 @@
+{
+  "_comment": [
+    "NUM-1701 German manager-RAG queries for the embedding-space parity check.",
+    "q1 is verbatim the question used at the bge-m3 cutover (NUM-1049",
+    "acceptance step 5, .github/workflows/num1049-embeddings-cutover.yml), so",
+    "the parity check is continuous with the switch it is being compared to.",
+    "The rest are in the same register: German, manager-asking-about-calls,",
+    "mixing topic words with intent words.",
+    "These are QUERIES ONLY. There are no relevance labels here and none are",
+    "needed: the check compares two rankings to each other, not to a gold set.",
+    "That is what keeps NUM-1701's 'no new human labelling' constraint intact."
+  ],
+  "queries": [
+    {
+      "id": "q1-cutover-baseline",
+      "query": "Welche Einwände hatten Kunden zum Preis und zum Datenschutz?"
+    },
+    {
+      "id": "q2-objection-handling",
+      "query": "Wie haben die Reps auf Budgeteinwände reagiert?"
+    },
+    {
+      "id": "q3-competitor-mentions",
+      "query": "In welchen Gesprächen wurden Wettbewerber erwähnt?"
+    },
+    {
+      "id": "q4-next-steps",
+      "query": "Welche nächsten Schritte wurden am Ende der Gespräche vereinbart?"
+    },
+    {
+      "id": "q5-compliance-dsgvo",
+      "query": "Welche Fragen kamen zur DSGVO und zur Datenverarbeitung in der EU?"
+    },
+    {
+      "id": "q6-decision-makers",
+      "query": "Wer waren die Entscheider und wie war der Beschaffungsprozess?"
+    },
+    {
+      "id": "q7-integration",
+      "query": "Welche Anforderungen an CRM-Integrationen wurden genannt?"
+    },
+    {
+      "id": "q8-churn-risk",
+      "query": "Gab es Anzeichen dafür, dass ein Kunde abspringen will?"
+    }
+  ]
+}

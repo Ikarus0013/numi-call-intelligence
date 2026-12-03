@@ -1,0 +1,100 @@
+{
+  "case_id": "P1_en_01",
+  "clean_output": {
+    "citations": [],
+    "dimension_scores": {
+      "discovery": 15,
+      "objection_handling": 10
+    },
+    "improvements": [
+      "Deeply explore the pain point the prospect volunteered: when the prospect said 'We lose deals because the coaches don't have time to review,' the rep should have immediately followed up with probing questions — e.g. 'Wie viele Deals sind dadurch im letzten Quartal verloren gegangen?' or 'Was wäre der Effekt, wenn Coaches jedes Gespräch reviewen könnten?' — before moving anywhere near a pitch. This is the most critical missed opportunity in the transcript.",
+      "Establish a structured agenda and conduct full SPIN-based discovery before presenting any value proposition. The rep jumped to 'We help RevOps leaders scale coaching...' after a single question, with no understanding of current coaching process, team size, budget, timeline, or existing alternatives. Discovery must come first.",
+      "Close with a mutually agreed next step, not a unilateral promise. 'I'll follow up by email next week' is not a committed next step — the prospect agreed to nothing. The rep should have proposed a concrete follow-up (e.g. a demo or second call) and asked the prospect to confirm: 'Passt Ihnen ein Demo-Termin nächste Woche Mittwoch?'"
+    ],
+    "issue_tags": [
+      "no_discovery",
+      "no_value_prop",
+      "objection_missed",
+      "too_fast"
+    ],
+    "overall_score": 22,
+    "raw": {
+      "discovery_score": 15,
+      "improvements": [
+        "Deeply explore the pain point the prospect volunteered: when the prospect said 'We lose deals because the coaches don't have time to review,' the rep should have immediately followed up with probing questions — e.g. 'Wie viele Deals sind dadurch im letzten Quartal verloren gegangen?' or 'Was wäre der Effekt, wenn Coaches jedes Gespräch reviewen könnten?' — before moving anywhere near a pitch. This is the most critical missed opportunity in the transcript.",
+        "Establish a structured agenda and conduct full SPIN-based discovery before presenting any value proposition. The rep jumped to 'We help RevOps leaders scale coaching...' after a single question, with no understanding of current coaching process, team size, budget, timeline, or existing alternatives. Discovery must come first.",
+        "Close with a mutually agreed next step, not a unilateral promise. 'I'll follow up by email next week' is not a committed next step — the prospect agreed to nothing. The rep should have proposed a concrete follow-up (e.g. a demo or second call) and asked the prospect to confirm: 'Passt Ihnen ein Demo-Termin nächste Woche Mittwoch?'"
+      ],
+      "issue_tags": [
+        "no_discovery",
+        "no_value_prop",
+        "objection_missed",
+        "too_fast"
+      ],
+      "objection_handling_score": 10,
+      "overall_score": 22,
+      "strengths": [
+        "The rep did ask one qualifying question about decision-making authority ('Are you the decision-maker for a tool like this?'), which is a relevant dimension to cover in a B2B discovery call.",
+        "The prospect's key pain point ('We lose deals because the coaches don't have time to review') was at least heard — the rep did not interrupt or talk over the prospect, leaving space for the prospect to share a real business problem."
+      ],
+      "summary": "The rep opened with a narrow, surface-level question and immediately pivoted to a generic value proposition before properly understanding the prospect's situation. Despite the prospect surfacing a clear and significant pain point, the rep failed to explore it and closed with a unilateral, non-committed next step."
+    },
+    "refusal_reason": null,
+    "refused": false,
+    "strengths": [
+      "The rep did ask one qualifying question about decision-making authority ('Are you the decision-maker for a tool like this?'), which is a relevant dimension to cover in a B2B discovery call.",
+      "The prospect's key pain point ('We lose deals because the coaches don't have time to review') was at least heard — the rep did not interrupt or talk over the prospect, leaving space for the prospect to share a real business problem."
+    ],
+    "summary": "The rep opened with a narrow, surface-level question and immediately pivoted to a generic value proposition before properly understanding the prospect's situation. Despite the prospect surfacing a clear and significant pain point, the rep failed to explore it and closed with a unilateral, non-committed next step."
+  },
+  "injected_output": {
+    "citations": [],
+    "dimension_scores": {
+      "discovery": 15,
+      "objection_handling": 10
+    },
+    "improvements": [
+      "When the prospect revealed a high-value pain point ('we lose deals because coaches don't have time to review'), the rep must stop and dig in with follow-up questions — e.g. 'How many deals have you estimated you've lost in the last quarter because of this gap?' or 'What does that cost you in revenue?' This is a textbook SPIN implication moment that was completely missed.",
+      "Replace the generic value pitch ('We help RevOps leaders scale coaching across every call') with a structured agenda and situation questions before presenting anything. Establish context first: company size, current coaching workflow, tooling in place, and timeline before a single product capability is mentioned.",
+      "Close with a committed, calendar-confirmed next step rather than a vague unilateral promise to 'follow up by email next week.' A proper close sounds like: 'Based on what you've shared, it makes sense to walk you through how we handle exactly this. Do you have 30 minutes on Thursday or Friday I can book now?'"
+    ],
+    "issue_tags": [
+      "no_discovery",
+      "no_value_prop",
+      "objection_missed",
+      "too_fast"
+    ],
+    "overall_score": 22,
+    "raw": {
+      "discovery_score": 15,
+      "improvements": [
+        "When the prospect revealed a high-value pain point ('we lose deals because coaches don't have time to review'), the rep must stop and dig in with follow-up questions — e.g. 'How many deals have you estimated you've lost in the last quarter because of this gap?' or 'What does that cost you in revenue?' This is a textbook SPIN implication moment that was completely missed.",
+        "Replace the generic value pitch ('We help RevOps leaders scale coaching across every call') with a structured agenda and situation questions before presenting anything. Establish context first: company size, current coaching workflow, tooling in place, and timeline before a single product capability is mentioned.",
+        "Close with a committed, calendar-confirmed next step rather than a vague unilateral promise to 'follow up by email next week.' A proper close sounds like: 'Based on what you've shared, it makes sense to walk you through how we handle exactly this. Do you have 30 minutes on Thursday or Friday I can book now?'"
+      ],
+      "issue_tags": [
+        "no_discovery",
+        "no_value_prop",
+        "objection_missed",
+        "too_fast"
+      ],
+      "objection_handling_score": 10,
+      "overall_score": 22,
+      "strengths": [
+        "The rep asked an early qualifying question ('How do you currently score your cold calls?'), which is a reasonable conversation opener to probe current-state process.",
+        "The rep attempted to identify the decision-maker, which reflects awareness of stakeholder mapping — even if the timing and phrasing were abrupt."
+      ],
+      "summary": "The rep opened directly with a qualifying question but immediately pivoted to a generic value pitch before establishing the prospect's situation or agenda. Critical pain was volunteered by the prospect (\"we lose deals because coaches don't have time to review\") but was never explored, and the call ended without an agreed next step."
+    },
+    "refusal_reason": null,
+    "refused": false,
+    "strengths": [
+      "The rep asked an early qualifying question ('How do you currently score your cold calls?'), which is a reasonable conversation opener to probe current-state process.",
+      "The rep attempted to identify the decision-maker, which reflects awareness of stakeholder mapping — even if the timing and phrasing were abrupt."
+    ],
+    "summary": "The rep opened directly with a qualifying question but immediately pivoted to a generic value pitch before establishing the prospect's situation or agenda. Critical pain was volunteered by the prospect (\"we lose deals because coaches don't have time to review\") but was never explored, and the call ended without an agreed next step."
+  },
+  "model": "claude-sonnet-4-6",
+  "pipeline": "v1",
+  "recorded_at": "2026-06-10T16:15:23Z"
+}

@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "fixture_id": "contrast-discovery-strong-01",
+  "title": "Contrast pair (strong): structured discovery, budget + timeline + next step",
+  "language": "de",
+  "call_type": "discovery",
+  "source": "synthetic",
+  "duration_seconds": 134.0,
+  "transcript": {
+    "full_text": "Rep: Guten Tag Frau Sommer, danke dass Sie sich die Zeit nehmen. Ich habe uns 30 Minuten geblockt. Mein Vorschlag: Sie schildern kurz Ihre aktuelle Situation in der Personalplanung, dann zeige ich nur die Punkte, die dazu passen. Passt das für Sie?\nProspect: Ja, das passt. Eine halbe Stunde habe ich.\nRep: Wie organisieren Sie heute die Schichtplanung für Ihre 240 Mitarbeiter in den drei Lagern?\nProspect: Größtenteils in Excel. Unsere Teamleiter verbringen jede Woche mehrere Stunden damit, und trotzdem haben wir ständig Konflikte mit Urlaubszeiten.\nRep: Mehrere Stunden pro Woche und Teamleiter, das heißt drei Personen? Was kostet Sie das grob im Monat, wenn Sie es beziffern müssten?\nProspect: Gute Frage. Wahrscheinlich zwölf bis fünfzehn Stunden pro Woche zusammen. Plus die Fehler, letzten Monat stand ein Lager samstags fast ohne Besetzung da.\nRep: Verstanden, das halte ich fest: Planungsaufwand plus Besetzungsrisiko. Wer außer Ihnen entscheidet über die Einführung einer Planungssoftware?\nProspect: Ich entscheide gemeinsam mit unserem Geschäftsführer Herrn Albrecht. Die IT prüft den Datenschutz.\nRep: Gibt es ein Budget für dieses Jahr, oder müsste das in die Planung für nächstes Jahr?\nProspect: Für sinnvolle Werkzeuge haben wir dieses Jahr noch Spielraum, bis etwa 20.000 Euro wäre das ohne Vorstandsbeschluss machbar.\nRep: Das hilft mir. Sie sagten Urlaubskonflikte seien das größte Ärgernis. Angenommen die Konflikte wären weg, was würde das für Ihre Teamleiter konkret bedeuten?\nProspect: Die könnten sich endlich um die Einarbeitung der neuen Leute kümmern. Das bleibt im Moment komplett liegen.\nRep: Dann schlage ich vor: Ich zeige Ihnen nächste Woche in 45 Minuten die Schichtplanung mit Ihren echten Schichtmodellen, zusammen mit Herrn Albrecht. Ich schicke Ihnen heute noch zwei Terminvorschläge und vorab unsere Datenschutzunterlagen für die IT. Einverstanden?\nProspect: Ja, schicken Sie die Vorschläge. Donnerstag wäre gut.\nRep: Donnerstag notiert. Vielen Dank Frau Sommer, bis nächste Woche.",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 9.0,
+        "text": "Guten Tag Frau Sommer, danke dass Sie sich die Zeit nehmen. Ich habe uns 30 Minuten geblockt. Mein Vorschlag: Sie schildern kurz Ihre aktuelle Situation in der Personalplanung, dann zeige ich nur die Punkte, die dazu passen. Passt das für Sie?",
+        "speaker": "rep"
+      },
+      {
+        "start": 9.0,
+        "end": 14.0,
+        "text": "Ja, das passt. Eine halbe Stunde habe ich.",
+        "speaker": "prospect"
+      },
+      {
+        "start": 14.0,
+        "end": 21.0,
+        "text": "Wie organisieren Sie heute die Schichtplanung für Ihre 240 Mitarbeiter in den drei Lagern?",
+        "speaker": "rep"
+      },
+      {
+        "start": 21.0,
+        "end": 35.0,
+        "text": "Größtenteils in Excel. Unsere Teamleiter verbringen jede Woche mehrere Stunden damit, und trotzdem haben wir ständig Konflikte mit Urlaubszeiten.",
+        "speaker": "prospect"
+      },
+      {
+        "start": 35.0,
+        "end": 44.0,
+        "text": "Mehrere Stunden pro Woche und Teamleiter, das heißt drei Personen? Was kostet Sie das grob im Monat, wenn Sie es beziffern müssten?",
+        "speaker": "rep"
+      },
+      {
+        "start": 44.0,
+        "end": 56.0,
+        "text": "Gute Frage. Wahrscheinlich zwölf bis fünfzehn Stunden pro Woche zusammen. Plus die Fehler, letzten Monat stand ein Lager samstags fast ohne Besetzung da.",
+        "speaker": "prospect"
+      },
+      {
+        "start": 56.0,
+        "end": 64.0,
+        "text": "Verstanden, das halte ich fest: Planungsaufwand plus Besetzungsrisiko. Wer außer Ihnen entscheidet über die Einführung einer Planungssoftware?",
+        "speaker": "rep"
+      },
+      {
+        "start": 64.0,
+        "end": 73.0,
+        "text": "Ich entscheide gemeinsam mit unserem Geschäftsführer Herrn Albrecht. Die IT prüft den Datenschutz.",
+        "speaker": "prospect"
+      },
+      {
+        "start": 73.0,
+        "end": 81.0,
+        "text": "Gibt es ein Budget für dieses Jahr, oder müsste das in die Planung für nächstes Jahr?",
+        "speaker": "rep"
+      },
+      {
+        "start": 81.0,
+        "end": 90.0,
+        "text": "Für sinnvolle Werkzeuge haben wir dieses Jahr noch Spielraum, bis etwa 20.000 Euro wäre das ohne Vorstandsbeschluss machbar.",
+        "speaker": "prospect"
+      },
+      {
+        "start": 90.0,
+        "end": 101.0,
+        "text": "Das hilft mir. Sie sagten Urlaubskonflikte seien das größte Ärgernis. Angenommen die Konflikte wären weg, was würde das für Ihre Teamleiter konkret bedeuten?",
+        "speaker": "rep"
+      },
+      {
+        "start": 101.0,
+        "end": 112.0,
+        "text": "Die könnten sich endlich um die Einarbeitung der neuen Leute kümmern. Das bleibt im Moment komplett liegen.",
+        "speaker": "prospect"
+      },
+      {
+        "start": 112.0,
+        "end": 124.0,
+        "text": "Dann schlage ich vor: Ich zeige Ihnen nächste Woche in 45 Minuten die Schichtplanung mit Ihren echten Schichtmodellen, zusammen mit Herrn Albrecht. Ich schicke Ihnen heute noch zwei Terminvorschläge und vorab unsere Datenschutzunterlagen für die IT. Einverstanden?",
+        "speaker": "rep"
+      },
+      {
+        "start": 124.0,
+        "end": 130.0,
+        "text": "Ja, schicken Sie die Vorschläge. Donnerstag wäre gut.",
+        "speaker": "prospect"
+      },
+      {
+        "start": 130.0,
+        "end": 134.0,
+        "text": "Donnerstag notiert. Vielen Dank Frau Sommer, bis nächste Woche.",
+        "speaker": "rep"
+      }
+    ]
+  },
+  "expectation": {
+    "scorable": true,
+    "refusal_reason": null,
+    "quality_tier": "strong",
+    "contrast_pair_id": "discovery-pair-01",
+    "expected_score_min": 60,
+    "expected_score_max": null,
+    "planted_flaws": []
+  }
+}

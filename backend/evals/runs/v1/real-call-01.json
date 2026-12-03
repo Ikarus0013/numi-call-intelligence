@@ -1,0 +1,44 @@
+{
+  "fixture_id": "real-call-01",
+  "model": "claude-sonnet-4-6",
+  "output": {
+    "citations": [],
+    "dimension_scores": {
+      "discovery": 22,
+      "objection_handling": 30
+    },
+    "improvements": [
+      "Discovery vor Demo: Anna ist nach einem einzigen bestätigten Schmerzpunkt direkt in den Demo-Pitch übergegangen, ohne die wichtigsten Qualifizierungsdimensionen zu klären. Vor dem Folgetermin – oder spätestens zu Beginn des Demo-Calls – muss sie folgende Fragen stellen: Wer ist neben Dr. Weber noch am Entscheidungsprozess beteiligt? Gibt es bereits ein Budget für eine Lösung wie diese? Welchen Zeithorizont hat das Unternehmen? Welche Alternativen werden gerade evaluiert? Ohne diese Antworten riskiert sie einen Demo-Call, der am falschen Publikum, zum falschen Zeitpunkt oder ohne Budget-Deckung stattfindet.",
+      "Implikationen vertiefen statt sofort pitchen: Als Dr. Weber sagte 'Wir verlieren gerade Deals, weil die Coaches keine Zeit haben', hätte Anna nachbohren sollen – z. B.: 'Was bedeutet das konkret für Ihr Quartalsziel?' oder 'Wie viele Deals schätzen Sie, gehen Ihnen dadurch pro Monat verloren?' Diese Implication-Fragen (SPIN) machen den Schmerz greifbar und erhöhen die Dringlichkeit – ohne dass Anna ihn selbst erzeugen muss. Stattdessen sprang sie direkt zur Lösung, was den Druck aus dem Gespräch nahm.",
+      "Agenda und Rollenklärung etablieren: Der Anruf hatte keine strukturierte Eröffnung – kein Zeitcheck, keine Agenda, kein explizites Ziel für dieses Gespräch. Für den Folgetermin (Demo-Call) sollte Anna vorab per E-Mail eine klare Agenda senden und zu Beginn des Calls bestätigen: Wer nimmt teil, wie viel Zeit steht zur Verfügung, und was muss am Ende des Calls entschieden sein? Das signalisiert Professionalität und verhindert, dass der Demo-Call wieder ohne klares Ergebnis endet."
+    ],
+    "issue_tags": [],
+    "overall_score": 38,
+    "raw": {
+      "discovery_score": 22,
+      "improvements": [
+        "Discovery vor Demo: Anna ist nach einem einzigen bestätigten Schmerzpunkt direkt in den Demo-Pitch übergegangen, ohne die wichtigsten Qualifizierungsdimensionen zu klären. Vor dem Folgetermin – oder spätestens zu Beginn des Demo-Calls – muss sie folgende Fragen stellen: Wer ist neben Dr. Weber noch am Entscheidungsprozess beteiligt? Gibt es bereits ein Budget für eine Lösung wie diese? Welchen Zeithorizont hat das Unternehmen? Welche Alternativen werden gerade evaluiert? Ohne diese Antworten riskiert sie einen Demo-Call, der am falschen Publikum, zum falschen Zeitpunkt oder ohne Budget-Deckung stattfindet.",
+        "Implikationen vertiefen statt sofort pitchen: Als Dr. Weber sagte 'Wir verlieren gerade Deals, weil die Coaches keine Zeit haben', hätte Anna nachbohren sollen – z. B.: 'Was bedeutet das konkret für Ihr Quartalsziel?' oder 'Wie viele Deals schätzen Sie, gehen Ihnen dadurch pro Monat verloren?' Diese Implication-Fragen (SPIN) machen den Schmerz greifbar und erhöhen die Dringlichkeit – ohne dass Anna ihn selbst erzeugen muss. Stattdessen sprang sie direkt zur Lösung, was den Druck aus dem Gespräch nahm.",
+        "Agenda und Rollenklärung etablieren: Der Anruf hatte keine strukturierte Eröffnung – kein Zeitcheck, keine Agenda, kein explizites Ziel für dieses Gespräch. Für den Folgetermin (Demo-Call) sollte Anna vorab per E-Mail eine klare Agenda senden und zu Beginn des Calls bestätigen: Wer nimmt teil, wie viel Zeit steht zur Verfügung, und was muss am Ende des Calls entschieden sein? Das signalisiert Professionalität und verhindert, dass der Demo-Call wieder ohne klares Ergebnis endet."
+      ],
+      "objection_handling_score": 30,
+      "overall_score": 38,
+      "strengths": [
+        "Schnelle Problemidentifikation: Anna hat mit der gezielten Frage 'Wie stellen Sie sicher, dass alle Reps auf demselben Niveau pitchen?' einen echten Schmerzpunkt aufgedeckt und den Prospect dazu gebracht, sein zentrales Problem (kein skalierbares Coaching) klar zu artikulieren.",
+        "Effektives Social Proof-Element: Der Verweis auf einen ähnlichen Kunden mit 15 Reps und konkret messbarem Ergebnis (+18% Conversion in 90 Tagen) war spezifisch und relevant – das weckt Glaubwürdigkeit und erklärt, warum der Prospect sofort einem Folgetermin zustimmte.",
+        "Klarer nächster Schritt: Ein konkreter Termin (Dienstag 14:00 Uhr) wurde vereinbart und eine Kalendereinladung zugesagt – damit gibt es zumindest eine formale Verbindlichkeit für den nächsten Schritt."
+      ],
+      "summary": "Anna Müller führte einen sehr kurzen Kaltakquise-ähnlichen Anruf durch, der zwar einen Folgetermin sicherte, jedoch kaum Discovery-Tiefe erreichte. Bevor eine Demo vereinbart wurde, blieben Budget, Timeline, Entscheidungsprozess und Stakeholder vollständig ungeklärt."
+    },
+    "refusal_reason": null,
+    "refused": false,
+    "strengths": [
+      "Schnelle Problemidentifikation: Anna hat mit der gezielten Frage 'Wie stellen Sie sicher, dass alle Reps auf demselben Niveau pitchen?' einen echten Schmerzpunkt aufgedeckt und den Prospect dazu gebracht, sein zentrales Problem (kein skalierbares Coaching) klar zu artikulieren.",
+      "Effektives Social Proof-Element: Der Verweis auf einen ähnlichen Kunden mit 15 Reps und konkret messbarem Ergebnis (+18% Conversion in 90 Tagen) war spezifisch und relevant – das weckt Glaubwürdigkeit und erklärt, warum der Prospect sofort einem Folgetermin zustimmte.",
+      "Klarer nächster Schritt: Ein konkreter Termin (Dienstag 14:00 Uhr) wurde vereinbart und eine Kalendereinladung zugesagt – damit gibt es zumindest eine formale Verbindlichkeit für den nächsten Schritt."
+    ],
+    "summary": "Anna Müller führte einen sehr kurzen Kaltakquise-ähnlichen Anruf durch, der zwar einen Folgetermin sicherte, jedoch kaum Discovery-Tiefe erreichte. Bevor eine Demo vereinbart wurde, blieben Budget, Timeline, Entscheidungsprozess und Stakeholder vollständig ungeklärt."
+  },
+  "pipeline": "v1",
+  "recorded_at": "2026-06-10T15:31:24Z"
+}

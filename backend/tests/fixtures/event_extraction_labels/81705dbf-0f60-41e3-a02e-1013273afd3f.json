@@ -1,0 +1,46 @@
+{
+  "call_id": "81705dbf-0f60-41e3-a02e-1013273afd3f",
+  "call_type": "cold_call",
+  "duration_seconds": 980,
+  "labeler": "founding-engineer-agent (Opus 4.7)",
+  "labeled_at": "2026-05-19",
+  "notes": "Cold call with Fischer. Rep pitches too fast (32.7s 'Das geht mir zu schnell' is a pacing complaint, not in the objection enum — left unlabeled). One clear status-quo objection ('warum sollte ich das nicht selber machen') and two buying signals (pricing + soft references).",
+  "events": [
+    {
+      "type": "claim",
+      "subtype": "feature",
+      "timestamp_seconds": 8.2,
+      "verbatim_quote": "der Setup dauert weniger als einen Tag"
+    },
+    {
+      "type": "pricing_mention",
+      "subtype": "rep",
+      "timestamp_seconds": 37.2,
+      "verbatim_quote": "Das ganze System kostet 399 Euro im Monat für bis zu zehn User."
+    },
+    {
+      "type": "buying_signal",
+      "subtype": "pricing",
+      "timestamp_seconds": 53.3,
+      "verbatim_quote": "Und was wenn wir mehr User haben?"
+    },
+    {
+      "type": "objection",
+      "subtype": "status_quo",
+      "timestamp_seconds": 61.1,
+      "verbatim_quote": "Aber warum sollte ich das nicht selber machen?"
+    },
+    {
+      "type": "claim",
+      "subtype": "roi",
+      "timestamp_seconds": 65.2,
+      "verbatim_quote": "Unsere Kunden sparen durchschnittlich fünf Stunden pro Woche."
+    },
+    {
+      "type": "buying_signal",
+      "subtype": "references",
+      "timestamp_seconds": 72.9,
+      "verbatim_quote": "Schicken Sie mir was zu."
+    }
+  ]
+}

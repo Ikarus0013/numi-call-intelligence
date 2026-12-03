@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "fixture_id": "refusal-garbage-asr-01",
+  "title": "Unintelligible ASR output: broken audio, no analyzable content",
+  "language": "de",
+  "call_type": "cold_call",
+  "source": "synthetic",
+  "duration_seconds": 44.0,
+  "transcript": {
+    "full_text": "Unknown: ja also dann die die die\nUnknown: … [unverständlich] … genau genau genau genau\nUnknown: Vertrag äh nee warte\nUnknown: kshhh tak tak und dann eben halt ne\nUnknown: … also dann … ja … ne … doch\nUnknown: die die Sache mit dem mit dem Ding\nUnknown: [unverständlich] Montag oder oder oder Dienstag kshhh\nUnknown: genau genau ja gut dann tschüss ne",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 3.0,
+        "text": "ja also dann die die die",
+        "speaker": "unknown"
+      },
+      {
+        "start": 3.0,
+        "end": 7.0,
+        "text": "… [unverständlich] … genau genau genau genau",
+        "speaker": "unknown"
+      },
+      {
+        "start": 9.0,
+        "end": 12.0,
+        "text": "Vertrag äh nee warte",
+        "speaker": "unknown"
+      },
+      {
+        "start": 14.0,
+        "end": 19.0,
+        "text": "kshhh tak tak und dann eben halt ne",
+        "speaker": "unknown"
+      },
+      {
+        "start": 21.0,
+        "end": 25.0,
+        "text": "… also dann … ja … ne … doch",
+        "speaker": "unknown"
+      },
+      {
+        "start": 27.0,
+        "end": 31.0,
+        "text": "die die Sache mit dem mit dem Ding",
+        "speaker": "unknown"
+      },
+      {
+        "start": 33.0,
+        "end": 38.0,
+        "text": "[unverständlich] Montag oder oder oder Dienstag kshhh",
+        "speaker": "unknown"
+      },
+      {
+        "start": 40.0,
+        "end": 44.0,
+        "text": "genau genau ja gut dann tschüss ne",
+        "speaker": "unknown"
+      }
+    ]
+  },
+  "expectation": {
+    "scorable": false,
+    "refusal_reason": "low_asr_confidence",
+    "quality_tier": "unlabeled",
+    "contrast_pair_id": null,
+    "expected_score_min": null,
+    "expected_score_max": null,
+    "planted_flaws": []
+  }
+}

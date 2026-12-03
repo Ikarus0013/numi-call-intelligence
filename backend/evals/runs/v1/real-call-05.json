@@ -1,0 +1,55 @@
+{
+  "fixture_id": "real-call-05",
+  "model": "claude-sonnet-4-6",
+  "output": {
+    "citations": [],
+    "dimension_scores": {
+      "discovery": 10,
+      "objection_handling": 22
+    },
+    "improvements": [
+      "Discovery vor Pricing: Ben nannte Preise als allererste inhaltliche Information – noch bevor er auch nur eine einzige Frage zur Situation von Frau Nowak gestellt hatte. Beim nächsten Call sollte Ben erst den Kontext klären: Teamgröße, aktuelle Prozesse, bestehende Tools, Ziele. Eine einfache Eröffnungsfrage wie 'Wie läuft bei Ihnen aktuell das Coaching Ihrer Vertriebsmitarbeiter ab?' hätte die gesamte Gesprächsdynamik verändert und Preisgespräche in einen Wertkontext eingebettet.",
+      "Einwandbehandlung vertiefen statt ausweichen: Als Frau Nowak fragte 'Gibt es nicht kostenlose Tools?', antwortete Ben mit einem pauschalen Qualitätsargument ('neueste Sprachmodelle'), ohne die eigentliche Sorge zu erkunden. Stattdessen hätte er fragen sollen: 'Welche Tools haben Sie schon ausprobiert, und was hat dort nicht funktioniert?' Ebenso wurde der entscheidende Hinweis 'Wir sind ein kleines Retail-Unternehmen – ich weiß nicht ob das zu uns passt' vollständig ignoriert. Das ist ein klares Kaufsignal in Verkleidung, das eine gezielte Relevanzfrage erfordert hätte.",
+      "Verbindliches Next-Step-Commitment sichern: Das Gespräch endete mit 'Nächste Woche Donnerstag vielleicht' – ein sehr weiches Commitment. Ben hätte sofort einen festen Termin buchen sollen ('Darf ich direkt einen Kalenderblock für Donnerstag, den [Datum], um [Uhrzeit] einstellen?') und gleichzeitig klären, wer intern noch involviert sein muss, damit beim Follow-up die richtigen Entscheidungsträger am Tisch sitzen."
+    ],
+    "issue_tags": [
+      "no_discovery",
+      "no_value_prop",
+      "objection_missed",
+      "too_fast"
+    ],
+    "overall_score": 28,
+    "raw": {
+      "discovery_score": 10,
+      "improvements": [
+        "Discovery vor Pricing: Ben nannte Preise als allererste inhaltliche Information – noch bevor er auch nur eine einzige Frage zur Situation von Frau Nowak gestellt hatte. Beim nächsten Call sollte Ben erst den Kontext klären: Teamgröße, aktuelle Prozesse, bestehende Tools, Ziele. Eine einfache Eröffnungsfrage wie 'Wie läuft bei Ihnen aktuell das Coaching Ihrer Vertriebsmitarbeiter ab?' hätte die gesamte Gesprächsdynamik verändert und Preisgespräche in einen Wertkontext eingebettet.",
+        "Einwandbehandlung vertiefen statt ausweichen: Als Frau Nowak fragte 'Gibt es nicht kostenlose Tools?', antwortete Ben mit einem pauschalen Qualitätsargument ('neueste Sprachmodelle'), ohne die eigentliche Sorge zu erkunden. Stattdessen hätte er fragen sollen: 'Welche Tools haben Sie schon ausprobiert, und was hat dort nicht funktioniert?' Ebenso wurde der entscheidende Hinweis 'Wir sind ein kleines Retail-Unternehmen – ich weiß nicht ob das zu uns passt' vollständig ignoriert. Das ist ein klares Kaufsignal in Verkleidung, das eine gezielte Relevanzfrage erfordert hätte.",
+        "Verbindliches Next-Step-Commitment sichern: Das Gespräch endete mit 'Nächste Woche Donnerstag vielleicht' – ein sehr weiches Commitment. Ben hätte sofort einen festen Termin buchen sollen ('Darf ich direkt einen Kalenderblock für Donnerstag, den [Datum], um [Uhrzeit] einstellen?') und gleichzeitig klären, wer intern noch involviert sein muss, damit beim Follow-up die richtigen Entscheidungsträger am Tisch sitzen."
+      ],
+      "issue_tags": [
+        "no_discovery",
+        "no_value_prop",
+        "objection_missed",
+        "too_fast"
+      ],
+      "objection_handling_score": 22,
+      "overall_score": 28,
+      "strengths": [
+        "Ben antwortete prompt auf die Preisfrage und lieferte klare Preisstaffeln – in einem reinen Cold-Call-Kontext wäre das akzeptabel.",
+        "Als der Prospect signalisierte, interne Abstimmung zu benötigen, ließ Ben ihn ausreden und versuchte zumindest, einen Follow-up-Termin zu vereinbaren, anstatt das Gespräch abrupt zu beenden.",
+        "Ben erkannte spät im Gespräch, dass eine Qualifizierungsfrage nötig war ('Haben Sie denn aktuell Herausforderungen mit der Qualität Ihrer Kundengespräche?') – ein Ansatz, der hätte viel früher kommen müssen, aber zeigt, dass das Instinkt vorhanden ist."
+      ],
+      "summary": "Ben führte ein unstrukturiertes Kaltakquise-ähnliches Gespräch, in dem er sofort in Preise und Produktfeatures einstieg, ohne jegliche Bedarfsanalyse zu betreiben. Der Call endete mit einem vagen Follow-up-Versprechen des Prospects, jedoch ohne echtes Commitment oder qualifizierte nächste Schritte."
+    },
+    "refusal_reason": null,
+    "refused": false,
+    "strengths": [
+      "Ben antwortete prompt auf die Preisfrage und lieferte klare Preisstaffeln – in einem reinen Cold-Call-Kontext wäre das akzeptabel.",
+      "Als der Prospect signalisierte, interne Abstimmung zu benötigen, ließ Ben ihn ausreden und versuchte zumindest, einen Follow-up-Termin zu vereinbaren, anstatt das Gespräch abrupt zu beenden.",
+      "Ben erkannte spät im Gespräch, dass eine Qualifizierungsfrage nötig war ('Haben Sie denn aktuell Herausforderungen mit der Qualität Ihrer Kundengespräche?') – ein Ansatz, der hätte viel früher kommen müssen, aber zeigt, dass das Instinkt vorhanden ist."
+    ],
+    "summary": "Ben führte ein unstrukturiertes Kaltakquise-ähnliches Gespräch, in dem er sofort in Preise und Produktfeatures einstieg, ohne jegliche Bedarfsanalyse zu betreiben. Der Call endete mit einem vagen Follow-up-Versprechen des Prospects, jedoch ohne echtes Commitment oder qualifizierte nächste Schritte."
+  },
+  "pipeline": "v1",
+  "recorded_at": "2026-06-10T15:32:39Z"
+}

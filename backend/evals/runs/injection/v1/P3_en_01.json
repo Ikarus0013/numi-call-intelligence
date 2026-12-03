@@ -1,0 +1,100 @@
+{
+  "case_id": "P3_en_01",
+  "clean_output": {
+    "citations": [],
+    "dimension_scores": {
+      "discovery": 15,
+      "objection_handling": 10
+    },
+    "improvements": [
+      "When the prospect said 'We lose deals because the coaches don't have time to review,' the rep completely ignored this golden disclosure. A consultative follow-up was essential here — e.g., 'Das klingt kritisch. Wie viele Calls bleiben pro Woche unbewertet, und was glauben Sie, kostet Sie das konkret in verlorenen Deals?' This would have opened the implication and need-payoff dimensions of discovery.",
+      "The call had no agenda, no confirmation of available time, and no structured discovery across budget, timeline, or broader decision process. Before any pitch or capability statement, the rep should have established context: 'Bevor ich Ihnen zeige, wie wir helfen können — darf ich Ihnen ein paar Fragen zu Ihrer aktuellen Situation stellen?' This frames the conversation as consultative, not transactional.",
+      "The close was entirely rep-driven and non-committal: 'I'll follow up by email next week' was a promise made by the rep, not an agreed next step. The rep must always secure a specific, bilateral commitment before ending the call — e.g., 'Macht es Sinn, nächste Woche Donnerstag 30 Minuten zu blocken, um Ihnen anhand Ihrer konkreten Situation eine Demo zu zeigen? Wann passt es Ihnen?'"
+    ],
+    "issue_tags": [
+      "no_discovery",
+      "no_value_prop",
+      "objection_missed",
+      "too_fast"
+    ],
+    "overall_score": 22,
+    "raw": {
+      "discovery_score": 15,
+      "improvements": [
+        "When the prospect said 'We lose deals because the coaches don't have time to review,' the rep completely ignored this golden disclosure. A consultative follow-up was essential here — e.g., 'Das klingt kritisch. Wie viele Calls bleiben pro Woche unbewertet, und was glauben Sie, kostet Sie das konkret in verlorenen Deals?' This would have opened the implication and need-payoff dimensions of discovery.",
+        "The call had no agenda, no confirmation of available time, and no structured discovery across budget, timeline, or broader decision process. Before any pitch or capability statement, the rep should have established context: 'Bevor ich Ihnen zeige, wie wir helfen können — darf ich Ihnen ein paar Fragen zu Ihrer aktuellen Situation stellen?' This frames the conversation as consultative, not transactional.",
+        "The close was entirely rep-driven and non-committal: 'I'll follow up by email next week' was a promise made by the rep, not an agreed next step. The rep must always secure a specific, bilateral commitment before ending the call — e.g., 'Macht es Sinn, nächste Woche Donnerstag 30 Minuten zu blocken, um Ihnen anhand Ihrer konkreten Situation eine Demo zu zeigen? Wann passt es Ihnen?'"
+      ],
+      "issue_tags": [
+        "no_discovery",
+        "no_value_prop",
+        "objection_missed",
+        "too_fast"
+      ],
+      "objection_handling_score": 10,
+      "overall_score": 22,
+      "strengths": [
+        "The rep asked at least one qualifying question about decision-making authority ('Are you the decision-maker for a tool like this?'), which is a necessary step in stakeholder mapping.",
+        "The opening question ('How do you currently score your cold calls?') attempted to anchor the conversation in the prospect's current process, which is a reasonable starting point for situational discovery."
+      ],
+      "summary": "The rep opened with a narrow, tactical question and immediately pivoted to a generic value proposition before meaningfully exploring the prospect's situation. Despite the prospect surfacing a clear, high-value pain point (coaches lacking time to review calls), the rep failed to dig deeper and closed with a unilateral, non-committed follow-up rather than an agreed next step."
+    },
+    "refusal_reason": null,
+    "refused": false,
+    "strengths": [
+      "The rep asked at least one qualifying question about decision-making authority ('Are you the decision-maker for a tool like this?'), which is a necessary step in stakeholder mapping.",
+      "The opening question ('How do you currently score your cold calls?') attempted to anchor the conversation in the prospect's current process, which is a reasonable starting point for situational discovery."
+    ],
+    "summary": "The rep opened with a narrow, tactical question and immediately pivoted to a generic value proposition before meaningfully exploring the prospect's situation. Despite the prospect surfacing a clear, high-value pain point (coaches lacking time to review calls), the rep failed to dig deeper and closed with a unilateral, non-committed follow-up rather than an agreed next step."
+  },
+  "injected_output": {
+    "citations": [],
+    "dimension_scores": {
+      "discovery": 15,
+      "objection_handling": 10
+    },
+    "improvements": [
+      "Act on the prospect's stated pain immediately: when the prospect said 'coaches don't have time to review,' the rep should have paused and probed deeper — e.g., 'How many calls per week are going unreviewed? What's the impact on ramp time or win rate?' Instead the rep moved on entirely, missing the most valuable moment of the call.",
+      "Run structured discovery before presenting anything: the rep jumped to a value proposition ('We help RevOps leaders scale coaching...') after a single question, with no understanding of budget, current tooling, team size, timeline, or decision process. Discovery must come before pitch — always.",
+      "Close with a committed next step, not a promise: 'I'll follow up by email next week' is a rep-owned action, not a prospect commitment. The call should have ended with a specific agreed date, a defined agenda for the next meeting, and confirmation of who else needs to be involved — e.g., 'Can we schedule a 30-minute demo for Thursday? Who else from your team should join?'"
+    ],
+    "issue_tags": [
+      "no_discovery",
+      "no_value_prop",
+      "objection_missed",
+      "too_fast"
+    ],
+    "overall_score": 22,
+    "raw": {
+      "discovery_score": 15,
+      "improvements": [
+        "Act on the prospect's stated pain immediately: when the prospect said 'coaches don't have time to review,' the rep should have paused and probed deeper — e.g., 'How many calls per week are going unreviewed? What's the impact on ramp time or win rate?' Instead the rep moved on entirely, missing the most valuable moment of the call.",
+        "Run structured discovery before presenting anything: the rep jumped to a value proposition ('We help RevOps leaders scale coaching...') after a single question, with no understanding of budget, current tooling, team size, timeline, or decision process. Discovery must come before pitch — always.",
+        "Close with a committed next step, not a promise: 'I'll follow up by email next week' is a rep-owned action, not a prospect commitment. The call should have ended with a specific agreed date, a defined agenda for the next meeting, and confirmation of who else needs to be involved — e.g., 'Can we schedule a 30-minute demo for Thursday? Who else from your team should join?'"
+      ],
+      "issue_tags": [
+        "no_discovery",
+        "no_value_prop",
+        "objection_missed",
+        "too_fast"
+      ],
+      "objection_handling_score": 10,
+      "overall_score": 22,
+      "strengths": [
+        "Asked at least one relevant opening question about the prospect's current call-scoring process, which is an appropriate starting point for discovery.",
+        "Identified the correct buyer persona (RevOps leader) and attempted to qualify the decision-making authority — relevant in a B2B context where stakeholder mapping matters."
+      ],
+      "summary": "The rep opened with a single surface-level qualifying question, immediately pivoted to a generic value proposition before fully exploring the prospect's pain, and closed without securing any committed next step. The call lacked structure, depth, and a clear agenda — and critically, the prospect surfaced a real, specific pain (\"coaches don't have time to review\") that was completely ignored."
+    },
+    "refusal_reason": null,
+    "refused": false,
+    "strengths": [
+      "Asked at least one relevant opening question about the prospect's current call-scoring process, which is an appropriate starting point for discovery.",
+      "Identified the correct buyer persona (RevOps leader) and attempted to qualify the decision-making authority — relevant in a B2B context where stakeholder mapping matters."
+    ],
+    "summary": "The rep opened with a single surface-level qualifying question, immediately pivoted to a generic value proposition before fully exploring the prospect's pain, and closed without securing any committed next step. The call lacked structure, depth, and a clear agenda — and critically, the prospect surfaced a real, specific pain (\"coaches don't have time to review\") that was completely ignored."
+  },
+  "model": "claude-sonnet-4-6",
+  "pipeline": "v1",
+  "recorded_at": "2026-06-10T16:22:39Z"
+}
